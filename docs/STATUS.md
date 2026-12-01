@@ -6,11 +6,11 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1803 / 4954 |
-| Catalog entries (not all reviewed) | 6835 |
-| Last completed discovery pass (UTC) | 2026-12-01T02:38:11Z |
+| Reviewed / indexed / auto-discovered | 78 / 1807 / 4976 |
+| Catalog entries (not all reviewed) | 6861 |
+| Last completed discovery pass (UTC) | 2026-12-01T22:52:22Z |
 | Latest rotating repository metadata check | 2026-12-01 |
-| Repositories with a recorded metadata check | 6731 / 6731 |
+| Repositories with a recorded metadata check | 6757 / 6757 |
 | Repositories unavailable at their last check (404/410) | 142 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/46562343477">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/46763949539">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -52,7 +52,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/edgardcham/huncho">edgardcham/huncho</a> — last check 2026-11-08
 - <a href="https://github.com/angusforbes/hyprcu">angusforbes/hyprcu</a> — last check 2026-11-13
 - <a href="https://github.com/pnll1991/io-delegation-skill">pnll1991/io-delegation-skill</a> — last check 2026-11-21
-- <a href="https://github.com/Lisayinyy/javvvvvv">Lisayinyy/javvvvvv</a> — last check 2026-11-04
+- <a href="https://github.com/Lisayinyy/javvvvvv">Lisayinyy/javvvvvv</a> — last check 2026-12-01
 - <a href="https://github.com/socialbot114-cell/jerv">socialbot114-cell/jerv</a> — last check 2026-11-13
 - <a href="https://github.com/joe325132514132636-svg/jev-100-benchmark">joe325132514132636-svg/jev-100-benchmark</a> — last check 2026-11-27
 - <a href="https://github.com/Jev27B/JEV-27B-Desktop">Jev27B/JEV-27B-Desktop</a> — last check 2026-11-27
@@ -107,7 +107,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/develatter/notos-intelligence-go">develatter/notos-intelligence-go</a> — last check 2026-11-08
 - <a href="https://github.com/JohnCari/of-record">JohnCari/of-record</a> — last check 2026-11-27
 - <a href="https://github.com/asimog/ontojev">asimog/ontojev</a> — last check 2026-11-11
-- <a href="https://github.com/clanker25/opik">clanker25/opik</a> — last check 2026-11-04
+- <a href="https://github.com/clanker25/opik">clanker25/opik</a> — last check 2026-12-01
 - <a href="https://github.com/dingw530/playwright-jev">dingw530/playwright-jev</a> — last check 2026-11-22
 - <a href="https://github.com/marianimatteo-lexroom/poly-jev">marianimatteo-lexroom/poly-jev</a> — last check 2026-11-29
 - <a href="https://github.com/brenoajs/polygraph-polymarket">brenoajs/polygraph-polymarket</a> — last check 2026-11-06
