@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1805 / 4935 |
-| Catalog entries (not all reviewed) | 6818 |
-| Last completed discovery pass (UTC) | 2026-11-30T08:43:57Z |
-| Latest rotating repository metadata check | 2026-11-30 |
-| Repositories with a recorded metadata check | 6714 / 6714 |
-| Repositories unavailable at their last check (404/410) | 141 |
+| Reviewed / indexed / auto-discovered | 78 / 1803 / 4954 |
+| Catalog entries (not all reviewed) | 6835 |
+| Last completed discovery pass (UTC) | 2026-12-01T02:38:11Z |
+| Latest rotating repository metadata check | 2026-12-01 |
+| Repositories with a recorded metadata check | 6731 / 6731 |
+| Repositories unavailable at their last check (404/410) | 142 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/46383996067">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/46562343477">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -44,7 +44,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/hellomrleeus/google-maps-place-scout">hellomrleeus/google-maps-place-scout</a> — last check 2026-11-10
 - <a href="https://github.com/tivojn/gpt-live-avatar">tivojn/gpt-live-avatar</a> — last check 2026-11-05
 - <a href="https://github.com/itsaslamopenclawdata/GrowthCompany_JevOutputs">itsaslamopenclawdata/GrowthCompany_JevOutputs</a> — last check 2026-11-18
-- <a href="https://github.com/aoi-yoneda/haikyuBattleJev">aoi-yoneda/haikyuBattleJev</a> — last check 2026-11-04
+- <a href="https://github.com/aoi-yoneda/haikyuBattleJev">aoi-yoneda/haikyuBattleJev</a> — last check 2026-12-01
 - <a href="https://github.com/ndolinschi/harnessjudge">ndolinschi/harnessjudge</a> — last check 2026-11-19
 - <a href="https://github.com/speed25200-cyber/Hermes-Fork">speed25200-cyber/Hermes-Fork</a> — last check 2026-11-28
 - <a href="https://github.com/satiricalguru/Hinge-Jev">satiricalguru/Hinge-Jev</a> — last check 2026-11-28
@@ -58,7 +58,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/Jev27B/JEV-27B-Desktop">Jev27B/JEV-27B-Desktop</a> — last check 2026-11-27
 - <a href="https://github.com/typesafe-inc/JEV-27B-Desktop">typesafe-inc/JEV-27B-Desktop</a> — last check 2026-11-28
 - <a href="https://github.com/mjyoke1111/jev-agent-safety-arena">mjyoke1111/jev-agent-safety-arena</a> — last check 2026-11-13
-- <a href="https://github.com/altregubov/jev-antigravity-decider">altregubov/jev-antigravity-decider</a> — last check 2026-11-04
+- <a href="https://github.com/altregubov/jev-antigravity-decider">altregubov/jev-antigravity-decider</a> — last check 2026-12-01
 - <a href="https://github.com/rapina/jev-assist">rapina/jev-assist</a> — last check 2026-11-27
 - <a href="https://github.com/legostin/jev-browser">legostin/jev-browser</a> — last check 2026-11-10
 - <a href="https://github.com/kofanlabs/jev-browser-chrome">kofanlabs/jev-browser-chrome</a> — last check 2026-11-29
@@ -95,7 +95,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/ndolinschi/lanebreak">ndolinschi/lanebreak</a> — last check 2026-11-19
 - <a href="https://github.com/MarcosCamara01/likely">MarcosCamara01/likely</a> — last check 2026-11-29
 - <a href="https://github.com/MI-1222/local-jev">MI-1222/local-jev</a> — last check 2026-11-22
-- <a href="https://github.com/vhpctnyd5x-lab/localai-16gb">vhpctnyd5x-lab/localai-16gb</a> — last check 2026-11-03
+- <a href="https://github.com/vhpctnyd5x-lab/localai-16gb">vhpctnyd5x-lab/localai-16gb</a> — last check 2026-12-01
 - <a href="https://github.com/gustavofullstack/macrix">gustavofullstack/macrix</a> — last check 2026-11-24
 - <a href="https://github.com/namimono/mc_jv_npc">namimono/mc_jv_npc</a> — last check 2026-11-23
 - <a href="https://github.com/ndolinschi/mcpmatch">ndolinschi/mcpmatch</a> — last check 2026-11-19
@@ -130,10 +130,11 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/hraness/sys1">hraness/sys1</a> — last check 2026-11-21
 - <a href="https://github.com/zoidsh/tenet">zoidsh/tenet</a> — last check 2026-11-11
 - <a href="https://github.com/kurocoma/terminal-app">kurocoma/terminal-app</a> — last check 2026-11-21
+- <a href="https://github.com/alexkarpandrus/tickettrain">alexkarpandrus/tickettrain</a> — last check 2026-12-01
 - <a href="https://github.com/ndolinschi/toolgate">ndolinschi/toolgate</a> — last check 2026-11-20
 - <a href="https://github.com/ndolinschi/trustgate">ndolinschi/trustgate</a> — last check 2026-11-20
 - <a href="https://github.com/ismailakdag/typesafe-jev">ismailakdag/typesafe-jev</a> — last check 2026-11-18
-- <a href="https://github.com/armsteadj1/vibe-smart-router">armsteadj1/vibe-smart-router</a> — last check 2026-11-04
+- <a href="https://github.com/armsteadj1/vibe-smart-router">armsteadj1/vibe-smart-router</a> — last check 2026-12-01
 - <a href="https://github.com/warmlukecore/warmluke">warmlukecore/warmluke</a> — last check 2026-11-28
 - <a href="https://github.com/omsenjalia/weathergpt-app">omsenjalia/weathergpt-app</a> — last check 2026-11-07
 - <a href="https://github.com/yoredstorm/zent_rag">yoredstorm/zent_rag</a> — last check 2026-11-14
@@ -171,4 +172,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-11-30
+- abide-video — HTTPError; attempted 2026-12-01
