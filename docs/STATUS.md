@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1810 / 4995 |
-| Catalog entries (not all reviewed) | 6883 |
-| Last completed discovery pass (UTC) | 2026-12-02T21:44:58Z |
-| Latest rotating repository metadata check | 2026-12-02 |
-| Repositories with a recorded metadata check | 6779 / 6779 |
-| Repositories unavailable at their last check (404/410) | 142 |
+| Reviewed / indexed / auto-discovered | 78 / 1817 / 5012 |
+| Catalog entries (not all reviewed) | 6907 |
+| Last completed discovery pass (UTC) | 2026-12-04T01:14:40Z |
+| Latest rotating repository metadata check | 2026-12-04 |
+| Repositories with a recorded metadata check | 6803 / 6803 |
+| Repositories unavailable at their last check (404/410) | 144 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/46977375161">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/47241251047">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -113,6 +113,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/brenoajs/polygraph-polymarket">brenoajs/polygraph-polymarket</a> — last check 2026-11-06
 - <a href="https://github.com/Shawny-W/ProjectJEV">Shawny-W/ProjectJEV</a> — last check 2026-11-28
 - <a href="https://github.com/ndolinschi/pulselane">ndolinschi/pulselane</a> — last check 2026-11-19
+- <a href="https://github.com/sueszli/qwen27b-jev">sueszli/qwen27b-jev</a> — last check 2026-12-04
 - <a href="https://github.com/karoliang/rightsize">karoliang/rightsize</a> — last check 2026-11-29
 - <a href="https://github.com/JoeSun-421/robotic_agent_use_jev">JoeSun-421/robotic_agent_use_jev</a> — last check 2026-11-27
 - <a href="https://github.com/revgrowth/roi-live-agentic-os">revgrowth/roi-live-agentic-os</a> — last check 2026-11-05
@@ -145,6 +146,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/OxygenAILab/FuckOpenCodeFree">OxygenAILab/FuckOpenCodeFree</a> — last check 2026-11-18
 - <a href="https://github.com/StarsailsClover/FuckOpenCodeFree">StarsailsClover/FuckOpenCodeFree</a> — last check 2026-11-20
 - <a href="https://github.com/benballintyn/jev-mcp">benballintyn/jev-mcp</a> — last check 2026-11-06
+- <a href="https://github.com/OptikToolsGit/Keel_Skill">OptikToolsGit/Keel_Skill</a> — last check 2026-12-04
 - <a href="https://github.com/Bodila51/muse-jev-playbook">Bodila51/muse-jev-playbook</a> — last check 2026-11-22
 - <a href="https://github.com/qianyuxiang-369/pi-jev-governor">qianyuxiang-369/pi-jev-governor</a> — last check 2026-12-02
 - <a href="https://github.com/eachann1024/pi-jev-reply">eachann1024/pi-jev-reply</a> — last check 2026-11-06
@@ -172,4 +174,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-02
+- abide-video — HTTPError; attempted 2026-12-04
