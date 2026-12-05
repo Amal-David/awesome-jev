@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1819 / 5052 |
-| Catalog entries (not all reviewed) | 6949 |
-| Last completed discovery pass (UTC) | 2026-12-04T23:21:41Z |
-| Latest rotating repository metadata check | 2026-12-04 |
-| Repositories with a recorded metadata check | 6845 / 6845 |
-| Repositories unavailable at their last check (404/410) | 146 |
+| Reviewed / indexed / auto-discovered | 78 / 1827 / 5064 |
+| Catalog entries (not all reviewed) | 6969 |
+| Last completed discovery pass (UTC) | 2026-12-05T08:04:20Z |
+| Latest rotating repository metadata check | 2026-12-05 |
+| Repositories with a recorded metadata check | 6865 / 6865 |
+| Repositories unavailable at their last check (404/410) | 147 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/47445907816">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/47497079300">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -42,7 +42,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/blackplume233/game-developers-skills">blackplume233/game-developers-skills</a> — last check 2026-11-06
 - <a href="https://github.com/giangeralcus/gee-fundriving">giangeralcus/gee-fundriving</a> — last check 2026-11-12
 - <a href="https://github.com/hellomrleeus/google-maps-place-scout">hellomrleeus/google-maps-place-scout</a> — last check 2026-11-10
-- <a href="https://github.com/tivojn/gpt-live-avatar">tivojn/gpt-live-avatar</a> — last check 2026-11-05
+- <a href="https://github.com/tivojn/gpt-live-avatar">tivojn/gpt-live-avatar</a> — last check 2026-12-05
 - <a href="https://github.com/itsaslamopenclawdata/GrowthCompany_JevOutputs">itsaslamopenclawdata/GrowthCompany_JevOutputs</a> — last check 2026-11-18
 - <a href="https://github.com/aoi-yoneda/haikyuBattleJev">aoi-yoneda/haikyuBattleJev</a> — last check 2026-12-01
 - <a href="https://github.com/ndolinschi/harnessjudge">ndolinschi/harnessjudge</a> — last check 2026-11-19
@@ -74,6 +74,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/anderson188/jev-people-search-api-examples">anderson188/jev-people-search-api-examples</a> — last check 2026-11-28
 - <a href="https://github.com/fol2/jev-playground">fol2/jev-playground</a> — last check 2026-11-15
 - <a href="https://github.com/realdubb/jev-playground">realdubb/jev-playground</a> — last check 2026-11-08
+- <a href="https://github.com/Raunaksplanet/jev-research-sept-2026">Raunaksplanet/jev-research-sept-2026</a> — last check 2026-12-05
 - <a href="https://github.com/grapefruit0205/jev-save">grapefruit0205/jev-save</a> — last check 2026-11-24
 - <a href="https://github.com/WXH666-bit/jev-tetris-lab">WXH666-bit/jev-tetris-lab</a> — last check 2026-11-14
 - <a href="https://github.com/dominusDeus/jev-trader-fork">dominusDeus/jev-trader-fork</a> — last check 2026-11-08
@@ -91,7 +92,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/LamplighterPaul/jezz-quarter">LamplighterPaul/jezz-quarter</a> — last check 2026-11-28
 - <a href="https://github.com/j-asefa/jfind">j-asefa/jfind</a> — last check 2026-11-15
 - <a href="https://github.com/remotehostai/jg">remotehostai/jg</a> — last check 2026-11-09
-- <a href="https://github.com/raindragon14/kalshi-diffusion-tracker">raindragon14/kalshi-diffusion-tracker</a> — last check 2026-11-05
+- <a href="https://github.com/raindragon14/kalshi-diffusion-tracker">raindragon14/kalshi-diffusion-tracker</a> — last check 2026-12-05
 - <a href="https://github.com/kedi-lang/kedi-typesafe">kedi-lang/kedi-typesafe</a> — last check 2026-11-10
 - <a href="https://github.com/Averis-T010NG/LadingLens">Averis-T010NG/LadingLens</a> — last check 2026-11-14
 - <a href="https://github.com/ndolinschi/lanebreak">ndolinschi/lanebreak</a> — last check 2026-11-19
@@ -118,7 +119,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/sueszli/qwen27b-jev">sueszli/qwen27b-jev</a> — last check 2026-12-04
 - <a href="https://github.com/karoliang/rightsize">karoliang/rightsize</a> — last check 2026-11-29
 - <a href="https://github.com/JoeSun-421/robotic_agent_use_jev">JoeSun-421/robotic_agent_use_jev</a> — last check 2026-11-27
-- <a href="https://github.com/revgrowth/roi-live-agentic-os">revgrowth/roi-live-agentic-os</a> — last check 2026-11-05
+- <a href="https://github.com/revgrowth/roi-live-agentic-os">revgrowth/roi-live-agentic-os</a> — last check 2026-12-05
 - <a href="https://github.com/JohnCari/rossrecall">JohnCari/rossrecall</a> — last check 2026-11-19
 - <a href="https://github.com/Le-Who/RPG_arena">Le-Who/RPG_arena</a> — last check 2026-11-29
 - <a href="https://github.com/ivorpad/skillranker">ivorpad/skillranker</a> — last check 2026-11-15
@@ -171,9 +172,9 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/gitchw/LCT">gitchw/LCT</a> — last check 2026-11-24
 - <a href="https://github.com/choxos/LetJevDecide">choxos/LetJevDecide</a> — last check 2026-11-06
 - <a href="https://github.com/24601/rh-guard">24601/rh-guard</a> — last check 2026-11-21
-- <a href="https://github.com/trophee-bot/typesafe-oracles">trophee-bot/typesafe-oracles</a> — last check 2026-11-05
+- <a href="https://github.com/trophee-bot/typesafe-oracles">trophee-bot/typesafe-oracles</a> — last check 2026-12-05
 - <a href="https://github.com/sysadarsh/zerosweep">sysadarsh/zerosweep</a> — last check 2026-11-30
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-04
+- abide-video — HTTPError; attempted 2026-12-05
