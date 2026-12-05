@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1827 / 5064 |
-| Catalog entries (not all reviewed) | 6969 |
-| Last completed discovery pass (UTC) | 2026-12-05T08:04:20Z |
+| Reviewed / indexed / auto-discovered | 78 / 1826 / 5083 |
+| Catalog entries (not all reviewed) | 6987 |
+| Last completed discovery pass (UTC) | 2026-12-05T17:19:17Z |
 | Latest rotating repository metadata check | 2026-12-05 |
-| Repositories with a recorded metadata check | 6865 / 6865 |
-| Repositories unavailable at their last check (404/410) | 147 |
+| Repositories with a recorded metadata check | 6883 / 6883 |
+| Repositories unavailable at their last check (404/410) | 148 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/47497079300">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/47546997757">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -36,6 +36,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/fangligamedev/deskfront-jevlab">fangligamedev/deskfront-jevlab</a> — last check 2026-11-08
 - <a href="https://github.com/elialm94/driva">elialm94/driva</a> — last check 2026-11-08
 - <a href="https://github.com/YuyaForest/Dual-Spectrum-Phishing-Guardian">YuyaForest/Dual-Spectrum-Phishing-Guardian</a> — last check 2026-11-14
+- <a href="https://github.com/YoshibaTakumu/everything-jev">YoshibaTakumu/everything-jev</a> — last check 2026-12-05
 - <a href="https://github.com/echelong/evolve">echelong/evolve</a> — last check 2026-11-12
 - <a href="https://github.com/cassiomc1/fast-jev-compaction-alt">cassiomc1/fast-jev-compaction-alt</a> — last check 2026-11-06
 - <a href="https://github.com/fine5351/game-assistant">fine5351/game-assistant</a> — last check 2026-11-12
@@ -144,7 +145,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/yoredstorm/zent_rag">yoredstorm/zent_rag</a> — last check 2026-11-14
 - <a href="https://github.com/eriestra/almond-fastloop">eriestra/almond-fastloop</a> — last check 2026-11-08
 - <a href="https://github.com/kyrylosyzonenko/jev-browse">kyrylosyzonenko/jev-browse</a> — last check 2026-11-19
-- <a href="https://github.com/vlad-terin/jev-browser">vlad-terin/jev-browser</a> — last check 2026-11-05
+- <a href="https://github.com/vlad-terin/jev-browser">vlad-terin/jev-browser</a> — last check 2026-12-05
 - <a href="https://github.com/choxos/jev-reviewer">choxos/jev-reviewer</a> — last check 2026-11-06
 - <a href="https://github.com/OxygenAILab/FuckOpenCodeFree">OxygenAILab/FuckOpenCodeFree</a> — last check 2026-11-18
 - <a href="https://github.com/StarsailsClover/FuckOpenCodeFree">StarsailsClover/FuckOpenCodeFree</a> — last check 2026-11-20
@@ -159,7 +160,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/brudarko/jev-mac-voice">brudarko/jev-mac-voice</a> — last check 2026-11-06
 - <a href="https://github.com/Alex314618-create/JevRev">Alex314618-create/JevRev</a> — last check 2026-11-19
 - <a href="https://github.com/Mushroom-Systems/lichen">Mushroom-Systems/lichen</a> — last check 2026-11-08
-- <a href="https://github.com/usenotra/notra">usenotra/notra</a> — last check 2026-11-05
+- <a href="https://github.com/usenotra/notra">usenotra/notra</a> — last check 2026-12-05
 - <a href="https://github.com/kerryrm/systemANE">kerryrm/systemANE</a> — last check 2026-11-25
 - <a href="https://github.com/pinkroosterai/SystemOneSharp">pinkroosterai/SystemOneSharp</a> — last check 2026-11-26
 - <a href="https://github.com/kcb-swe-gh/typesafe-ai-jev">kcb-swe-gh/typesafe-ai-jev</a> — last check 2026-11-18
