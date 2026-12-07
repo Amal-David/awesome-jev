@@ -6,11 +6,11 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1827 / 5147 |
-| Catalog entries (not all reviewed) | 7052 |
-| Last completed discovery pass (UTC) | 2026-12-06T22:51:32Z |
-| Latest rotating repository metadata check | 2026-12-06 |
-| Repositories with a recorded metadata check | 6948 / 6948 |
+| Reviewed / indexed / auto-discovered | 78 / 1831 / 5165 |
+| Catalog entries (not all reviewed) | 7074 |
+| Last completed discovery pass (UTC) | 2026-12-07T08:36:48Z |
+| Latest rotating repository metadata check | 2026-12-07 |
+| Repositories with a recorded metadata check | 6970 / 6970 |
 | Repositories unavailable at their last check (404/410) | 148 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/47712452598">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/47781679432">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -178,4 +178,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-06
+- abide-video — HTTPError; attempted 2026-12-07
