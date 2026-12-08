@@ -468,7 +468,7 @@ https://github.com/user-attachments/assets/81650587-e3f1-4655-8213-ed5f6e120e9a
 <h4>A full Jev walkthrough</h4>
 <p>A longer introduction and practical demonstrations from Moritz.</p>
 <p><a href="https://www.youtube.com/watch?v=Nq_lu5QT-fI">▶ Watch on YouTube</a> · <a href="https://www.youtube.com/watch?v=Nq_lu5QT-fI">Source</a></p>
-<p><sub>Moritz | AI Systems — Linked video, not an independently reproduced tutorial. Title and creator metadata are checked through YouTube oEmbed when accessible.</sub></p>
+<p><sub>Moritz Kremb — Linked video, not an independently reproduced tutorial. Title and creator metadata are checked through YouTube oEmbed when accessible.</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://www.youtube.com/watch?v=9oWxrsRo4d8"><img src="https://i.ytimg.com/vi/9oWxrsRo4d8/hqdefault.jpg" alt="An email-classification walkthrough — creator preview; click to watch or inspect" width="480" loading="lazy"></a>
@@ -546,7 +546,7 @@ For more demos and skills, browse [Ship with Jev](https://www.shipwithjev.com/).
 <details>
 <summary>Refresh status</summary>
 
-**Last discovery:** 2026-12-07T08:36:48Z (UTC). **Latest repository metadata date:** 2026-12-07. **Unavailable repositories at last check:** 148. <a href="https://github.com/Amal-David/awesome-jev/blob/main/docs/STATUS.md">Coverage, failures and run receipts</a>.
+**Last discovery:** 2026-12-08T02:20:14Z (UTC). **Latest repository metadata date:** 2026-12-08. **Unavailable repositories at last check:** 149. <a href="https://github.com/Amal-David/awesome-jev/blob/main/docs/STATUS.md">Coverage, failures and run receipts</a>.
 
 The four-hour job updates the discovery catalog and checks a rotating set of links. It does not choose projects for the README. [Check history and coverage](https://github.com/Amal-David/awesome-jev/blob/main/docs/STATUS.md).
 
