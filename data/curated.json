@@ -883,5 +883,17 @@
     "kind": "direct-integration",
     "reviewed": "2026-10-09",
     "notes": "Official TypeSafe-maintained n8n community node. It sends selected text, JSON or the full input item plus typed questions to the configured TypeSafe endpoint, once per input item; use only workflow data approved for hosted processing. Choice confidence fallback, Noul uncertainty bands and Score routes are workflow controls, not accuracy guarantees. Custom base URLs are operator-controlled; bearer credentials are blocked from cross-origin redirects, but real keys still belong only on trusted HTTPS endpoints. Implementation, validation, error/fallback routing, example, mocked tests, CI/publish workflows and license were inspected at the pinned revision; its exact-head upstream CI succeeded. The time-limited n8n Cloud credit promotion is not treated as a permanent project feature. No package, dependency, n8n instance, test or paid inference ran here."
+  },
+  {
+    "repo": "huytieu/decision-model-leaderboard",
+    "name": "Decision Model Leaderboard",
+    "category": "research",
+    "description": "Head-to-head benchmark of TypeSafe Jev 1.14 against SubQ Snap 1.3, gemini-decision-1 and gpt-6-luna-decisions on five public datasets (1,200 calls, accuracy plus Brier and ECE), with an MCP server and CLI that pick a model for a given job.",
+    "evidence": "https://github.com/huytieu/decision-model-leaderboard/blob/main/bench/results.md",
+    "demo": "https://huytieu.github.io/decision-model-leaderboard/",
+    "license": "MIT",
+    "kind": "independent-evaluation",
+    "reviewed": "2026-12-10",
+    "notes": "Submitted by its maintainer. Author-run results, not an official TypeSafe benchmark. Needs API keys for the models it calls; the catalog and picker work offline."
   }
 ]

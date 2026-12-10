@@ -125879,6 +125879,22 @@
     "url": "https://github.com/Mapika/decider"
   },
   {
+    "category": "research",
+    "demo": "https://huytieu.github.io/decision-model-leaderboard/",
+    "description": "Head-to-head benchmark of TypeSafe Jev 1.14 against SubQ Snap 1.3, gemini-decision-1 and gpt-6-luna-decisions on five public datasets (1,200 calls, accuracy plus Brier and ECE), with an MCP server and CLI that pick a model for a given job.",
+    "evidence_level": "primary-source-reviewed",
+    "kind": "independent-evaluation",
+    "license": "MIT",
+    "name": "Decision Model Leaderboard",
+    "notes": "Submitted by its maintainer. Author-run results, not an official TypeSafe benchmark. Needs API keys for the models it calls; the catalog and picker work offline.",
+    "repo": "huytieu/decision-model-leaderboard",
+    "reviewed": "2026-12-10",
+    "sources": [
+      "https://github.com/huytieu/decision-model-leaderboard/blob/main/bench/results.md"
+    ],
+    "url": "https://github.com/huytieu/decision-model-leaderboard"
+  },
+  {
     "archived": false,
     "category": "research",
     "demo": "https://www.drborchers.com/en/blog/do-you-need-a-decision-model/",
