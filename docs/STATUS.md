@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1855 / 5341 |
-| Catalog entries (not all reviewed) | 7274 |
-| Last completed discovery pass (UTC) | 2026-12-13T08:44:11Z |
-| Latest rotating repository metadata check | 2026-12-13 |
-| Repositories with a recorded metadata check | 7170 / 7170 |
-| Repositories unavailable at their last check (404/410) | 156 |
+| Reviewed / indexed / auto-discovered | 78 / 1854 / 5365 |
+| Catalog entries (not all reviewed) | 7297 |
+| Last completed discovery pass (UTC) | 2026-12-14T03:53:07Z |
+| Latest rotating repository metadata check | 2026-12-14 |
+| Repositories with a recorded metadata check | 7193 / 7193 |
+| Repositories unavailable at their last check (404/410) | 158 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/49088592771">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/49208199920">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -30,7 +30,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/HsiangNianian/jev-turtle-soup">HsiangNianian/jev-turtle-soup</a> — last check 2026-11-29
 - <a href="https://github.com/AlexBabescu/ActionJev">AlexBabescu/ActionJev</a> — last check 2026-11-27
 - <a href="https://github.com/Ryder-MHumble/Awsome-Jev-Router">Ryder-MHumble/Awsome-Jev-Router</a> — last check 2026-12-09
-- <a href="https://github.com/raminaskerov/brownie">raminaskerov/brownie</a> — last check 2026-11-08
+- <a href="https://github.com/raminaskerov/brownie">raminaskerov/brownie</a> — last check 2026-12-14
 - <a href="https://github.com/ndolinschi/cartshield">ndolinschi/cartshield</a> — last check 2026-11-19
 - <a href="https://github.com/elberacasa/chimbometro">elberacasa/chimbometro</a> — last check 2026-12-11
 - <a href="https://github.com/delexw/claude-code-trace">delexw/claude-code-trace</a> — last check 2026-12-10
@@ -79,7 +79,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/kevin9327/jev-master">kevin9327/jev-master</a> — last check 2026-11-19
 - <a href="https://github.com/anderson188/jev-people-search-api-examples">anderson188/jev-people-search-api-examples</a> — last check 2026-11-28
 - <a href="https://github.com/fol2/jev-playground">fol2/jev-playground</a> — last check 2026-11-15
-- <a href="https://github.com/realdubb/jev-playground">realdubb/jev-playground</a> — last check 2026-11-08
+- <a href="https://github.com/realdubb/jev-playground">realdubb/jev-playground</a> — last check 2026-12-14
 - <a href="https://github.com/Raunaksplanet/jev-research-sept-2026">Raunaksplanet/jev-research-sept-2026</a> — last check 2026-12-05
 - <a href="https://github.com/grapefruit0205/jev-save">grapefruit0205/jev-save</a> — last check 2026-11-24
 - <a href="https://github.com/WXH666-bit/jev-tetris-lab">WXH666-bit/jev-tetris-lab</a> — last check 2026-11-14
@@ -88,7 +88,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/OmarAlaaeldein/jev-verifier-skill">OmarAlaaeldein/jev-verifier-skill</a> — last check 2026-12-04
 - <a href="https://github.com/Baran3575/jev-voice-android">Baran3575/jev-voice-android</a> — last check 2026-12-06
 - <a href="https://github.com/JYeswak/jev_playground">JYeswak/jev_playground</a> — last check 2026-11-18
-- <a href="https://github.com/RavenRepo/jevengineeringgate">RavenRepo/jevengineeringgate</a> — last check 2026-11-08
+- <a href="https://github.com/RavenRepo/jevengineeringgate">RavenRepo/jevengineeringgate</a> — last check 2026-12-14
 - <a href="https://github.com/ljbuturovic/jevgram">ljbuturovic/jevgram</a> — last check 2026-11-28
 - <a href="https://github.com/sethsaler/jevgram">sethsaler/jevgram</a> — last check 2026-11-23
 - <a href="https://github.com/ndolinschi/jevplay">ndolinschi/jevplay</a> — last check 2026-11-19
@@ -100,11 +100,13 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/remotehostai/jg">remotehostai/jg</a> — last check 2026-11-09
 - <a href="https://github.com/raindragon14/kalshi-diffusion-tracker">raindragon14/kalshi-diffusion-tracker</a> — last check 2026-12-05
 - <a href="https://github.com/kedi-lang/kedi-typesafe">kedi-lang/kedi-typesafe</a> — last check 2026-11-10
+- <a href="https://github.com/020909/KyrosLabs-Kepler-1">020909/KyrosLabs-Kepler-1</a> — last check 2026-12-14
 - <a href="https://github.com/Averis-T010NG/LadingLens">Averis-T010NG/LadingLens</a> — last check 2026-11-14
 - <a href="https://github.com/ndolinschi/lanebreak">ndolinschi/lanebreak</a> — last check 2026-11-19
 - <a href="https://github.com/MarcosCamara01/likely">MarcosCamara01/likely</a> — last check 2026-11-29
 - <a href="https://github.com/MI-1222/local-jev">MI-1222/local-jev</a> — last check 2026-11-22
 - <a href="https://github.com/vhpctnyd5x-lab/localai-16gb">vhpctnyd5x-lab/localai-16gb</a> — last check 2026-12-01
+- <a href="https://github.com/202wh/loving-artist-practice">202wh/loving-artist-practice</a> — last check 2026-12-14
 - <a href="https://github.com/gustavofullstack/macrix">gustavofullstack/macrix</a> — last check 2026-11-24
 - <a href="https://github.com/namimono/mc_jv_npc">namimono/mc_jv_npc</a> — last check 2026-11-23
 - <a href="https://github.com/ndolinschi/mcpmatch">ndolinschi/mcpmatch</a> — last check 2026-11-19
@@ -186,4 +188,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-13
+- abide-video — HTTPError; attempted 2026-12-14
