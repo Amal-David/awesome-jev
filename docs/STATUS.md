@@ -6,11 +6,11 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1854 / 5385 |
-| Catalog entries (not all reviewed) | 7317 |
+| Reviewed / indexed / auto-discovered | 79 / 1854 / 5385 |
+| Catalog entries (not all reviewed) | 7318 |
 | Last completed discovery pass (UTC) | 2026-12-14T21:12:36Z |
 | Latest rotating repository metadata check | 2026-12-14 |
-| Repositories with a recorded metadata check | 7213 / 7213 |
+| Repositories with a recorded metadata check | 7213 / 7214 |
 | Repositories unavailable at their last check (404/410) | 161 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
