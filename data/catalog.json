@@ -140963,11 +140963,11 @@
   },
   {
     "category": "research",
-    "description": "Hosted decision model from Nace that answers the System One request/response contract at its own endpoint. Not TypeSafe Jev weights.",
+    "description": "Hosted decision model from Nace that answers System One noul, choice and score questions at its own endpoint; it rejects box questions. Not TypeSafe Jev weights.",
     "evidence_level": "primary-source-reviewed",
     "kind": "independent-reproduction",
     "name": "Nace Drex",
-    "notes": "Submitted by its vendor, Nace. Nace-hosted model, not TypeSafe Jev weights. Requires a Nace API key; paid per input token. Endpoint https://console.nace.ai/v1/systemone, model id drex-latest (currently drex-max-v2); listed on OpenRouter's Decisions API as nace-ai/drex-max-v2. The TypeSafe SDKs reach it by changing the base URL. Requests send state and questions to Nace. Vendor-reported check on 2026-12-17: jkudish/jev-mcp 0.15.0 with JEV_PROVIDER=compatible, JEV_API_BASE_URL=https://console.nace.ai/v1/systemone and JEV_MCP_MODEL=drex-latest ran all 12 tools; not reproduced here. API compatibility does not establish equivalent quality.",
+    "notes": "Submitted by its vendor, Nace. Nace-hosted model, not TypeSafe Jev weights. Requires a Nace API key; paid per input token. Endpoint https://console.nace.ai/v1/systemone, model id drex-latest (currently drex-max-v2); listed on OpenRouter's Decisions API as nace-ai/drex-max-v2. The TypeSafe SDKs reach it with base URL https://console.nace.ai, a Nace API key and model drex-latest; without the model setting they send jev-latest, which Drex rejects with 422. Drex also rejects box questions with 422. Requests send state and questions to Nace. No implementation or weights for this hosted model are public, so no code, example or test was inspected; the review read Nace's setup page, TypeSafe migration guide (https://console.nace.ai/docs/drex/guides/migrate-from-typesafe) and System One API reference on 2026-12-17. Vendor-reported check on 2026-12-17: jkudish/jev-mcp 0.15.0 with JEV_PROVIDER=compatible, JEV_API_BASE_URL=https://console.nace.ai/v1/systemone and JEV_MCP_MODEL=drex-latest ran all 12 tools; not reproduced here. API compatibility does not establish equivalent quality.",
     "repo": null,
     "reviewed": "2026-12-17",
     "sources": [
