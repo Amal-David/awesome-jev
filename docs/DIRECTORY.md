@@ -131,7 +131,7 @@ For simple rules, parsing, or arithmetic, use code. A dedicated classifier may b
 - <a href="https://huggingface.co/Cloudflare/clef">Cloudflare Clef / Clef-flash</a> - Independent open-weight 27B and 9B multimodal decision models with a Jev-compatible API, for local use or hosted Workers AI inference.
 - <a href="https://huggingface.co/cua-ai/cua-s1-forms">CUA-S1-FORMS (independent specialist)</a> - Cua&#x27;s independent form-filling model and dataset. Not a general desktop agent or official Jev weights.
 - <a href="https://github.com/vinnylarouge/jevlike">Jevlike (independent option scorer)</a> - Independent one-pass option scorer with training code and game examples. Not TypeSafe Jev.
-- <a href="https://console.nace.ai/docs/integrations/jev-tools">Nace Drex</a> - Hosted decision model from Nace that answers the System One request/response contract at its own endpoint. Not TypeSafe Jev weights.
+- <a href="https://console.nace.ai/docs/integrations/jev-tools">Nace Drex</a> - Hosted decision model from Nace that answers System One noul, choice and score questions at its own endpoint; it rejects box questions. Not TypeSafe Jev weights.
 - <a href="https://github.com/FeiLiuEM/open-medical-jev">Open Medical Jev</a> - Independent frozen-model medical decision router using two local Qwen readers, confidence fusion, a Chow gate, and conformal candidate sets.
 - <a href="https://github.com/ekzhang/openjev-sglang">OpenJev SGLang</a> - Independent typed-decision server using open models and SGLang. Not official Jev weights.
 - <a href="https://github.com/FeiLiuEM/tetrajev">TetraJev</a> - Independent research recipes combining letter and per-option readouts from two frozen local models, with agreement-based decision routing.
