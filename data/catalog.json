@@ -130320,6 +130320,20 @@
     "url": "https://github.com/Mapika/decider"
   },
   {
+    "category": "research",
+    "description": "Independent, self-hosted System One-compatible runtime: answers typed Noul, Choice and Score questions behind /v1/systemone with a cheap-to-strong cascade, temperature calibration and conformal certificates.",
+    "evidence_level": "primary-source-reviewed",
+    "license": "Apache-2.0",
+    "name": "decision-cascade",
+    "notes": "Independent implementation; not affiliated with TypeSafe.",
+    "repo": "slavabars/decision-cascade",
+    "reviewed": "2026-12-15",
+    "sources": [
+      "https://github.com/slavabars/decision-cascade/blob/main/docs/en/comparison.md"
+    ],
+    "url": "https://github.com/slavabars/decision-cascade"
+  },
+  {
     "archived": false,
     "category": "research",
     "demo": "https://www.drborchers.com/en/blog/do-you-need-a-decision-model/",

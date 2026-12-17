@@ -883,5 +883,15 @@
     "kind": "direct-integration",
     "reviewed": "2026-10-09",
     "notes": "Official TypeSafe-maintained n8n community node. It sends selected text, JSON or the full input item plus typed questions to the configured TypeSafe endpoint, once per input item; use only workflow data approved for hosted processing. Choice confidence fallback, Noul uncertainty bands and Score routes are workflow controls, not accuracy guarantees. Custom base URLs are operator-controlled; bearer credentials are blocked from cross-origin redirects, but real keys still belong only on trusted HTTPS endpoints. Implementation, validation, error/fallback routing, example, mocked tests, CI/publish workflows and license were inspected at the pinned revision; its exact-head upstream CI succeeded. The time-limited n8n Cloud credit promotion is not treated as a permanent project feature. No package, dependency, n8n instance, test or paid inference ran here."
+  },
+  {
+    "repo": "slavabars/decision-cascade",
+    "name": "decision-cascade",
+    "category": "research",
+    "description": "Independent, self-hosted System One-compatible runtime: answers typed Noul, Choice and Score questions behind /v1/systemone with a cheap-to-strong cascade, temperature calibration and conformal certificates.",
+    "evidence": "https://github.com/slavabars/decision-cascade/blob/main/docs/en/comparison.md",
+    "reviewed": "2026-12-15",
+    "license": "Apache-2.0",
+    "notes": "Independent implementation; not affiliated with TypeSafe."
   }
 ]
