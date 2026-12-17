@@ -6,8 +6,8 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1866 / 5513 |
-| Catalog entries (not all reviewed) | 7457 |
+| Reviewed / indexed / auto-discovered | 79 / 1866 / 5513 |
+| Catalog entries (not all reviewed) | 7458 |
 | Last completed discovery pass (UTC) | 2026-12-17T20:40:16Z |
 | Latest rotating repository metadata check | 2026-12-17 |
 | Repositories with a recorded metadata check | 7353 / 7353 |
