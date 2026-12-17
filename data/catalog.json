@@ -140962,6 +140962,20 @@
     "url": "https://github.com/youdotcom-oss/n8n-ai-brief-workflow"
   },
   {
+    "category": "research",
+    "description": "Hosted decision model from Nace that answers the System One request/response contract at its own endpoint. Not TypeSafe Jev weights.",
+    "evidence_level": "primary-source-reviewed",
+    "kind": "independent-reproduction",
+    "name": "Nace Drex",
+    "notes": "Submitted by its vendor, Nace. Nace-hosted model, not TypeSafe Jev weights. Requires a Nace API key; paid per input token. Endpoint https://console.nace.ai/v1/systemone, model id drex-latest (currently drex-max-v2); listed on OpenRouter's Decisions API as nace-ai/drex-max-v2. The TypeSafe SDKs reach it by changing the base URL. Requests send state and questions to Nace. Vendor-reported check on 2026-12-17: jkudish/jev-mcp 0.15.0 with JEV_PROVIDER=compatible, JEV_API_BASE_URL=https://console.nace.ai/v1/systemone and JEV_MCP_MODEL=drex-latest ran all 12 tools; not reproduced here. API compatibility does not establish equivalent quality.",
+    "repo": null,
+    "reviewed": "2026-12-17",
+    "sources": [
+      "https://console.nace.ai/docs/integrations/jev-tools"
+    ],
+    "url": "https://console.nace.ai/docs/integrations/jev-tools"
+  },
+  {
     "archived": false,
     "category": "research",
     "description": "A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline.",
