@@ -883,5 +883,15 @@
     "kind": "direct-integration",
     "reviewed": "2026-10-09",
     "notes": "Official TypeSafe-maintained n8n community node. It sends selected text, JSON or the full input item plus typed questions to the configured TypeSafe endpoint, once per input item; use only workflow data approved for hosted processing. Choice confidence fallback, Noul uncertainty bands and Score routes are workflow controls, not accuracy guarantees. Custom base URLs are operator-controlled; bearer credentials are blocked from cross-origin redirects, but real keys still belong only on trusted HTTPS endpoints. Implementation, validation, error/fallback routing, example, mocked tests, CI/publish workflows and license were inspected at the pinned revision; its exact-head upstream CI succeeded. The time-limited n8n Cloud credit promotion is not treated as a permanent project feature. No package, dependency, n8n instance, test or paid inference ran here."
+  },
+  {
+    "url": "https://console.nace.ai/docs/integrations/jev-tools",
+    "name": "Nace Drex",
+    "category": "research",
+    "description": "Hosted decision model from Nace that answers System One noul, choice and score questions at its own endpoint; it rejects box questions. Not TypeSafe Jev weights.",
+    "evidence": "https://console.nace.ai/docs/integrations/jev-tools",
+    "kind": "independent-reproduction",
+    "reviewed": "2026-12-17",
+    "notes": "Submitted by its vendor, Nace. Nace-hosted model, not TypeSafe Jev weights. Requires a Nace API key; paid per input token. Endpoint https://console.nace.ai/v1/systemone, model id drex-latest (currently drex-max-v2); listed on OpenRouter's Decisions API as nace-ai/drex-max-v2. The TypeSafe SDKs reach it with base URL https://console.nace.ai, a Nace API key and model drex-latest; without the model setting they send jev-latest, which Drex rejects with 422. Drex also rejects box questions with 422. Requests send state and questions to Nace. No implementation or weights for this hosted model are public, so no code, example or test was inspected; the review read Nace's setup page, TypeSafe migration guide (https://console.nace.ai/docs/drex/guides/migrate-from-typesafe) and System One API reference on 2026-12-17. Vendor-reported check on 2026-12-17: jkudish/jev-mcp 0.15.0 with JEV_PROVIDER=compatible, JEV_API_BASE_URL=https://console.nace.ai/v1/systemone and JEV_MCP_MODEL=drex-latest ran all 12 tools; not reproduced here. API compatibility does not establish equivalent quality."
   }
 ]
