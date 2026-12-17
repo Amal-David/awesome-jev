@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 79 / 1854 / 5385 |
-| Catalog entries (not all reviewed) | 7318 |
-| Last completed discovery pass (UTC) | 2026-12-14T21:12:36Z |
-| Latest rotating repository metadata check | 2026-12-14 |
-| Repositories with a recorded metadata check | 7213 / 7214 |
-| Repositories unavailable at their last check (404/410) | 161 |
+| Reviewed / indexed / auto-discovered | 79 / 1869 / 5488 |
+| Catalog entries (not all reviewed) | 7436 |
+| Last completed discovery pass (UTC) | 2026-12-17T15:13:00Z |
+| Latest rotating repository metadata check | 2026-12-17 |
+| Repositories with a recorded metadata check | 7331 / 7332 |
+| Repositories unavailable at their last check (404/410) | 164 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/49393729945">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50085067998">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -71,9 +71,11 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/kofanlabs/jev-browser-chrome">kofanlabs/jev-browser-chrome</a> — last check 2026-11-29
 - <a href="https://github.com/Gazer2020/jev-btzsc">Gazer2020/jev-btzsc</a> — last check 2026-11-20
 - <a href="https://github.com/calebvergene/jev-control-mac">calebvergene/jev-control-mac</a> — last check 2026-11-12
+- <a href="https://github.com/virtualman333/jev-decision-arena">virtualman333/jev-decision-arena</a> — last check 2026-12-16
 - <a href="https://github.com/LIDR-academy/jev-demo">LIDR-academy/jev-demo</a> — last check 2026-11-16
 - <a href="https://github.com/everyai-com/jev-directory">everyai-com/jev-directory</a> — last check 2026-12-11
 - <a href="https://github.com/MokiMeow/jev-fabric">MokiMeow/jev-fabric</a> — last check 2026-12-04
+- <a href="https://github.com/work4life2/jev-fc-buddy">work4life2/jev-fc-buddy</a> — last check 2026-12-16
 - <a href="https://github.com/Patrick-SCH03/jev-issue-radar">Patrick-SCH03/jev-issue-radar</a> — last check 2026-12-09
 - <a href="https://github.com/Nolane-x/JEV-language">Nolane-x/JEV-language</a> — last check 2026-12-02
 - <a href="https://github.com/STiFLeR7/Jev-LLM-Playground">STiFLeR7/Jev-LLM-Playground</a> — last check 2026-12-10
@@ -169,6 +171,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/qianyuxiang-369/pi-jev-governor">qianyuxiang-369/pi-jev-governor</a> — last check 2026-12-02
 - <a href="https://github.com/eachann1024/pi-jev-reply">eachann1024/pi-jev-reply</a> — last check 2026-12-06
 - <a href="https://github.com/rajdhakad9826/routeKit">rajdhakad9826/routeKit</a> — last check 2026-11-21
+- <a href="https://github.com/Agnuxo1/Universal-Cognitive-Architecture-JEV-v2">Agnuxo1/Universal-Cognitive-Architecture-JEV-v2</a> — last check 2026-12-16
 - <a href="https://github.com/ThePikey/AOS_GLM_language">ThePikey/AOS_GLM_language</a> — last check 2026-11-11
 - <a href="https://github.com/lsp199308/Jev-Chat-for-WeChat">lsp199308/Jev-Chat-for-WeChat</a> — last check 2026-12-12
 - <a href="https://github.com/brudarko/jev-mac-voice">brudarko/jev-mac-voice</a> — last check 2026-12-06
@@ -191,4 +194,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-14
+- abide-video — HTTPError; attempted 2026-12-17
