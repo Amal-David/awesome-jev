@@ -1344,25 +1344,6 @@
   {
     "archived": false,
     "category": "games",
-    "demo": "https://x402check.xyz",
-    "description": "x402 risk-check provider: signed pre-payment verdicts — OFAC, phishing feeds, transaction simulation, drainer-kit code, and our own EIP-7702 kit watch (poisoners, sweepers). $0.001 per check with prepaid credits; per call via x402 from $0.0035.",
-    "evidence_level": "community-indexed",
-    "language": "TypeScript",
-    "license": "MIT",
-    "metadata_checked": "2026-11-27",
-    "name": "jev-risk-check-provider",
-    "pushed_at": "2026-11-26T15:14:22Z",
-    "repo": "caiovicentino/jev-risk-check-provider",
-    "repository_status": "accessible",
-    "sources": [
-      "https://github.com/hellogumbo/awesome-jev"
-    ],
-    "stars": 12,
-    "url": "https://github.com/caiovicentino/jev-risk-check-provider"
-  },
-  {
-    "archived": false,
-    "category": "games",
     "description": "An experimental Snake environment where the game engine owns deterministic rules and TypeSafe AI's Jev makes the movement decision from structured state on every tick.",
     "evidence_level": "community-indexed",
     "language": "Python",
@@ -1516,6 +1497,25 @@
     ],
     "stars": 4,
     "url": "https://github.com/HsiangNianian/jev-turtle-soup"
+  },
+  {
+    "archived": false,
+    "category": "games",
+    "demo": "https://primorlee.github.io/JEV-WAM/",
+    "description": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+    "evidence_level": "community-indexed",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "metadata_checked": "2026-12-17",
+    "name": "JEV-WAM",
+    "pushed_at": "2026-12-15T16:03:20Z",
+    "repo": "primorLee/JEV-WAM",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 6,
+    "url": "https://github.com/primorLee/JEV-WAM"
   },
   {
     "archived": false,
@@ -3383,6 +3383,25 @@
     ],
     "stars": 8,
     "url": "https://github.com/linny006/agent-eval-harness"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "Evaluating a real tool-using AI agent with code checks, a calibrated Jev judge and an LLM judge, wired into CI",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "not-detected",
+    "metadata_checked": "2026-12-17",
+    "name": "agent-eval-jev",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-10-26T23:59:30Z",
+    "repo": "criguex/agent-eval-jev",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/criguex/agent-eval-jev/blob/main/README.md"
+    ],
+    "stars": 1,
+    "url": "https://github.com/criguex/agent-eval-jev"
   },
   {
     "archived": false,
@@ -8965,6 +8984,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "用 ego-browser + Jev 执行 B 端 Web 测试：给一个入口地址和用例描述，每个用例在独立工作目录留下截图、步骤时间线与结论，并生成可离线打开的可视化看板。",
+    "evidence_level": "readme-matched",
+    "language": "JavaScript",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "b2b-web-test",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-27T15:35:44Z",
+    "repo": "Buex007/b2b-web-test",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/Buex007/b2b-web-test/blob/main/README.md"
+    ],
+    "stars": 2,
+    "url": "https://github.com/Buex007/b2b-web-test"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "Jev-powered operations decision support for Backstage: readiness checks, incident triage, change review, template and team recommendations, and catalog reranking.",
     "evidence_level": "readme-matched",
     "language": "TypeScript",
@@ -11758,6 +11796,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "Lightweight AI agents. Built in Rust. Declared in JSON.",
+    "evidence_level": "readme-matched",
+    "language": "Rust",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "cargo-ai",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-12-17T05:11:54Z",
+    "repo": "cargo-ai/cargo-ai",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/cargo-ai/cargo-ai/blob/develop/README.md"
+    ],
+    "stars": 6,
+    "url": "https://github.com/cargo-ai/cargo-ai"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "See the linked source for implementation details.",
     "evidence_level": "readme-matched",
     "language": "JavaScript",
@@ -12478,6 +12535,25 @@
     ],
     "stars": 1,
     "url": "https://github.com/senoldogann/chatgpt-system"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "Polite, exhaustive tap of Kalshi live-market chat: AIMD adaptive polling that hears the whole venue without overwhelming it. Position-annotated NDJSON stream.",
+    "evidence_level": "readme-matched",
+    "language": "Rust",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "chathound",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-27T05:08:20Z",
+    "repo": "copyleftdev/chathound",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/copyleftdev/chathound/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/copyleftdev/chathound"
   },
   {
     "archived": false,
@@ -16348,6 +16424,25 @@
     ],
     "stars": 0,
     "url": "https://github.com/Sarishc/darwin-ux"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "See the linked source for implementation details.",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "not-detected",
+    "metadata_checked": "2026-12-17",
+    "name": "data-intelligence-platform",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-10-02T11:01:01Z",
+    "repo": "Cubix33/data-intelligence-platform",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/Cubix33/data-intelligence-platform/blob/main/README.md"
+    ],
+    "stars": 1,
+    "url": "https://github.com/Cubix33/data-intelligence-platform"
   },
   {
     "archived": false,
@@ -20328,6 +20423,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "Eikos-27B vs Jev: live paper trading on Hyperliquid. Real prices, simulated money, rules hashed before the start.",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "eikos-arena",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-27T13:27:12Z",
+    "repo": "caiovicentino/eikos-arena",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/caiovicentino/eikos-arena/blob/main/README.md"
+    ],
+    "stars": 8,
+    "url": "https://github.com/caiovicentino/eikos-arena"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "See the linked source for implementation details.",
     "evidence_level": "readme-matched",
     "language": "Rust",
@@ -20716,6 +20830,25 @@
     ],
     "stars": 0,
     "url": "https://github.com/ebiebimanman/Emojichao"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "See the linked source for implementation details.",
+    "evidence_level": "readme-matched",
+    "language": "JavaScript",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "emotion-system",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-28T15:43:10Z",
+    "repo": "bvsden/emotion-system",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/bvsden/emotion-system/blob/main/README.md"
+    ],
+    "stars": 22,
+    "url": "https://github.com/bvsden/emotion-system"
   },
   {
     "archived": false,
@@ -21248,6 +21381,25 @@
     ],
     "stars": 0,
     "url": "https://github.com/YoshibaTakumu/everything-jev"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "Version-aware evidence decisions for RAG assistants using Jev, with inspectable routing, bounded recovery, and reproducible evaluation.",
+    "evidence_level": "readme-matched",
+    "language": null,
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "evidence-scope",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-26T23:58:03Z",
+    "repo": "chinmay29/evidence-scope",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/chinmay29/evidence-scope/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/chinmay29/evidence-scope"
   },
   {
     "archived": false,
@@ -23205,6 +23357,25 @@
     ],
     "stars": 1,
     "url": "https://github.com/aniruddha2004/flowrace"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "See the linked source for implementation details.",
+    "evidence_level": "readme-matched",
+    "language": "C++",
+    "license": "not-detected",
+    "metadata_checked": "2026-12-17",
+    "name": "Flowstate",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-10-27T20:13:47Z",
+    "repo": "ColeSlad/Flowstate",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/ColeSlad/Flowstate/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/ColeSlad/Flowstate"
   },
   {
     "archived": false,
@@ -31428,6 +31599,25 @@
     "description": "See the linked source for implementation details.",
     "evidence_level": "readme-matched",
     "language": "Python",
+    "license": "NOASSERTION",
+    "metadata_checked": "2026-12-17",
+    "name": "jev",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-27T05:12:44Z",
+    "repo": "cdrimy/jev",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/cdrimy/jev/blob/main/README.md"
+    ],
+    "stars": 1,
+    "url": "https://github.com/cdrimy/jev"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "See the linked source for implementation details.",
+    "evidence_level": "readme-matched",
+    "language": "Python",
     "license": "not-detected",
     "metadata_checked": "2026-11-17",
     "name": "jev",
@@ -32226,6 +32416,24 @@
     ],
     "stars": 1,
     "url": "https://github.com/Jev27B/JEV-27B-Desktop"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "JEV-27B-Desktop local GGUF runner and Q4/Q8 VRAM quant planner for JEV 27B instruct and vision-language sessions via Ollama.",
+    "evidence_level": "community-indexed",
+    "language": "Rust",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "JEV-27B-Desktop (JEV-27B)",
+    "pushed_at": "2026-12-16T15:12:43Z",
+    "repo": "JEV-27B/JEV-27B-Desktop",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 1,
+    "url": "https://github.com/JEV-27B/JEV-27B-Desktop"
   },
   {
     "archived": false,
@@ -36638,6 +36846,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "Clean mysterious macOS System Data. Nexora’s mandatory local-model investigation, human-reviewed cleanup, and model-ready installation.",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "metadata_checked": "2026-12-13",
+    "name": "jev-clean",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-12-13T07:14:23Z",
+    "repo": "chengyixu/jev-clean",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/chengyixu/jev-clean/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/chengyixu/jev-clean"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "跨平台磁盘清理工具：把「可以放心删」变得可信。零第三方依赖，五级判定，默认可撤回。",
     "evidence_level": "readme-matched",
     "language": "Python",
@@ -38732,6 +38959,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "Zero-dependency System 1 decision engine, calibrated guardrails, and token optimization client for Jev (TypeSafe AI)",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "jev-decision",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-10-18T10:21:05Z",
+    "repo": "Coding-Dev-Tools/jev-decision",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/Coding-Dev-Tools/jev-decision/blob/main/README.md"
+    ],
+    "stars": 1,
+    "url": "https://github.com/Coding-Dev-Tools/jev-decision"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "Same maze, same rules, N decision backends. A zero-key, zero-dependency arena that measures Jev / LLM / local decision models on speed, cost, calibration error (ECE) and invalid-output rate.",
     "evidence_level": "readme-matched",
     "language": "HTML",
@@ -40189,6 +40435,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "Structured-state driving with the official TypeSafe JEV API and AlpaSim.",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "JEV-Drive",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-28T15:30:53Z",
+    "repo": "CATS-Lab/JEV-Drive",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/CATS-Lab/JEV-Drive/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/CATS-Lab/JEV-Drive"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "A 3D driving simulator where Jev, TypeSafe's decision model, chooses what the car does. Code eye or Gemini camera eye, code reflexes, an evaluation harness.",
     "evidence_level": "readme-matched",
     "language": "Python",
@@ -40413,6 +40678,25 @@
     ],
     "stars": 0,
     "url": "https://github.com/betta-labs/jev-ecommerce-demo"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "E-commerce review classification with TypeSafe's Jev: Google Sheets → typed decisions (topic, sentiment, defect/refund flags) with calibrated confidence → BI dashboard. Includes accuracy, calibration and cost benchmarks vs. an LLM.",
+    "evidence_level": "readme-matched",
+    "language": "TypeScript",
+    "license": "not-detected",
+    "metadata_checked": "2026-12-17",
+    "name": "jev-ecommerce-reviews",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-11-05T22:30:15Z",
+    "repo": "Chetax/jev-ecommerce-reviews",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/Chetax/jev-ecommerce-reviews/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/Chetax/jev-ecommerce-reviews"
   },
   {
     "archived": false,
@@ -44468,6 +44752,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "Experimental Safari WebDriver adapter for Jev Ultrafast. Native Safari validation pending; macOS testers welcome.",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "jev-in-safari",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-27T22:12:59Z",
+    "repo": "Charlescui89/jev-in-safari",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/Charlescui89/jev-in-safari/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/Charlescui89/jev-in-safari"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "Researching how Jev can accelerate tasks that rely on LLM decision-making.",
     "evidence_level": "readme-matched",
     "language": "Python",
@@ -46161,6 +46464,27 @@
     ],
     "stars": 22,
     "url": "https://github.com/stas4000/jev-linkmap"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "demo": "https://jevlint.dev",
+    "description": "A fuzzy linter for coding agents. It checks the code your agent writes against your team's best practices while the agent is still working, not at code review.",
+    "evidence_level": "readme-matched",
+    "language": "HTML",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "jev-lint",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-12-10T14:51:27Z",
+    "repo": "ckorhonen/jev-lint",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/ckorhonen/jev-lint/blob/main/README.md",
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 21,
+    "url": "https://github.com/ckorhonen/jev-lint"
   },
   {
     "archived": false,
@@ -48232,6 +48556,25 @@
     ],
     "stars": 1,
     "url": "https://github.com/Gackson/jev-olympics"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "How many good parts does PatchCore need to beat a VLM that has seen none? Jev-Omni and Gemma 4 12B zero-shot vs PatchCore on VisA.",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "metadata_checked": "2026-12-17",
+    "name": "jev-omni-inspection",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-10-16T13:04:46Z",
+    "repo": "CondadosAI/jev-omni-inspection",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/CondadosAI/jev-omni-inspection/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/CondadosAI/jev-omni-inspection"
   },
   {
     "archived": false,
@@ -51940,6 +52283,27 @@
     ],
     "stars": 0,
     "url": "https://github.com/icf1re/jev-rime-rerank"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "demo": "https://x402check.xyz",
+    "description": "x402 risk-check provider: signed pre-payment verdicts — OFAC, phishing feeds, transaction simulation, drainer-kit code, and our own EIP-7702 kit watch (poisoners, sweepers). $0.001 per check with prepaid credits; per call via x402 from $0.0035.",
+    "evidence_level": "readme-matched",
+    "language": "TypeScript",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "jev-risk-check-provider",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-12-16T15:59:01Z",
+    "repo": "caiovicentino/jev-risk-check-provider",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/caiovicentino/jev-risk-check-provider/blob/main/README.md",
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 12,
+    "url": "https://github.com/caiovicentino/jev-risk-check-provider"
   },
   {
     "archived": false,
@@ -63497,6 +63861,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "TypeSafe-compatible System One API server backed by JevK5 on llama-server",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "not-detected",
+    "metadata_checked": "2026-12-17",
+    "name": "jevk5-typesafe-server",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-27T16:45:05Z",
+    "repo": "Code2qing/jevk5-typesafe-server",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/Code2qing/jevk5-typesafe-server/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/Code2qing/jevk5-typesafe-server"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "Codex plugin that preserves useful conversation excerpts alongside the summary after context compaction.",
     "evidence_level": "readme-matched",
     "language": "TypeScript",
@@ -63949,25 +64332,6 @@
     ],
     "stars": 52,
     "url": "https://github.com/tsale/jevline"
-  },
-  {
-    "archived": false,
-    "category": "demos",
-    "description": "A linting tool combining static analysis and Jev queries to help improve... Jev queries",
-    "evidence_level": "readme-matched",
-    "language": "Python",
-    "license": "MIT",
-    "metadata_checked": "2026-11-15",
-    "name": "jevlint",
-    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
-    "pushed_at": "2026-09-25T20:29:00Z",
-    "repo": "Fox-Islam/jevlint",
-    "repository_status": "accessible",
-    "sources": [
-      "https://github.com/Fox-Islam/jevlint/blob/main/README.md"
-    ],
-    "stars": 2,
-    "url": "https://github.com/Fox-Islam/jevlint"
   },
   {
     "archived": false,
@@ -68204,6 +68568,25 @@
     ],
     "stars": 8,
     "url": "https://github.com/usejul/jul"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "See the linked source for implementation details.",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "not-detected",
+    "metadata_checked": "2026-12-17",
+    "name": "julia-systemone-api",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-27T05:15:59Z",
+    "repo": "chik4ge-homelab/julia-systemone-api",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/chik4ge-homelab/julia-systemone-api/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/chik4ge-homelab/julia-systemone-api"
   },
   {
     "archived": false,
@@ -73285,6 +73668,25 @@
     ],
     "stars": 0,
     "url": "https://github.com/George5562/london-city-ff"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "A durable agent organization that makes verified progress on software missions spanning days to weeks (Python + Go, Temporal, git as source of truth).",
+    "evidence_level": "readme-matched",
+    "language": "Go",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "long-horizon-agent",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-12-07T17:23:47Z",
+    "repo": "calvinchengx/long-horizon-agent",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/calvinchengx/long-horizon-agent/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/calvinchengx/long-horizon-agent"
   },
   {
     "archived": false,
@@ -79512,27 +79914,6 @@
     ],
     "stars": 220,
     "url": "https://github.com/kunpengtalk/OmniStudio"
-  },
-  {
-    "archived": false,
-    "category": "demos",
-    "demo": "https://www.npmjs.com/package/omo-jev-plugin",
-    "description": "Jev-powered decision support for OmO and senpi agents",
-    "evidence_level": "readme-matched",
-    "language": "TypeScript",
-    "license": "MIT",
-    "metadata_checked": "2026-12-16",
-    "name": "omo-jev-plugin",
-    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
-    "pushed_at": "2026-10-06T02:03:05Z",
-    "repo": "brianhong-dev/omo-jev-plugin",
-    "repository_status": "accessible",
-    "sources": [
-      "https://github.com/brianhong-dev/omo-jev-plugin/blob/main/README.md",
-      "https://github.com/hellogumbo/awesome-jev"
-    ],
-    "stars": 28,
-    "url": "https://github.com/brianhong-dev/omo-jev-plugin"
   },
   {
     "archived": false,
@@ -88164,6 +88545,25 @@
     ],
     "stars": 0,
     "url": "https://github.com/lucarizzo03/raised"
+  },
+  {
+    "archived": false,
+    "category": "demos",
+    "description": "Report potholes and clogged catch basins in New Orleans — AI-assisted 311 reporting on AWS",
+    "evidence_level": "readme-matched",
+    "language": "TypeScript",
+    "license": "not-detected",
+    "metadata_checked": "2026-12-17",
+    "name": "rapport",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-10-02T18:33:50Z",
+    "repo": "bshelling/rapport",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/bshelling/rapport/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/bshelling/rapport"
   },
   {
     "archived": true,
@@ -108167,6 +108567,25 @@
   {
     "archived": false,
     "category": "demos",
+    "description": "Zenn の検証記事で使った測定コードと生データ",
+    "evidence_level": "readme-matched",
+    "language": "Python",
+    "license": "MIT",
+    "metadata_checked": "2026-12-06",
+    "name": "zenn-code",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-12-06T12:38:44Z",
+    "repo": "ccie26302/zenn-code",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/ccie26302/zenn-code/blob/main/README.md"
+    ],
+    "stars": 0,
+    "url": "https://github.com/ccie26302/zenn-code"
+  },
+  {
+    "archived": false,
+    "category": "demos",
     "description": "RAG con IA",
     "evidence_level": "readme-matched",
     "language": "Python",
@@ -111451,6 +111870,24 @@
   {
     "archived": false,
     "category": "browser",
+    "description": "Extensão do Chrome que oculta da timeline do X os posts que não são do seu interesse, usando o Jev da TypeSafe.",
+    "evidence_level": "community-indexed",
+    "language": "JavaScript",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "x-filter",
+    "pushed_at": "2026-12-16T14:19:06Z",
+    "repo": "dfolloni82/x-filter",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 10,
+    "url": "https://github.com/dfolloni82/x-filter"
+  },
+  {
+    "archived": false,
+    "category": "browser",
     "demo": "https://xrf.ship2market.ai/",
     "description": "Chrome extension: collapse spam, bait, off-topic and AI-filler replies on X. Local rules + TypeSafe Jev, learns from what you hide.",
     "evidence_level": "community-indexed",
@@ -112368,6 +112805,25 @@
     ],
     "stars": 5,
     "url": "https://github.com/aiden-guan/courtvision"
+  },
+  {
+    "archived": false,
+    "category": "agents",
+    "demo": "https://urzuahq.github.io/",
+    "description": "Tooling for coding-agent harnesses to ask a decision model about the session. Claude Code and Codex with SubQ Snap today, Codex run live in shadow only; TypeSafe Jev and Levanto Sage configured, not yet called.",
+    "evidence_level": "community-indexed",
+    "language": "TypeScript",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "decision-agent-kit",
+    "pushed_at": "2026-12-16T21:12:15Z",
+    "repo": "urzuahq/decision-agent-kit",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 1,
+    "url": "https://github.com/urzuahq/decision-agent-kit"
   },
   {
     "archived": false,
@@ -115200,25 +115656,6 @@
   {
     "archived": false,
     "category": "agents",
-    "demo": "https://jevlint.dev",
-    "description": "A fuzzy linter for coding agents. It checks the code your agent writes against your team's best practices while the agent is still working, not at code review.",
-    "evidence_level": "community-indexed",
-    "language": "HTML",
-    "license": "MIT",
-    "metadata_checked": "2026-11-27",
-    "name": "jev-lint (ckorhonen)",
-    "pushed_at": "2026-11-27T00:09:54Z",
-    "repo": "ckorhonen/jev-lint",
-    "repository_status": "accessible",
-    "sources": [
-      "https://github.com/hellogumbo/awesome-jev"
-    ],
-    "stars": 19,
-    "url": "https://github.com/ckorhonen/jev-lint"
-  },
-  {
-    "archived": false,
-    "category": "agents",
     "demo": "https://jevlint.vayun.net",
     "description": "Lint a Markdown knowledge base (Obsidian vault or LLM wiki) for contradictions, stale claims, unresolved markers and missing pages, using TypeSafe Jev",
     "evidence_level": "community-indexed",
@@ -117247,6 +117684,27 @@
   {
     "archived": false,
     "category": "agents",
+    "demo": "https://fox-islam.github.io/jevlint/",
+    "description": "A linting tool combining static analysis and Jev queries to help improve... Jev queries",
+    "evidence_level": "community-indexed",
+    "language": "Python",
+    "license": "MIT",
+    "metadata_checked": "2026-11-15",
+    "name": "jevlint (Fox-Islam)",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-09-25T20:29:00Z",
+    "repo": "Fox-Islam/jevlint",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev",
+      "https://github.com/Fox-Islam/jevlint/blob/main/README.md"
+    ],
+    "stars": 2,
+    "url": "https://github.com/Fox-Islam/jevlint"
+  },
+  {
+    "archived": false,
+    "category": "agents",
     "description": "The agent loop where decisions don't cost a large language model call. Zero deps, runs offline, no API key needed.",
     "evidence_level": "community-indexed",
     "language": "TypeScript",
@@ -118039,6 +118497,27 @@
     ],
     "stars": 14,
     "url": "https://github.com/bartlomein/oko"
+  },
+  {
+    "archived": false,
+    "category": "agents",
+    "demo": "https://www.npmjs.com/package/omo-jev-plugin",
+    "description": "Jev-powered decision support for OmO and senpi agents",
+    "evidence_level": "community-indexed",
+    "language": "TypeScript",
+    "license": "MIT",
+    "metadata_checked": "2026-12-16",
+    "name": "omo-jev-plugin",
+    "notes": "Automatically matched explicit Jev and TypeSafe/System One references. Category and claims need editorial review.",
+    "pushed_at": "2026-10-06T02:03:05Z",
+    "repo": "brianhong-dev/omo-jev-plugin",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev",
+      "https://github.com/brianhong-dev/omo-jev-plugin/blob/main/README.md"
+    ],
+    "stars": 28,
+    "url": "https://github.com/brianhong-dev/omo-jev-plugin"
   },
   {
     "archived": false,
@@ -120057,7 +120536,7 @@
     "evidence_level": "primary-source-reviewed",
     "language": "Python",
     "license": "MIT",
-    "metadata_checked": "2026-11-10",
+    "metadata_checked": "2026-12-17",
     "name": "Winnow",
     "notes": "Keeps uncertain blocks and error output rather than pruning them. Tool output reaches the configured judge; optional summaries use a separate model, while hidden full text is cached locally for recall. Published calibration results are author-reported and were not reproduced here.",
     "post": "https://x.com/0xLogicrw/status/2100478725393686556",
@@ -120069,7 +120548,7 @@
       "https://github.com/GhalebDweikat/winnow/blob/main/README.md",
       "https://github.com/hellogumbo/awesome-jev"
     ],
-    "stars": 115,
+    "stars": 117,
     "url": "https://github.com/GhalebDweikat/winnow"
   },
   {
@@ -123558,7 +124037,7 @@
     "evidence_level": "community-indexed",
     "language": "C#",
     "license": "not-detected",
-    "metadata_checked": "2026-11-10",
+    "metadata_checked": "2026-12-17",
     "name": "JevTicktRouter",
     "pushed_at": "2026-09-22T19:49:00Z",
     "repo": "GhrezaKh74/JevTicktRouter",
@@ -131633,6 +132112,25 @@
   {
     "archived": false,
     "category": "research",
+    "demo": "https://eliot5566.github.io/JEV-Paper-Radar/",
+    "description": "Let Jev read every new arXiv paper each morning and surface the few you should read. Plain-English interests, calibrated probabilities, ~$0.06/day, fork and go.",
+    "evidence_level": "community-indexed",
+    "language": "Python",
+    "license": "MIT",
+    "metadata_checked": "2026-12-17",
+    "name": "JEV-Paper-Radar",
+    "pushed_at": "2026-12-17T03:51:41Z",
+    "repo": "Eliot5566/paper-radar",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 49,
+    "url": "https://github.com/Eliot5566/paper-radar"
+  },
+  {
+    "archived": false,
+    "category": "research",
     "description": "Paper trading real Polymarket and Kalshi markets with a fake $100k: can Jev + Claude research beat the market?",
     "evidence_level": "community-indexed",
     "language": "Python",
@@ -131892,6 +132390,24 @@
     ],
     "stars": 11,
     "url": "https://github.com/anessbelbati/jev-rerank-bench"
+  },
+  {
+    "archived": false,
+    "category": "research",
+    "description": "Benchmarking TypeSafe Jev vs Cohere Rerank, Laya and cheap LLMs (Claude Haiku, Amazon Nova Lite) as RAG rerankers and threshold-based chunk filters on BEIR: quality, latency and cost.",
+    "evidence_level": "community-indexed",
+    "language": "Jupyter Notebook",
+    "license": "not-detected",
+    "metadata_checked": "2026-12-17",
+    "name": "jev-reranker (devanshupathak9)",
+    "pushed_at": "2026-12-16T14:25:48Z",
+    "repo": "devanshupathak9/jev-reranker",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 2,
+    "url": "https://github.com/devanshupathak9/jev-reranker"
   },
   {
     "archived": false,
@@ -135701,6 +136217,25 @@
     ],
     "stars": 1,
     "url": "https://github.com/beskvladimir-create/ru-jev"
+  },
+  {
+    "archived": false,
+    "category": "research",
+    "demo": "https://argo-rua.github.io/RUA-JEV/",
+    "description": "Talk to a robot arm. OnePass-RUA decides a block of actions in one VLM forward pass, with zero decoded tokens (~75 ms).",
+    "evidence_level": "community-indexed",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "metadata_checked": "2026-12-17",
+    "name": "RUA-JEV",
+    "pushed_at": "2026-12-16T03:14:14Z",
+    "repo": "Argo-RUA/RUA-JEV",
+    "repository_status": "accessible",
+    "sources": [
+      "https://github.com/hellogumbo/awesome-jev"
+    ],
+    "stars": 1,
+    "url": "https://github.com/Argo-RUA/RUA-JEV"
   },
   {
     "archived": false,
