@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1877 / 5537 |
-| Catalog entries (not all reviewed) | 7492 |
-| Last completed discovery pass (UTC) | 2026-12-18T05:39:09Z |
+| Reviewed / indexed / auto-discovered | 78 / 1877 / 5550 |
+| Catalog entries (not all reviewed) | 7505 |
+| Last completed discovery pass (UTC) | 2026-12-18T15:08:31Z |
 | Latest rotating repository metadata check | 2026-12-18 |
-| Repositories with a recorded metadata check | 7388 / 7388 |
-| Repositories unavailable at their last check (404/410) | 167 |
+| Repositories with a recorded metadata check | 7401 / 7401 |
+| Repositories unavailable at their last check (404/410) | 168 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50233655253">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50322712262">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -153,6 +153,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/alexkarpandrus/tickettrain">alexkarpandrus/tickettrain</a> — last check 2026-12-01
 - <a href="https://github.com/ndolinschi/toolgate">ndolinschi/toolgate</a> — last check 2026-11-20
 - <a href="https://github.com/RyoyaYahagi/Trader-Jev">RyoyaYahagi/Trader-Jev</a> — last check 2026-12-14
+- <a href="https://github.com/sensahin/transcript-lens">sensahin/transcript-lens</a> — last check 2026-12-18
 - <a href="https://github.com/ndolinschi/trustgate">ndolinschi/trustgate</a> — last check 2026-11-20
 - <a href="https://github.com/DeepBlueDynamics/typesafe-arena">DeepBlueDynamics/typesafe-arena</a> — last check 2026-12-10
 - <a href="https://github.com/ismailakdag/typesafe-jev">ismailakdag/typesafe-jev</a> — last check 2026-11-18
