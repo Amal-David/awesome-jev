@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1877 / 5550 |
-| Catalog entries (not all reviewed) | 7505 |
-| Last completed discovery pass (UTC) | 2026-12-18T15:08:31Z |
+| Reviewed / indexed / auto-discovered | 78 / 1875 / 5571 |
+| Catalog entries (not all reviewed) | 7524 |
+| Last completed discovery pass (UTC) | 2026-12-18T20:39:14Z |
 | Latest rotating repository metadata check | 2026-12-18 |
-| Repositories with a recorded metadata check | 7401 / 7401 |
-| Repositories unavailable at their last check (404/410) | 168 |
+| Repositories with a recorded metadata check | 7420 / 7420 |
+| Repositories unavailable at their last check (404/410) | 169 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50322712262">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50383489429">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -47,6 +47,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/fine5351/game-assistant">fine5351/game-assistant</a> — last check 2026-11-12
 - <a href="https://github.com/blackplume233/game-developers-skills">blackplume233/game-developers-skills</a> — last check 2026-12-06
 - <a href="https://github.com/giangeralcus/gee-fundriving">giangeralcus/gee-fundriving</a> — last check 2026-11-12
+- <a href="https://github.com/2061863797/GitGuard">2061863797/GitGuard</a> — last check 2026-12-18
 - <a href="https://github.com/hellomrleeus/google-maps-place-scout">hellomrleeus/google-maps-place-scout</a> — last check 2026-12-17
 - <a href="https://github.com/tivojn/gpt-live-avatar">tivojn/gpt-live-avatar</a> — last check 2026-12-05
 - <a href="https://github.com/itsaslamopenclawdata/GrowthCompany_JevOutputs">itsaslamopenclawdata/GrowthCompany_JevOutputs</a> — last check 2026-11-18
