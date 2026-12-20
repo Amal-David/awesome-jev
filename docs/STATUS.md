@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1879 / 5643 |
-| Catalog entries (not all reviewed) | 7600 |
-| Last completed discovery pass (UTC) | 2026-12-19T23:12:30Z |
-| Latest rotating repository metadata check | 2026-12-19 |
-| Repositories with a recorded metadata check | 7496 / 7496 |
-| Repositories unavailable at their last check (404/410) | 172 |
+| Reviewed / indexed / auto-discovered | 78 / 1877 / 5663 |
+| Catalog entries (not all reviewed) | 7618 |
+| Last completed discovery pass (UTC) | 2026-12-20T05:19:55Z |
+| Latest rotating repository metadata check | 2026-12-20 |
+| Repositories with a recorded metadata check | 7514 / 7514 |
+| Repositories unavailable at their last check (404/410) | 173 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50552139507">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50585205317">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -40,7 +40,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/elialm94/driva">elialm94/driva</a> — last check 2026-12-11
 - <a href="https://github.com/YuyaForest/Dual-Spectrum-Phishing-Guardian">YuyaForest/Dual-Spectrum-Phishing-Guardian</a> — last check 2026-11-14
 - <a href="https://github.com/YoshibaTakumu/everything-jev">YoshibaTakumu/everything-jev</a> — last check 2026-12-05
-- <a href="https://github.com/echelong/evolve">echelong/evolve</a> — last check 2026-11-12
+- <a href="https://github.com/echelong/evolve">echelong/evolve</a> — last check 2026-12-20
 - <a href="https://github.com/satiricalguru/Fast-Jev-Agents">satiricalguru/Fast-Jev-Agents</a> — last check 2026-12-10
 - <a href="https://github.com/cassiomc1/fast-jev-compaction-alt">cassiomc1/fast-jev-compaction-alt</a> — last check 2026-12-06
 - <a href="https://github.com/LamplighterPaul/forma-system1-experiment">LamplighterPaul/forma-system1-experiment</a> — last check 2026-12-17
@@ -72,12 +72,13 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/legostin/jev-browser">legostin/jev-browser</a> — last check 2026-12-18
 - <a href="https://github.com/kofanlabs/jev-browser-chrome">kofanlabs/jev-browser-chrome</a> — last check 2026-11-29
 - <a href="https://github.com/Gazer2020/jev-btzsc">Gazer2020/jev-btzsc</a> — last check 2026-11-20
-- <a href="https://github.com/calebvergene/jev-control-mac">calebvergene/jev-control-mac</a> — last check 2026-11-12
+- <a href="https://github.com/calebvergene/jev-control-mac">calebvergene/jev-control-mac</a> — last check 2026-12-20
 - <a href="https://github.com/virtualman333/jev-decision-arena">virtualman333/jev-decision-arena</a> — last check 2026-12-16
 - <a href="https://github.com/LIDR-academy/jev-demo">LIDR-academy/jev-demo</a> — last check 2026-11-16
 - <a href="https://github.com/everyai-com/jev-directory">everyai-com/jev-directory</a> — last check 2026-12-11
 - <a href="https://github.com/MokiMeow/jev-fabric">MokiMeow/jev-fabric</a> — last check 2026-12-04
 - <a href="https://github.com/work4life2/jev-fc-buddy">work4life2/jev-fc-buddy</a> — last check 2026-12-16
+- <a href="https://github.com/emilwagman/jev-file-search">emilwagman/jev-file-search</a> — last check 2026-12-20
 - <a href="https://github.com/Patrick-SCH03/jev-issue-radar">Patrick-SCH03/jev-issue-radar</a> — last check 2026-12-09
 - <a href="https://github.com/Nolane-x/JEV-language">Nolane-x/JEV-language</a> — last check 2026-12-02
 - <a href="https://github.com/STiFLeR7/Jev-LLM-Playground">STiFLeR7/Jev-LLM-Playground</a> — last check 2026-12-10
@@ -202,4 +203,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-19
+- abide-video — HTTPError; attempted 2026-12-20
