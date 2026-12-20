@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1881 / 5701 |
-| Catalog entries (not all reviewed) | 7660 |
-| Last completed discovery pass (UTC) | 2026-12-20T20:12:00Z |
+| Reviewed / indexed / auto-discovered | 78 / 1882 / 5715 |
+| Catalog entries (not all reviewed) | 7675 |
+| Last completed discovery pass (UTC) | 2026-12-20T23:43:17Z |
 | Latest rotating repository metadata check | 2026-12-20 |
-| Repositories with a recorded metadata check | 7556 / 7556 |
-| Repositories unavailable at their last check (404/410) | 176 |
+| Repositories with a recorded metadata check | 7571 / 7571 |
+| Repositories unavailable at their last check (404/410) | 181 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50674055567">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50696160928">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -46,6 +46,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/LamplighterPaul/forma-system1-experiment">LamplighterPaul/forma-system1-experiment</a> — last check 2026-12-17
 - <a href="https://github.com/fine5351/game-assistant">fine5351/game-assistant</a> — last check 2026-12-20
 - <a href="https://github.com/blackplume233/game-developers-skills">blackplume233/game-developers-skills</a> — last check 2026-12-06
+- <a href="https://github.com/gregb100/gavel">gregb100/gavel</a> — last check 2026-12-20
 - <a href="https://github.com/giangeralcus/gee-fundriving">giangeralcus/gee-fundriving</a> — last check 2026-12-20
 - <a href="https://github.com/2061863797/GitGuard">2061863797/GitGuard</a> — last check 2026-12-18
 - <a href="https://github.com/hellomrleeus/google-maps-place-scout">hellomrleeus/google-maps-place-scout</a> — last check 2026-12-17
@@ -59,7 +60,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/rodolfobortolin/hippocampus">rodolfobortolin/hippocampus</a> — last check 2026-12-14
 - <a href="https://github.com/ndolinschi/hiresignal">ndolinschi/hiresignal</a> — last check 2026-11-19
 - <a href="https://github.com/edgardcham/huncho">edgardcham/huncho</a> — last check 2026-12-11
-- <a href="https://github.com/angusforbes/hyprcu">angusforbes/hyprcu</a> — last check 2026-11-13
+- <a href="https://github.com/angusforbes/hyprcu">angusforbes/hyprcu</a> — last check 2026-12-20
 - <a href="https://github.com/pnll1991/io-delegation-skill">pnll1991/io-delegation-skill</a> — last check 2026-11-21
 - <a href="https://github.com/Lisayinyy/javvvvvv">Lisayinyy/javvvvvv</a> — last check 2026-12-01
 - <a href="https://github.com/socialbot114-cell/jerv">socialbot114-cell/jerv</a> — last check 2026-11-13
@@ -95,7 +96,9 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/dominusDeus/jev-trader-fork">dominusDeus/jev-trader-fork</a> — last check 2026-12-11
 - <a href="https://github.com/pininkara/Jev-Trades">pininkara/Jev-Trades</a> — last check 2026-12-09
 - <a href="https://github.com/OmarAlaaeldein/jev-verifier-skill">OmarAlaaeldein/jev-verifier-skill</a> — last check 2026-12-04
+- <a href="https://github.com/Alpha-Harper-Franklin/jev-vla">Alpha-Harper-Franklin/jev-vla</a> — last check 2026-12-20
 - <a href="https://github.com/Baran3575/jev-voice-android">Baran3575/jev-voice-android</a> — last check 2026-12-06
+- <a href="https://github.com/Alpha-Harper-Franklin/jev-wam">Alpha-Harper-Franklin/jev-wam</a> — last check 2026-12-20
 - <a href="https://github.com/JYeswak/jev_playground">JYeswak/jev_playground</a> — last check 2026-11-18
 - <a href="https://github.com/RavenRepo/jevengineeringgate">RavenRepo/jevengineeringgate</a> — last check 2026-12-14
 - <a href="https://github.com/ljbuturovic/jevgram">ljbuturovic/jevgram</a> — last check 2026-11-28
@@ -129,6 +132,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/JohnCari/of-record">JohnCari/of-record</a> — last check 2026-11-27
 - <a href="https://github.com/asimog/ontojev">asimog/ontojev</a> — last check 2026-12-19
 - <a href="https://github.com/clanker25/opik">clanker25/opik</a> — last check 2026-12-01
+- <a href="https://github.com/goodruizhan/pi-jev-control">goodruizhan/pi-jev-control</a> — last check 2026-12-20
 - <a href="https://github.com/kieran-a-egan/pi-software-factory">kieran-a-egan/pi-software-factory</a> — last check 2026-12-12
 - <a href="https://github.com/dingw530/playwright-jev">dingw530/playwright-jev</a> — last check 2026-11-22
 - <a href="https://github.com/marianimatteo-lexroom/poly-jev">marianimatteo-lexroom/poly-jev</a> — last check 2026-11-29
@@ -162,6 +166,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/sensahin/transcript-lens">sensahin/transcript-lens</a> — last check 2026-12-18
 - <a href="https://github.com/ndolinschi/trustgate">ndolinschi/trustgate</a> — last check 2026-11-20
 - <a href="https://github.com/satangel2222/truthgate">satangel2222/truthgate</a> — last check 2026-12-19
+- <a href="https://github.com/alonsuare/typed-decisions-shadow-layer">alonsuare/typed-decisions-shadow-layer</a> — last check 2026-12-20
 - <a href="https://github.com/DeepBlueDynamics/typesafe-arena">DeepBlueDynamics/typesafe-arena</a> — last check 2026-12-10
 - <a href="https://github.com/ismailakdag/typesafe-jev">ismailakdag/typesafe-jev</a> — last check 2026-11-18
 - <a href="https://github.com/armsteadj1/vibe-smart-router">armsteadj1/vibe-smart-router</a> — last check 2026-12-01
