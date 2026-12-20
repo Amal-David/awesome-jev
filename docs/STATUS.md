@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1877 / 5663 |
-| Catalog entries (not all reviewed) | 7618 |
-| Last completed discovery pass (UTC) | 2026-12-20T05:19:55Z |
+| Reviewed / indexed / auto-discovered | 78 / 1881 / 5680 |
+| Catalog entries (not all reviewed) | 7639 |
+| Last completed discovery pass (UTC) | 2026-12-20T14:41:22Z |
 | Latest rotating repository metadata check | 2026-12-20 |
-| Repositories with a recorded metadata check | 7514 / 7514 |
-| Repositories unavailable at their last check (404/410) | 173 |
+| Repositories with a recorded metadata check | 7535 / 7535 |
+| Repositories unavailable at their last check (404/410) | 174 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50585205317">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50638707776">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -44,9 +44,9 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/satiricalguru/Fast-Jev-Agents">satiricalguru/Fast-Jev-Agents</a> — last check 2026-12-10
 - <a href="https://github.com/cassiomc1/fast-jev-compaction-alt">cassiomc1/fast-jev-compaction-alt</a> — last check 2026-12-06
 - <a href="https://github.com/LamplighterPaul/forma-system1-experiment">LamplighterPaul/forma-system1-experiment</a> — last check 2026-12-17
-- <a href="https://github.com/fine5351/game-assistant">fine5351/game-assistant</a> — last check 2026-11-12
+- <a href="https://github.com/fine5351/game-assistant">fine5351/game-assistant</a> — last check 2026-12-20
 - <a href="https://github.com/blackplume233/game-developers-skills">blackplume233/game-developers-skills</a> — last check 2026-12-06
-- <a href="https://github.com/giangeralcus/gee-fundriving">giangeralcus/gee-fundriving</a> — last check 2026-11-12
+- <a href="https://github.com/giangeralcus/gee-fundriving">giangeralcus/gee-fundriving</a> — last check 2026-12-20
 - <a href="https://github.com/2061863797/GitGuard">2061863797/GitGuard</a> — last check 2026-12-18
 - <a href="https://github.com/hellomrleeus/google-maps-place-scout">hellomrleeus/google-maps-place-scout</a> — last check 2026-12-17
 - <a href="https://github.com/tivojn/gpt-live-avatar">tivojn/gpt-live-avatar</a> — last check 2026-12-05
@@ -140,6 +140,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/revgrowth/roi-live-agentic-os">revgrowth/roi-live-agentic-os</a> — last check 2026-12-05
 - <a href="https://github.com/JohnCari/rossrecall">JohnCari/rossrecall</a> — last check 2026-11-19
 - <a href="https://github.com/Le-Who/RPG_arena">Le-Who/RPG_arena</a> — last check 2026-11-29
+- <a href="https://github.com/zaesho/S1Rank">zaesho/S1Rank</a> — last check 2026-12-20
 - <a href="https://github.com/ivorpad/skillranker">ivorpad/skillranker</a> — last check 2026-11-15
 - <a href="https://github.com/LightDevCoder/skills">LightDevCoder/skills</a> — last check 2026-11-28
 - <a href="https://github.com/JTech-CO/Smart-Cart-Autonomy-Lab-Jev">JTech-CO/Smart-Cart-Autonomy-Lab-Jev</a> — last check 2026-11-27
