@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1883 / 5736 |
-| Catalog entries (not all reviewed) | 7697 |
-| Last completed discovery pass (UTC) | 2026-12-21T05:55:42Z |
+| Reviewed / indexed / auto-discovered | 78 / 1884 / 5755 |
+| Catalog entries (not all reviewed) | 7717 |
+| Last completed discovery pass (UTC) | 2026-12-21T18:00:29Z |
 | Latest rotating repository metadata check | 2026-12-21 |
-| Repositories with a recorded metadata check | 7593 / 7593 |
-| Repositories unavailable at their last check (404/410) | 185 |
+| Repositories with a recorded metadata check | 7613 / 7613 |
+| Repositories unavailable at their last check (404/410) | 186 |
 | Media records with a latest-attempt error | 2 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50738736807">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50863833634">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -52,6 +52,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/2061863797/GitGuard">2061863797/GitGuard</a> — last check 2026-12-18
 - <a href="https://github.com/hellomrleeus/google-maps-place-scout">hellomrleeus/google-maps-place-scout</a> — last check 2026-12-17
 - <a href="https://github.com/tivojn/gpt-live-avatar">tivojn/gpt-live-avatar</a> — last check 2026-12-05
+- <a href="https://github.com/tpellet/grevi">tpellet/grevi</a> — last check 2026-12-21
 - <a href="https://github.com/itsaslamopenclawdata/GrowthCompany_JevOutputs">itsaslamopenclawdata/GrowthCompany_JevOutputs</a> — last check 2026-11-18
 - <a href="https://github.com/davidzha712/ha-jev-autopilot">davidzha712/ha-jev-autopilot</a> — last check 2026-12-08
 - <a href="https://github.com/aoi-yoneda/haikyuBattleJev">aoi-yoneda/haikyuBattleJev</a> — last check 2026-12-01
