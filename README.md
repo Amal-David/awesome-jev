@@ -159,6 +159,7 @@ These projects are not official TypeSafe Jev weights, and compatible outputs do 
 - [Open Medical Jev](https://github.com/FeiLiuEM/open-medical-jev) - Independent frozen-model medical decision router with confidence fusion and conformal candidate sets; not TypeSafe Jev weights.
 - [WaterSheep](https://github.com/SamratDuttaOfficial/WaterSheep) - Independent open-weight model for yes/no, choice, score and multi-label questions, with option probabilities; not TypeSafe Jev weights.
 - [TetraJev](https://github.com/FeiLiuEM/tetrajev) - Independent research recipes combining letter and per-option readouts from two frozen local models, with agreement-based decision routing.
+- [Nace Drex](https://console.nace.ai/docs/integrations/jev-tools) - Hosted decision model from Nace with a System One-compatible API, model id `drex-latest`; not TypeSafe Jev weights.
 
 ## Reading and Research
 
