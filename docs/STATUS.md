@@ -6,13 +6,13 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1882 / 5715 |
-| Catalog entries (not all reviewed) | 7675 |
-| Last completed discovery pass (UTC) | 2026-12-20T23:43:17Z |
-| Latest rotating repository metadata check | 2026-12-20 |
-| Repositories with a recorded metadata check | 7571 / 7571 |
-| Repositories unavailable at their last check (404/410) | 181 |
-| Media records with a latest-attempt error | 1 |
+| Reviewed / indexed / auto-discovered | 78 / 1883 / 5736 |
+| Catalog entries (not all reviewed) | 7697 |
+| Last completed discovery pass (UTC) | 2026-12-21T05:55:42Z |
+| Latest rotating repository metadata check | 2026-12-21 |
+| Repositories with a recorded metadata check | 7593 / 7593 |
+| Repositories unavailable at their last check (404/410) | 185 |
+| Media records with a latest-attempt error | 2 |
 | Editorial exclusions | 1 |
 
 ## What the numbers mean
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50696160928">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50738736807">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -35,6 +35,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/ndolinschi/cartshield">ndolinschi/cartshield</a> — last check 2026-11-19
 - <a href="https://github.com/elberacasa/chimbometro">elberacasa/chimbometro</a> — last check 2026-12-11
 - <a href="https://github.com/delexw/claude-code-trace">delexw/claude-code-trace</a> — last check 2026-12-10
+- <a href="https://github.com/jly-engineer/claude-jev">jly-engineer/claude-jev</a> — last check 2026-12-21
 - <a href="https://github.com/matura-lol/datasets">matura-lol/datasets</a> — last check 2026-11-29
 - <a href="https://github.com/fangligamedev/deskfront-jevlab">fangligamedev/deskfront-jevlab</a> — last check 2026-12-11
 - <a href="https://github.com/elialm94/driva">elialm94/driva</a> — last check 2026-12-11
@@ -63,11 +64,11 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/angusforbes/hyprcu">angusforbes/hyprcu</a> — last check 2026-12-20
 - <a href="https://github.com/pnll1991/io-delegation-skill">pnll1991/io-delegation-skill</a> — last check 2026-11-21
 - <a href="https://github.com/Lisayinyy/javvvvvv">Lisayinyy/javvvvvv</a> — last check 2026-12-01
-- <a href="https://github.com/socialbot114-cell/jerv">socialbot114-cell/jerv</a> — last check 2026-11-13
+- <a href="https://github.com/socialbot114-cell/jerv">socialbot114-cell/jerv</a> — last check 2026-12-21
 - <a href="https://github.com/joe325132514132636-svg/jev-100-benchmark">joe325132514132636-svg/jev-100-benchmark</a> — last check 2026-11-27
 - <a href="https://github.com/Jev27B/JEV-27B-Desktop">Jev27B/JEV-27B-Desktop</a> — last check 2026-11-27
 - <a href="https://github.com/typesafe-inc/JEV-27B-Desktop">typesafe-inc/JEV-27B-Desktop</a> — last check 2026-11-28
-- <a href="https://github.com/mjyoke1111/jev-agent-safety-arena">mjyoke1111/jev-agent-safety-arena</a> — last check 2026-11-13
+- <a href="https://github.com/mjyoke1111/jev-agent-safety-arena">mjyoke1111/jev-agent-safety-arena</a> — last check 2026-12-21
 - <a href="https://github.com/altregubov/jev-antigravity-decider">altregubov/jev-antigravity-decider</a> — last check 2026-12-01
 - <a href="https://github.com/rapina/jev-assist">rapina/jev-assist</a> — last check 2026-11-27
 - <a href="https://github.com/legostin/jev-browser">legostin/jev-browser</a> — last check 2026-12-18
@@ -138,6 +139,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/marianimatteo-lexroom/poly-jev">marianimatteo-lexroom/poly-jev</a> — last check 2026-11-29
 - <a href="https://github.com/brenoajs/polygraph-polymarket">brenoajs/polygraph-polymarket</a> — last check 2026-12-06
 - <a href="https://github.com/Shawny-W/ProjectJEV">Shawny-W/ProjectJEV</a> — last check 2026-11-28
+- <a href="https://github.com/jjlinucb/prompt-check">jjlinucb/prompt-check</a> — last check 2026-12-21
 - <a href="https://github.com/ndolinschi/pulselane">ndolinschi/pulselane</a> — last check 2026-11-19
 - <a href="https://github.com/sueszli/qwen27b-jev">sueszli/qwen27b-jev</a> — last check 2026-12-04
 - <a href="https://github.com/karoliang/rightsize">karoliang/rightsize</a> — last check 2026-11-29
@@ -177,6 +179,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/kyrylosyzonenko/jev-browse">kyrylosyzonenko/jev-browse</a> — last check 2026-11-19
 - <a href="https://github.com/vlad-terin/jev-browser">vlad-terin/jev-browser</a> — last check 2026-12-05
 - <a href="https://github.com/choxos/jev-reviewer">choxos/jev-reviewer</a> — last check 2026-12-06
+- <a href="https://github.com/Kelly-Leeee/AgentNetwork-jev">Kelly-Leeee/AgentNetwork-jev</a> — last check 2026-12-21
 - <a href="https://github.com/OxygenAILab/FuckOpenCodeFree">OxygenAILab/FuckOpenCodeFree</a> — last check 2026-11-18
 - <a href="https://github.com/StarsailsClover/FuckOpenCodeFree">StarsailsClover/FuckOpenCodeFree</a> — last check 2026-11-20
 - <a href="https://github.com/Bodila51/grok-bot-jev">Bodila51/grok-bot-jev</a> — last check 2026-12-06
@@ -206,9 +209,11 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/gitchw/LCT">gitchw/LCT</a> — last check 2026-11-24
 - <a href="https://github.com/choxos/LetJevDecide">choxos/LetJevDecide</a> — last check 2026-12-06
 - <a href="https://github.com/24601/rh-guard">24601/rh-guard</a> — last check 2026-11-21
+- <a href="https://github.com/misaalya/snbt-jev-bench">misaalya/snbt-jev-bench</a> — last check 2026-12-21
 - <a href="https://github.com/trophee-bot/typesafe-oracles">trophee-bot/typesafe-oracles</a> — last check 2026-12-05
 - <a href="https://github.com/sysadarsh/zerosweep">sysadarsh/zerosweep</a> — last check 2026-11-30
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-20
+- abide-video — HTTPError; attempted 2026-12-21
+- jev-dev — HTTPError; attempted 2026-12-21
