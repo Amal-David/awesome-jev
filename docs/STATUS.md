@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1881 / 5776 |
-| Catalog entries (not all reviewed) | 7735 |
-| Last completed discovery pass (UTC) | 2026-12-22T02:14:28Z |
+| Reviewed / indexed / auto-discovered | 78 / 1885 / 5796 |
+| Catalog entries (not all reviewed) | 7759 |
+| Last completed discovery pass (UTC) | 2026-12-22T11:49:10Z |
 | Latest rotating repository metadata check | 2026-12-22 |
-| Repositories with a recorded metadata check | 7631 / 7631 |
-| Repositories unavailable at their last check (404/410) | 188 |
+| Repositories with a recorded metadata check | 7655 / 7655 |
+| Repositories unavailable at their last check (404/410) | 189 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/50951753554">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51049507886">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -128,6 +128,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/ndolinschi/mcpmatch">ndolinschi/mcpmatch</a> — last check 2026-11-19
 - <a href="https://github.com/jorgegarcelan/midterms-pulse-2026">jorgegarcelan/midterms-pulse-2026</a> — last check 2026-11-18
 - <a href="https://github.com/blancaile/minecraft-ai">blancaile/minecraft-ai</a> — last check 2026-12-06
+- <a href="https://github.com/dankwx/mirsui-backend">dankwx/mirsui-backend</a> — last check 2026-12-22
 - <a href="https://github.com/papisoV/my-github-radar">papisoV/my-github-radar</a> — last check 2026-11-21
 - <a href="https://github.com/novvoo/nanojev">novvoo/nanojev</a> — last check 2026-11-20
 - <a href="https://github.com/villagertim/neonhop-3d">villagertim/neonhop-3d</a> — last check 2026-11-14
