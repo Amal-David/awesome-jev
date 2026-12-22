@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1885 / 5796 |
-| Catalog entries (not all reviewed) | 7759 |
-| Last completed discovery pass (UTC) | 2026-12-22T11:49:10Z |
+| Reviewed / indexed / auto-discovered | 78 / 1883 / 5820 |
+| Catalog entries (not all reviewed) | 7781 |
+| Last completed discovery pass (UTC) | 2026-12-22T19:29:20Z |
 | Latest rotating repository metadata check | 2026-12-22 |
-| Repositories with a recorded metadata check | 7655 / 7655 |
-| Repositories unavailable at their last check (404/410) | 189 |
+| Repositories with a recorded metadata check | 7677 / 7677 |
+| Repositories unavailable at their last check (404/410) | 190 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51049507886">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51149079862">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -120,6 +120,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/Averis-T010NG/LadingLens">Averis-T010NG/LadingLens</a> — last check 2026-12-22
 - <a href="https://github.com/ndolinschi/lanebreak">ndolinschi/lanebreak</a> — last check 2026-11-19
 - <a href="https://github.com/MarcosCamara01/likely">MarcosCamara01/likely</a> — last check 2026-11-29
+- <a href="https://github.com/hideshi/llm-skills">hideshi/llm-skills</a> — last check 2026-12-22
 - <a href="https://github.com/MI-1222/local-jev">MI-1222/local-jev</a> — last check 2026-11-22
 - <a href="https://github.com/vhpctnyd5x-lab/localai-16gb">vhpctnyd5x-lab/localai-16gb</a> — last check 2026-12-01
 - <a href="https://github.com/202wh/loving-artist-practice">202wh/loving-artist-practice</a> — last check 2026-12-14

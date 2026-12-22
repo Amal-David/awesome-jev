@@ -14,20 +14,6 @@
     "repo": "0-Gaurav-0/Vaani"
   },
   {
-    "description": "",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Python",
-      "license": "MIT",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T03:35:37Z",
-      "repository_status": "accessible",
-      "stars": 1
-    },
-    "repo": "0-qaq-0/hlwby"
-  },
-  {
     "description": "YAML-based evaluation runner for recorded LLM outputs, with TypeSafe Jev API integration, offline mock mode, and CI reports.",
     "found": "2026-10-05",
     "metadata": {
@@ -265,7 +251,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:33:45Z",
+      "pushed_at": "2026-12-22T19:04:43Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -362,8 +348,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T12:20:11Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T12:28:20Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -774,10 +760,10 @@
       "archived": false,
       "language": "C++",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:38:27Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:03:13Z",
       "repository_status": "accessible",
-      "stars": 4945
+      "stars": 4960
     },
     "repo": "0xShug0/audio.cpp"
   },
@@ -865,7 +851,9 @@
       "repository_status": "accessible",
       "stars": 0
     },
-    "repo": "0xTotoroX/codex-buddy"
+    "readme_checked": "2026-12-22",
+    "repo": "0xTotoroX/codex-buddy",
+    "status": "needs-review-no-explicit-match"
   },
   {
     "description": "A desktop companion for Codex: answer outlines, next-step suggestions, and floating panels.",
@@ -2066,20 +2054,6 @@
     "repo": "24aysh/agentlance"
   },
   {
-    "description": "coding agent that solves gh issues in an isolated checkout, validates changes with deterministic checks, and uses an independent reviewer before creating a draft PR.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Python",
-      "license": "not-detected",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T16:46:38Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "24aysh/sage"
-  },
-  {
     "description": "",
     "found": "2026-11-21",
     "metadata": {
@@ -2918,20 +2892,6 @@
     "repo": "627-hub/annota"
   },
   {
-    "description": "",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "TypeScript",
-      "license": "MIT",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T05:04:28Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "6566znyndm-sketch/jev-and-ai-sdk"
-  },
-  {
     "description": "Living, source-cited knowledge base for running local LLMs on the AMD Radeon RX 6700 XT (gfx1031) - Windows, WSL, Linux",
     "found": "2026-11-14",
     "metadata": {
@@ -2957,7 +2917,9 @@
       "repository_status": "accessible",
       "stars": 0
     },
-    "repo": "67ss67s/trading-swarm-app"
+    "readme_checked": "2026-12-22",
+    "repo": "67ss67s/trading-swarm-app",
+    "status": "readme-unavailable"
   },
   {
     "description": "Local-first personal agent workbench with Rooms, tools, governed memory, and optional input, voice, and browser adapters.",
@@ -3402,6 +3364,34 @@
     "status": "readme-unavailable"
   },
   {
+    "description": "Mirror of a-rk-on/arkon — Byte-Native H-RWKV-7 v2 (Paper #20), Slot-Delta (Papers #18-#19), Mojo 1.3 & Zero-Float arkond v1.0.24.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:15:22Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "a-rk-0n/arkon"
+  },
+  {
+    "description": "Arkon v1.0.24 — Byte-Native H-RWKV-7 v2: Dynamic Chunking, UTF-8 & Q14.18 Low-Rank (9 Reports), Mojo 1.3 WKV-7 D=256 & Zero-Float arkond (Apache-2.0).",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:15:21Z",
+      "repository_status": "accessible",
+      "stars": 1
+    },
+    "repo": "a-rk-on/arkon"
+  },
+  {
     "description": "",
     "found": "2026-11-11",
     "metadata": {
@@ -3582,10 +3572,10 @@
       "archived": false,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:47:49Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:08:45Z",
       "repository_status": "accessible",
-      "stars": 20000
+      "stars": 20026
     },
     "repo": "a2ui-project/a2ui"
   },
@@ -4112,6 +4102,20 @@
     "repo": "Aarav360/api-cost-optimizer"
   },
   {
+    "description": "Videos → transcripts → answers with citations (local-first, English only).",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:41:53Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "Aarion90/Video-Agent"
+  },
+  {
     "description": "Problem #01 is about the doctor's side: doctors waste time typing notes during consultations. Problem #02 is about the patient's side: records are scattered and hard to understand. MediThread joins them into one system with two apps sharing one backend.",
     "found": "2026-10-02",
     "metadata": {
@@ -4470,20 +4474,6 @@
     "repo": "aarzamen/iChirp"
   },
   {
-    "description": "Local, opt-in proxy for coding agents: measures what your agent re-sends, compiles the scaffolding out of the prompt, and enforces nothing until you say so.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "metadata_checked": "2026-11-10",
-      "pushed_at": "2026-11-10T12:44:36Z",
-      "repository_status": "accessible",
-      "stars": 85
-    },
-    "repo": "aashish254/limen"
-  },
-  {
     "description": "",
     "found": "2026-10-25",
     "metadata": {
@@ -4533,7 +4523,7 @@
       "language": null,
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:32Z",
+      "pushed_at": "2026-12-22T11:52:22Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -4850,6 +4840,20 @@
       "stars": 0
     },
     "repo": "abcdef8751/opencode-speculate"
+  },
+  {
+    "description": "The open-source alternative to OpenAI Skydive, and Freefall for Windows. Say it or type it, and it's done. Voice + screen agent for Windows that works with any model.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "C#",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:39:26Z",
+      "repository_status": "accessible",
+      "stars": 1
+    },
+    "repo": "abd-farith/skyfall"
   },
   {
     "description": "",
@@ -5236,20 +5240,6 @@
     "status": "readme-unavailable"
   },
   {
-    "description": "Model-agnostic coding agent CLI in Zig (hard fork of vercel-labs/fx)",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Zig",
-      "license": "Apache-2.0",
-      "metadata_checked": "2026-10-05",
-      "pushed_at": "2026-10-05T05:04:44Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "abelcondev/fx"
-  },
-  {
     "description": "Claude Code mod that uses Cloudflare Clef to automatically select the model and reasoning effort for each turn.",
     "found": "2026-12-07",
     "metadata": {
@@ -5441,7 +5431,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:26:39Z",
+      "pushed_at": "2026-12-22T19:24:35Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -6795,7 +6785,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T18:38:47Z",
+      "pushed_at": "2026-12-22T14:38:34Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -6921,7 +6911,7 @@
       "language": "Rust",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T07:38:43Z",
+      "pushed_at": "2026-12-22T16:41:48Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -8041,20 +8031,6 @@
   },
   {
     "description": "",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Python",
-      "license": "not-detected",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T05:24:06Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "Adityaakr/laya-snag-finetune"
-  },
-  {
-    "description": "",
     "found": "2026-11-04",
     "metadata": {
       "archived": false,
@@ -8222,6 +8198,20 @@
     "repo": "adityaprajapati002132/AI-GitHub-Issue-Classifier"
   },
   {
+    "description": "Agent-facing MCP server for Google Search Console, GA4, and Workspace with scoped OAuth",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:42Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "adityarya24/gws-marketing"
+  },
+  {
     "description": "",
     "found": "2026-11-08",
     "metadata": {
@@ -8363,7 +8353,9 @@
       "repository_status": "accessible",
       "stars": 2
     },
-    "repo": "ado11231/jevqa"
+    "readme_checked": "2026-12-22",
+    "repo": "ado11231/jevqa",
+    "status": "readme-unavailable"
   },
   {
     "description": "Personal website of Akhila Datta Dola — creator of Jev-Omni",
@@ -9322,20 +9314,6 @@
     "repo": "Afloat16/Afloat16"
   },
   {
-    "description": "Unofficial TypeSafe AI Jev MCP server for bounded probabilistic decisions: four read-only stdio tools for choices, routing, risk signals, and yes/no gates. Conservative second opinions with installers for Codex, Claude Code, Cursor, Kimi, Gemini CLI, and other MCP clients.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "TypeScript",
-      "license": "MIT",
-      "metadata_checked": "2026-10-14",
-      "pushed_at": "2026-10-14T02:50:23Z",
-      "repository_status": "accessible",
-      "stars": 1
-    },
-    "repo": "Afloat16/jev-mcp"
-  },
-  {
     "description": "Meeting minutes and learnings from the physical space meeting.",
     "found": "2026-10-10",
     "metadata": {
@@ -9769,9 +9747,9 @@
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:24:19Z",
+      "pushed_at": "2026-12-22T19:26:54Z",
       "repository_status": "accessible",
-      "stars": 2431
+      "stars": 2440
     },
     "repo": "agentes-chat/agentes-chat"
   },
@@ -9799,7 +9777,7 @@
       "metadata_checked": "2026-12-22",
       "pushed_at": "2026-12-22T04:19:13Z",
       "repository_status": "accessible",
-      "stars": 82
+      "stars": 87
     },
     "repo": "agentex-ai/SonicDecision"
   },
@@ -10150,8 +10128,8 @@
       "archived": false,
       "language": null,
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:58:46Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:58:47Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -10178,8 +10156,8 @@
       "archived": false,
       "language": "Python",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T12:11:30Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T12:10:35Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -10438,20 +10416,6 @@
       "stars": 0
     },
     "repo": "aHart0744/quicksilver"
-  },
-  {
-    "description": "",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "JavaScript",
-      "license": "MIT",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T16:36:10Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "ahaydarli/jevrail"
   },
   {
     "description": "Project MBG Trading",
@@ -10959,9 +10923,9 @@
       "language": "Python",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:03:50Z",
+      "pushed_at": "2026-12-22T19:26:25Z",
       "repository_status": "accessible",
-      "stars": 2511
+      "stars": 2513
     },
     "repo": "AI-Hypercomputer/maxtext"
   },
@@ -12092,8 +12056,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T23:11:50Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:22:11Z",
       "repository_status": "accessible",
       "stars": 84
     },
@@ -12679,7 +12643,9 @@
       "repository_status": "accessible",
       "stars": 0
     },
-    "repo": "AkashPriyadarshii/ziggygrep"
+    "readme_checked": "2026-12-22",
+    "repo": "AkashPriyadarshii/ziggygrep",
+    "status": "needs-review-no-explicit-match"
   },
   {
     "description": "A minimal demo showing how to use Jev (System One) as a decision engine inside a LangGraph workflow.",
@@ -14248,20 +14214,6 @@
     "repo": "alekseibozhev/rofl-bot"
   },
   {
-    "description": "JEV Broker: TypeSafe JEV via OpenRouter for Hermes agents | JEV через OpenRouter для агентов Hermes",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Go",
-      "license": "MIT",
-      "metadata_checked": "2026-11-18",
-      "pushed_at": "2026-11-17T02:15:07Z",
-      "repository_status": "accessible",
-      "stars": 1
-    },
-    "repo": "AlekseiUL/jev-broker"
-  },
-  {
     "description": "",
     "found": "2026-11-07",
     "metadata": {
@@ -14364,20 +14316,6 @@
     "repo": "alessandrofelici/spending-tracker"
   },
   {
-    "description": "🚦 Plugin per Claude Code: a fine turno Jev (TypeSafe AI) giudica il codice cambiato e, se serve, propone una code review con le regole di Open Code Review.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Python",
-      "license": "MIT",
-      "metadata_checked": "2026-09-30",
-      "pushed_at": "2026-09-30T12:50:16Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "alessandromaddaloni98/traffic-light-review"
-  },
-  {
     "description": "jevmem saves the decisions, rules and failed approaches from your Claude Code chats to JEVMEM.md in your repo, and brings the relevant ones back next session.",
     "found": "2026-10-20",
     "metadata": {
@@ -14404,20 +14342,6 @@
       "stars": 0
     },
     "repo": "Alessio2535/doma"
-  },
-  {
-    "description": "Research and reliable, practical demos for TypeSafe AI's Jev model.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": null,
-      "license": "MIT",
-      "metadata_checked": "2026-09-29",
-      "pushed_at": "2026-09-29T08:16:55Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "AlesSystems/jev-lab"
   },
   {
     "description": "Demonstrations and examples",
@@ -14762,20 +14686,6 @@
     "repo": "alexboo86/booharness"
   },
   {
-    "description": "A probabilistic control plane for AI agents. LLMs propose actions, Jev evaluates them, code has final authority.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Python",
-      "license": "MIT",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T04:42:07Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "AlexBosio95/second-thought"
-  },
-  {
     "description": "Guardián en tiempo real para agentes internos de 30X, construido sobre JEV (TypeSafe AI). Reto 30X.",
     "found": "2026-10-18",
     "metadata": {
@@ -14852,10 +14762,10 @@
       "archived": false,
       "language": "Go",
       "license": "MIT",
-      "metadata_checked": "2026-11-26",
-      "pushed_at": "2026-11-23T12:00:05Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T12:40:21Z",
       "repository_status": "accessible",
-      "stars": 2
+      "stars": 4
     },
     "repo": "alexei-led/codex-router"
   },
@@ -14955,7 +14865,7 @@
       "language": "JavaScript",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:30:58Z",
+      "pushed_at": "2026-12-22T19:15:11Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -15598,20 +15508,6 @@
     "status": "needs-review-no-explicit-match"
   },
   {
-    "description": "BYOK Gemini ATS resume tailor with Google Sign-In, PDF and DOCX export",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "TypeScript",
-      "license": "not-detected",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T16:45:10Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "alfredalpino/Resume-Builder"
-  },
-  {
     "description": "Sistema de segundo cérebro para desenvolvimento com IA.",
     "found": "2026-10-21",
     "metadata": {
@@ -15724,20 +15620,6 @@
       "stars": 2
     },
     "repo": "Algorythm-Canada/OpenJevSwift"
-  },
-  {
-    "description": "UniLM.jl: A Julian, type-safe interface to LLM providers via the OpenAI-compatible API standard.   Supports OpenAI, Azure, Gemini, Mistral, Ollama, vLLM, and any compatible provider, covering Chat   Completions, Responses API, Embeddings, Image Generation, and MCP.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Julia",
-      "license": "MIT",
-      "metadata_checked": "2026-10-21",
-      "pushed_at": "2026-10-21T23:24:24Z",
-      "repository_status": "accessible",
-      "stars": 1
-    },
-    "repo": "algunion/UniLM.jl"
   },
   {
     "description": "Block Distraction with Curated Feeds",
@@ -16104,6 +15986,20 @@
       "stars": 0
     },
     "repo": "alikula37/tr-callqa-lab"
+  },
+  {
+    "description": "Türkçe çağrı transkriptlerinde EAS-T tabanlı empati ölçümü için sentetik karşılaştırma",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:42:08Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "alikula37/tr-empathy-bench"
   },
   {
     "description": "Open-source, local-first social media research agent for Instagram, TikTok, and LinkedIn. Jev routes read-only steps; socai CLI captures cited browser evidence.",
@@ -16838,8 +16734,8 @@
       "archived": false,
       "language": "Python",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-13",
-      "pushed_at": "2026-12-12T21:06:29Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:37:07Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -16910,8 +16806,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-17T19:36:51Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:05:39Z",
       "repository_status": "accessible",
       "stars": 4
     },
@@ -17340,10 +17236,10 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-11-17",
-      "pushed_at": "2026-11-16T20:00:44Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:51:59Z",
       "repository_status": "accessible",
-      "stars": 2
+      "stars": 1
     },
     "repo": "alvillalta/press-oclock"
   },
@@ -19395,7 +19291,9 @@
       "repository_status": "accessible",
       "stars": 0
     },
-    "repo": "AnderHonorato/Typesafe_Jev_IA"
+    "readme_checked": "2026-12-22",
+    "repo": "AnderHonorato/Typesafe_Jev_IA",
+    "status": "readme-unavailable"
   },
   {
     "description": "Pi Agent for Home Assistant component",
@@ -19489,7 +19387,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:09:19Z",
+      "pushed_at": "2026-12-22T19:13:15Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -19622,20 +19520,6 @@
       "stars": 0
     },
     "repo": "andrea-pr0g/Genius"
-  },
-  {
-    "description": "Local System One endpoint: typed decisions + chat from one stock model. SemIf-based, scenario-calibrated via model suffixes.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Python",
-      "license": "MIT",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T16:35:31Z",
-      "repository_status": "accessible",
-      "stars": 1
-    },
-    "repo": "andrea-tomassi/prima-ratio"
   },
   {
     "description": "",
@@ -19868,8 +19752,8 @@
       "archived": false,
       "language": "JavaScript",
       "license": "not-detected",
-      "metadata_checked": "2026-11-29",
-      "pushed_at": "2026-11-29T01:22:51Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:48:27Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -20123,7 +20007,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:13:19Z",
+      "pushed_at": "2026-12-22T13:20:37Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -20137,7 +20021,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T03:04:14Z",
+      "pushed_at": "2026-12-22T18:52:24Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -20198,6 +20082,20 @@
       "stars": 0
     },
     "repo": "AndrossiKSL/DSHGAL"
+  },
+  {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Rust",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:26:46Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "AndroZa0812/FoileShtik"
   },
   {
     "description": "A modern, agentic, type-aware TypeScript linter built on tsgo and Jev",
@@ -20723,7 +20621,9 @@
       "repository_status": "accessible",
       "stars": 0
     },
-    "repo": "AngusDujw/jev-RSI"
+    "readme_checked": "2026-12-22",
+    "repo": "AngusDujw/jev-RSI",
+    "status": "needs-review-no-explicit-match"
   },
   {
     "description": "ayaka",
@@ -21160,20 +21060,6 @@
       "stars": 0
     },
     "repo": "anishmitta1/vigilant-garbanzo"
-  },
-  {
-    "description": "Browser games and JSON APIs for playing against TypeSafe's Jev model.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "JavaScript",
-      "license": "not-detected",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-19T19:04:06Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "anishthite/jev-experiments"
   },
   {
     "description": "주식 관련 뉴스를 자동으로 모으고 Jev(TypeSafe AI)로 관련도와 호재·악재를 골라 웹으로 보여 주는 개인용 앱",
@@ -23492,20 +23378,6 @@
     "repo": "ap27062002/clavia"
   },
   {
-    "description": "A modular Python bot that analyzes real-time stock market data and news sentiment to generate actionable trade recommendations. ",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Python",
-      "license": "MIT",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T05:34:20Z",
-      "repository_status": "accessible",
-      "stars": 13
-    },
-    "repo": "Ap6pack/ai-day-trader-agent"
-  },
-  {
     "description": "Your agents build. You decide. A control plane for coding agents — Claude Code, Codex, Gemini: approve the exact scope once, get results back Ready with the diff, the passing check and screenshots. Runs on your machine.",
     "found": "2026-09-30",
     "metadata": {
@@ -23880,8 +23752,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-12",
-      "pushed_at": "2026-12-12T01:36:09Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:44:19Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -23908,8 +23780,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-09",
-      "pushed_at": "2026-12-08T15:07:22Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:03:54Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -24133,9 +24005,9 @@
     "metadata": {
       "archived": false,
       "language": "Python",
-      "license": "not-detected",
-      "metadata_checked": "2026-12-10",
-      "pushed_at": "2026-12-10T08:21:12Z",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:19:20Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -26482,8 +26354,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-20T22:39:17Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:39:57Z",
       "repository_status": "accessible",
       "stars": 24
     },
@@ -26856,20 +26728,6 @@
       "stars": 0
     },
     "repo": "arturo-cobos/piloto-jev"
-  },
-  {
-    "description": "Semantic linter for Go. Write rules as questions in plain English; the AST decides where to look, a model decides if the code is right.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Go",
-      "license": "MIT",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T03:27:55Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "arturobermejo/semcheck"
   },
   {
     "description": "",
@@ -27354,20 +27212,6 @@
     "repo": "asaf-shitrit/gotorque"
   },
   {
-    "description": "Let Jev decide. Typed decisions for your code: ask.if, ask.switch, ask.score.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "TypeScript",
-      "license": "MIT",
-      "metadata_checked": "2026-12-12",
-      "pushed_at": "2026-12-12T04:37:04Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "asakaxgit/askif"
-  },
-  {
     "description": "all your businesses in thier place.",
     "found": "2026-10-03",
     "metadata": {
@@ -27520,20 +27364,6 @@
       "stars": 0
     },
     "repo": "aselekoglu/villager-ahmet"
-  },
-  {
-    "description": "One typed API for every System-1 decision model (Jev, Laya, Kev, tev1, self-hosted, offline) - SDK + CLI with instant fallback. choose / yes-no / score / rank.",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "TypeScript",
-      "license": "MIT",
-      "metadata_checked": "2026-09-29",
-      "pushed_at": "2026-09-28T14:48:19Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "asertyui1/decide.js"
   },
   {
     "description": "Triaje normativo LatAm con Jev (System One) como gate: normaliza cláusulas de políticas de datos/terminos en español (0-IA) y las clasifica en choice [obligacion|riesgo|sin_accion] + confidence calibrada, con cola de revision humana fail-open. CLI + MCP.",
@@ -28915,9 +28745,9 @@
       "language": "Go",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T06:04:07Z",
+      "pushed_at": "2026-12-22T16:32:01Z",
       "repository_status": "accessible",
-      "stars": 4547
+      "stars": 4549
     },
     "readme_checked": "2026-10-14",
     "repo": "Asymptote-Labs/agent-beacon",
@@ -29001,7 +28831,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:40:37Z",
+      "pushed_at": "2026-12-22T18:42:23Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -29881,25 +29711,11 @@
       "language": "Go",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:35Z",
+      "pushed_at": "2026-12-22T17:55:04Z",
       "repository_status": "accessible",
       "stars": 0
     },
     "repo": "aurimasniekis/go-x"
-  },
-  {
-    "description": "Thinking coreutils",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Go",
-      "license": "Apache-2.0",
-      "metadata_checked": "2026-10-02",
-      "pushed_at": "2026-10-02T11:20:26Z",
-      "repository_status": "accessible",
-      "stars": 55
-    },
-    "repo": "aurorainfra/grev"
   },
   {
     "description": "",
@@ -30072,8 +29888,8 @@
       "archived": false,
       "language": null,
       "license": "not-detected",
-      "metadata_checked": "2026-10-18",
-      "pushed_at": "2026-10-18T12:37:08Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:56:18Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -30270,8 +30086,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-19T04:37:09Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:15:47Z",
       "repository_status": "accessible",
       "stars": 24
     },
@@ -30504,20 +30320,6 @@
     "repo": "AvnehSBhatia/SmarterSubagents"
   },
   {
-    "description": "Pre-registered evaluation of Jev 1.13 vs Claude Opus 5 (reasoning off) and Opus 5.5 (reasoning on) on clinical diagnosis",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": "Jupyter Notebook",
-      "license": "MIT",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-15T21:42:08Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "avnish-deobhakta/jev-clinical-calibration"
-  },
-  {
     "description": "A security-first, self-contained autonomous coding agent — with a cinematic soul.",
     "found": "2026-10-01",
     "metadata": {
@@ -30567,7 +30369,7 @@
       "language": "Python",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T20:14:32Z",
+      "pushed_at": "2026-12-22T17:31:02Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -31109,7 +30911,7 @@
       "language": "HTML",
       "license": "GPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T18:46:07Z",
+      "pushed_at": "2026-12-22T17:24:11Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -31669,7 +31471,7 @@
       "language": "TypeScript",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:46:53Z",
+      "pushed_at": "2026-12-22T13:34:09Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -31932,20 +31734,6 @@
     "readme_checked": "2026-11-22",
     "repo": "b1dane/build-supabase",
     "status": "readme-unavailable"
-  },
-  {
-    "description": "This is a router to reduce the cost of token for your suscription of opencode",
-    "found": "2026-09-28",
-    "metadata": {
-      "archived": false,
-      "language": null,
-      "license": "not-detected",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T05:32:58Z",
-      "repository_status": "accessible",
-      "stars": 0
-    },
-    "repo": "b3nj1-1/jev-router"
   },
   {
     "description": "A Rust CLI and agent hook that checks shell commands for destructive effects before execution.",
@@ -32274,18 +32062,18 @@
     "repo": "BadMiche/Criador.Resum"
   },
   {
-    "description": "A Polymarket trading bot priced by Jev",
-    "found": "2026-09-28",
+    "description": "",
+    "found": "2026-12-22",
     "metadata": {
       "archived": false,
-      "language": "Rust",
-      "license": "MIT",
-      "metadata_checked": "2026-09-28",
-      "pushed_at": "2026-09-28T16:23:59Z",
+      "language": "Java",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:03:01Z",
       "repository_status": "accessible",
       "stars": 0
     },
-    "repo": "badmike/jevmarket"
+    "repo": "badrelkhalyly-etu-alt/GraphOracle-AI"
   },
   {
     "description": "Portable Codex agent workflow: Sol, Astra, Luna roles, safe cross-platform installer, and optional Jev MCP",
@@ -32519,7 +32307,7 @@
       "language": "Go",
       "license": "LGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T08:52:16Z",
+      "pushed_at": "2026-12-22T14:57:32Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -35459,9 +35247,9 @@
       "language": "Python",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:44:29Z",
+      "pushed_at": "2026-12-22T19:27:29Z",
       "repository_status": "accessible",
-      "stars": 65508
+      "stars": 65528
     },
     "repo": "BerriAI/litellm"
   },
@@ -36347,7 +36135,7 @@
       "metadata_checked": "2026-12-22",
       "pushed_at": "2026-12-21T07:59:22Z",
       "repository_status": "accessible",
-      "stars": 136
+      "stars": 137
     },
     "repo": "bigai-nlco/Doppio"
   },
@@ -36952,6 +36740,20 @@
     "repo": "bit-cook/Jev-X-Blocker"
   },
   {
+    "description": "Event-driven coding agent orchestration for Rex",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:17:04Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "bitbonsai/b-rex"
+  },
+  {
     "description": "LLM Decision (Jev & Gemini) Client",
     "found": "2026-10-09",
     "metadata": {
@@ -37416,6 +37218,20 @@
       "stars": 1
     },
     "repo": "blackgirlbytes/software-factory"
+  },
+  {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:07:12Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "blackgirlbytes/voice-diner-dash"
   },
   {
     "description": "Tranche — input-bound, model-assisted PR discovery and review prioritization",
@@ -38221,7 +38037,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T21:51:01Z",
+      "pushed_at": "2026-12-22T19:08:15Z",
       "repository_status": "accessible",
       "stars": 11
     },
@@ -43243,7 +43059,7 @@
       "language": "TypeScript",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T04:35:02Z",
+      "pushed_at": "2026-12-22T19:08:16Z",
       "repository_status": "accessible",
       "stars": 4
     },
@@ -44043,7 +43859,7 @@
       "language": "TypeScript",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T17:20:48Z",
+      "pushed_at": "2026-12-22T16:52:22Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -45090,8 +44906,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T20:09:03Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:51Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -45244,8 +45060,8 @@
       "archived": false,
       "language": "Python",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-10-31",
-      "pushed_at": "2026-10-31T15:06:14Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:47:44Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -45741,7 +45557,7 @@
       "language": "Go",
       "license": "LGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T06:25:44Z",
+      "pushed_at": "2026-12-22T14:47:41Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -45948,6 +45764,20 @@
       "stars": 0
     },
     "repo": "cedarglass/Awesome-Chain-of-Thought-Monitorability"
+  },
+  {
+    "description": "R client for Jev, TypeSafe AI's typed-decision API",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "R",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:54:27Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "cedricbouffard/rjev"
   },
   {
     "description": "AI photo culling & sorting for macOS and Windows. Custom labels, local face recognition and RAW support, powered by TypeSafe Jev.",
@@ -46670,6 +46500,20 @@
     "repo": "chaekim96/spotify-review-triage"
   },
   {
+    "description": "Self-healing document parsing workflow that evaluates, repairs, and rolls back parse outputs for more reliable document AI.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:58:49Z",
+      "repository_status": "accessible",
+      "stars": 5
+    },
+    "repo": "chaeminyoon/Parse-Everything"
+  },
+  {
     "description": "",
     "found": "2026-09-22",
     "metadata": {
@@ -47247,7 +47091,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T15:35:23Z",
+      "pushed_at": "2026-12-22T14:13:32Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -47958,16 +47802,16 @@
     "repo": "chayutpongjun/OpenMausBot"
   },
   {
-    "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+    "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
     "found": "2026-11-14",
     "metadata": {
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T01:43:54Z",
+      "pushed_at": "2026-12-22T18:56:28Z",
       "repository_status": "accessible",
-      "stars": 95494
+      "stars": 95670
     },
     "repo": "cheaper-inference/OmniRoute"
   },
@@ -48490,8 +48334,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-20T12:30:10Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:48:32Z",
       "repository_status": "accessible",
       "stars": 11
     },
@@ -49618,8 +49462,8 @@
       "archived": false,
       "language": null,
       "license": "not-detected",
-      "metadata_checked": "2026-12-05",
-      "pushed_at": "2026-12-05T07:52:27Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:22:32Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -49708,6 +49552,20 @@
       "stars": 8
     },
     "repo": "Chriss09-ui/NEUMA"
+  },
+  {
+    "description": "Check a Spotify playlist for bot-farm patterns using public data. CLI, library and local MCP server.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:36:34Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "chrisschouk/spotcheck-oss"
   },
   {
     "description": "",
@@ -50678,8 +50536,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-10-16",
-      "pushed_at": "2026-10-16T13:45:43Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:47:22Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -50798,16 +50656,16 @@
     "repo": "cjenaro/ridgetop"
   },
   {
-    "description": "Modex-style anti-convergence scientific figure workflow & Agent Skill: 4,000 verified CC-BY top-journal figures, 6 novel composite styles, and 3-Tier Hybrid Critic (5ms PyMuPDF + 48d Neural Net + Visual Jev 4B)",
+    "description": "Anti-convergence scientific figure workflow & AI Agent Skill: 5,600 verified CC-BY top-journal figures, 6 composite styles, 3-tier hybrid critic (5ms PyMuPDF + 48d neural net + Visual Jev 4B)",
     "found": "2026-12-22",
     "metadata": {
       "archived": false,
       "language": "Python",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:42:25Z",
+      "pushed_at": "2026-12-22T18:46:14Z",
       "repository_status": "accessible",
-      "stars": 0
+      "stars": 3
     },
     "repo": "cjnlyr/topjournal-fig-workflow"
   },
@@ -51544,8 +51402,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-17",
-      "pushed_at": "2026-12-17T19:49:23Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:05:51Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -52795,9 +52653,9 @@
     "metadata": {
       "archived": false,
       "language": "Rust",
-      "license": "Apache-2.0",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T23:41:56Z",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:17:31Z",
       "repository_status": "accessible",
       "stars": 81
     },
@@ -53294,8 +53152,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T08:33:02Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:02:14Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -55712,6 +55570,20 @@
     "repo": "Cosmicbrain-AI/cosmic-core"
   },
   {
+    "description": "Jev Can Trade Stocks — a point-in-time O'Neil momentum backtest where TypeSafe's System One model picks the entries and judges the exits · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:49:57Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "cosmicstudentload/lproot"
+  },
+  {
     "description": "PathJev: calibrated, decision-native VLM for histopathology (MedGemma + decision head).",
     "found": "2026-10-29",
     "metadata": {
@@ -56015,7 +55887,7 @@
       "language": "Python",
       "license": "GPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T18:10:20Z",
+      "pushed_at": "2026-12-22T17:15:21Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -56211,7 +56083,7 @@
       "language": "C#",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T00:58:26Z",
+      "pushed_at": "2026-12-22T15:06:04Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -56675,9 +56547,9 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T07:13:54Z",
+      "pushed_at": "2026-12-22T17:17:34Z",
       "repository_status": "accessible",
-      "stars": 485
+      "stars": 487
     },
     "repo": "Crokily/pi-durable-bot"
   },
@@ -56744,10 +56616,10 @@
       "archived": false,
       "language": "Python",
       "license": "AGPL-3.0",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-18T21:18:45Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T15:26:33Z",
       "repository_status": "accessible",
-      "stars": 361
+      "stars": 364
     },
     "repo": "crow-hq/llm-wiki-v2"
   },
@@ -60024,6 +59896,20 @@
     "repo": "danemarguglio/pulp"
   },
   {
+    "description": "GitHub Action that labels, deduplicates and spam-checks issues with Jev, with calibrated confidence for every decision",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:15:45Z",
+      "repository_status": "accessible",
+      "stars": 1
+    },
+    "repo": "danfry1/jev-triage"
+  },
+  {
     "description": "",
     "found": "2026-11-29",
     "metadata": {
@@ -61406,6 +61292,20 @@
     "repo": "Darkgoatie/Entschied"
   },
   {
+    "description": "Freefall arm64 build snapshots (MIT, upstream Freefall contributors)",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:14:39Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "DarkHorse2007111/freefall-build"
+  },
+  {
     "description": "A Jev-powered model routing and skill selection MOD for Claude. Compatible with VSCode Claude extension",
     "found": "2026-12-01",
     "metadata": {
@@ -61856,6 +61756,20 @@
     "repo": "Das-rebel/a3m-router"
   },
   {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:56:02Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "dascapytal1559/infinitary-private"
+  },
+  {
     "description": "27 free standalone AI agents in four segments, 167 playbooks, JEV retrieval and CRM/ERP source. Paid ERP licensing; MIT agents and methods.",
     "found": "2026-10-19",
     "metadata": {
@@ -61990,8 +61904,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-17",
-      "pushed_at": "2026-12-16T22:47:02Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:25:40Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -62509,7 +62423,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:46:40Z",
+      "pushed_at": "2026-12-22T19:27:40Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -63028,8 +62942,8 @@
       "archived": false,
       "language": "Python",
       "license": "GPL-3.0",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T04:44:48Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:52:15Z",
       "repository_status": "accessible",
       "stars": 458
     },
@@ -63224,8 +63138,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T12:03:08Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:19:55Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -63535,7 +63449,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:07:08Z",
+      "pushed_at": "2026-12-22T19:05:32Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -64112,8 +64026,8 @@
       "archived": false,
       "language": "Go",
       "license": "MIT",
-      "metadata_checked": "2026-12-12",
-      "pushed_at": "2026-12-12T01:35:27Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:37:34Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -64649,9 +64563,9 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:25:58Z",
+      "pushed_at": "2026-12-22T19:26:40Z",
       "repository_status": "accessible",
-      "stars": 17
+      "stars": 18
     },
     "repo": "decocms/chat"
   },
@@ -66676,8 +66590,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-17T15:00:59Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:55:51Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -68490,8 +68404,8 @@
       "archived": false,
       "language": "Kotlin",
       "license": "not-detected",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-19T19:47:04Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:20:32Z",
       "repository_status": "accessible",
       "stars": 11
     },
@@ -68504,8 +68418,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-19T19:38:04Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:27:56Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -68518,8 +68432,8 @@
       "archived": false,
       "language": "Shell",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-19T19:32:24Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:56:29Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -69718,8 +69632,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-16T21:04:04Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:50:58Z",
       "repository_status": "accessible",
       "stars": 28
     },
@@ -69780,6 +69694,20 @@
       "stars": 1
     },
     "repo": "dkellerman/bipium"
+  },
+  {
+    "description": "kaiporbot是一个智能体协同工具",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:22:58Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "dkun6081-sys/kaiporbot"
   },
   {
     "description": "Multi-tenant Knowledge-to-Action generative search engine (Reps take-home)",
@@ -70467,9 +70395,9 @@
       "language": "Rust",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:43:24Z",
+      "pushed_at": "2026-12-22T19:27:50Z",
       "repository_status": "accessible",
-      "stars": 2389
+      "stars": 2392
     },
     "repo": "dofastted/vm2api"
   },
@@ -72718,8 +72646,8 @@
       "archived": false,
       "language": "Rust",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-18",
-      "pushed_at": "2026-12-18T20:18:02Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:03:14Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -73721,7 +73649,7 @@
       "language": "HTML",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T08:59:23Z",
+      "pushed_at": "2026-12-22T19:08:37Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -74159,7 +74087,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:04Z",
+      "pushed_at": "2026-12-22T19:27:48Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -74354,6 +74282,20 @@
     "repo": "dylanler/stem-cell-doomscroll-swarm"
   },
   {
+    "description": "One design brief, a dozen AI design skills, side by side. Websites, dashboards, slides, posters, logos, terminal apps, and more. Routes your brief to the best of 165 reviewed Claude Code and Codex skills, and you pick the winner blind.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:10:30Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "dylantarre/taste-test"
+  },
+  {
     "description": "Local-first coding-agent model router",
     "found": "2026-09-28",
     "metadata": {
@@ -74510,6 +74452,20 @@
     "repo": "e-visuals-studio/factory-core"
   },
   {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:47:23Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "e2e-inc/e2e-system-one"
+  },
+  {
     "description": "Production-grade agent skills from E5 Enclave Inc. — deliberation, verification, research, and shipping systems for AI agent fleets.",
     "found": "2026-10-31",
     "metadata": {
@@ -74636,6 +74592,20 @@
     "repo": "eandualem/entune"
   },
   {
+    "description": "Site and analyses for combining Bests Songs of the Year lists.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:53:39Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "eandx1/consensus-best-songs"
+  },
+  {
     "description": "Warcraft III (wc3env) as an AgentEnv Framework environment: an LLM agent plays a melee game against the game's AI through raw wc3env orders as MCP tools. Bring your own game.",
     "found": "2026-10-06",
     "metadata": {
@@ -74699,7 +74669,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:16Z",
+      "pushed_at": "2026-12-22T19:26:36Z",
       "repository_status": "accessible",
       "stars": 52
     },
@@ -74988,6 +74958,20 @@
     "repo": "EBHAVANI17/AgentOps"
   },
   {
+    "description": "Curated public catalog of agent/LLM tooling (skills, MCP, UI, automation). No personal projects.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": null,
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:59:38Z",
+      "repository_status": "accessible",
+      "stars": 2
+    },
+    "repo": "ebluffy/agent-tool-catalog"
+  },
+  {
     "description": "",
     "found": "2026-11-01",
     "metadata": {
@@ -75236,8 +75220,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-10",
-      "pushed_at": "2026-12-10T08:50:06Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T15:32:43Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -76597,7 +76581,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T06:04:10Z",
+      "pushed_at": "2026-12-22T13:13:23Z",
       "repository_status": "accessible",
       "stars": 4
     },
@@ -76654,8 +76638,8 @@
       "archived": false,
       "language": "Go",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-11-07",
-      "pushed_at": "2026-11-07T20:06:46Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:57:23Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -79284,6 +79268,20 @@
     "repo": "eosterloh/vibecheck"
   },
   {
+    "description": "The project connects AI DIAL Core to the LLM APIs of the clouds (Anthropic Messages, OpenAI Responses) as a Core plugin",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:14:28Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "epam/ai-dial-model-provider-plugin"
+  },
+  {
     "description": "Firebird hackathon knowledge base",
     "found": "2026-09-26",
     "metadata": {
@@ -79336,8 +79334,8 @@
       "archived": false,
       "language": "Go",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T04:29:05Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:47:02Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -79918,8 +79916,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-10-04",
-      "pushed_at": "2026-10-04T22:51:09Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:27:15Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -81356,6 +81354,20 @@
     "repo": "evaluatordriven/plumbline"
   },
   {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:51:26Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "Evan-Moss/jev-cape"
+  },
+  {
     "description": "A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models (preprint, v0.5)",
     "found": "2026-10-07",
     "metadata": {
@@ -81608,6 +81620,20 @@
       "stars": 0
     },
     "repo": "evermake/ask-jev"
+  },
+  {
+    "description": "Signed Mac helper that lets Claude use secrets in Bash without reading them",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Rust",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:53:58Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "evertonstz/secret-steward"
   },
   {
     "description": "",
@@ -85898,6 +85924,20 @@
     "repo": "fidgetycarrot/lumicast"
   },
   {
+    "description": "Bob Trades is an AI automated trading system, that let's you trade on crypto currencies with AI agents · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:17:10Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "Fiendglerejuvenate/hubjza"
+  },
+  {
     "description": "",
     "found": "2026-10-20",
     "metadata": {
@@ -86950,6 +86990,34 @@
     "repo": "fl0wo/landing-car"
   },
   {
+    "description": "Typed System-1 decisions (Laya/Jev) as the judgment layer of a quant research stack, with Claude as System 2. Requirements → design → code → experiments. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:32:49Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "flagsheikhemporium/lymjta"
+  },
+  {
+    "description": "Desktop app for paper-trading stocks and crypto on live prices, with TypeSafe's Jev making the calls and your stops, targets and limits enforced in code. Windows and macOS; never touches real money. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T15:49:26Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "flagsheikhemporium/tnllkt"
+  },
+  {
     "description": "Simple decision models API library",
     "found": "2026-10-03",
     "metadata": {
@@ -87705,7 +87773,7 @@
       "language": "Pascal",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:05Z",
+      "pushed_at": "2026-12-22T19:15:50Z",
       "repository_status": "accessible",
       "stars": 74
     },
@@ -90355,9 +90423,9 @@
       "language": "Python",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:10Z",
+      "pushed_at": "2026-12-22T19:26:49Z",
       "repository_status": "accessible",
-      "stars": 3781
+      "stars": 3828
     },
     "repo": "future-agi/future-agi"
   },
@@ -92417,7 +92485,7 @@
       "language": "Python",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T01:28:22Z",
+      "pushed_at": "2026-12-22T19:24:43Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -92725,7 +92793,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T10:06:02Z",
+      "pushed_at": "2026-12-22T15:26:16Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -95604,8 +95672,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-11-26",
-      "pushed_at": "2026-11-26T13:45:35Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:15:24Z",
       "repository_status": "accessible",
       "stars": 8
     },
@@ -95941,7 +96009,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:23:53Z",
+      "pushed_at": "2026-12-22T19:26:47Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -96039,7 +96107,7 @@
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:46:06Z",
+      "pushed_at": "2026-12-22T14:16:07Z",
       "repository_status": "accessible",
       "stars": 6
     },
@@ -96662,8 +96730,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T05:19:12Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:22:51Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -97220,6 +97288,20 @@
     "readme_checked": "2026-10-26",
     "repo": "ginvgo/JEV",
     "status": "readme-unavailable"
+  },
+  {
+    "description": "Multi-variant AMD/NVIDIA/Raspberry Pi evolution of alesha-pro/llm.asm (RDNA4 gfx1201 + Qwen4 + Portable OS Shell)",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Assembly",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:07:58Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "ginxy/llm.asm"
   },
   {
     "description": "",
@@ -98150,10 +98232,10 @@
       "archived": false,
       "language": "JavaScript",
       "license": "MIT",
-      "metadata_checked": "2026-11-27",
-      "pushed_at": "2026-11-26T13:48:04Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:12:55Z",
       "repository_status": "accessible",
-      "stars": 16
+      "stars": 17
     },
     "repo": "globalmpc/jev-router-effort"
   },
@@ -100162,6 +100244,20 @@
     "status": "needs-review-no-explicit-match"
   },
   {
+    "description": "Open-source real-time computer-use agent for the desktop: voice + live screen, bring-your-own decision and text models.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Swift",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:59:30Z",
+      "repository_status": "accessible",
+      "stars": 1
+    },
+    "repo": "graseeel/Versailles"
+  },
+  {
     "description": "DeepSeek + Z4Q fish tracking: offline spatial reasoning and 2,888-frame real API closed-loop feasibility archive",
     "found": "2026-10-03",
     "metadata": {
@@ -101699,7 +101795,7 @@
       "language": "Rust",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:13:05Z",
+      "pushed_at": "2026-12-22T19:25:48Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -102399,7 +102495,7 @@
       "language": "JavaScript",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T01:20:33Z",
+      "pushed_at": "2026-12-22T19:13:52Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -102476,14 +102572,14 @@
     "repo": "GxBrasilNOficial/GeneXus-XPZ-Skills"
   },
   {
-    "description": "Open-source red-team testing for AI agents. 335 bundled probes with OWASP LLM Top 10, MITRE ATLAS, and NIST AI RMF mappings. Selected probes use recorded browser requests, MCP tool calls, or mock payments. CLI, SARIF, GitHub Action.",
+    "description": "Open-source red-team testing for AI agents. 356 probes mapped to OWASP LLM Top 10, MITRE ATLAS and NIST AI RMF. MCP, browser and payment verdicts come from recorded actions. CLI, GitHub Action, SARIF, JUnit.",
     "found": "2026-11-04",
     "metadata": {
       "archived": false,
       "language": "Python",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T05:30:53Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:56:54Z",
       "repository_status": "accessible",
       "stars": 230
     },
@@ -103604,8 +103700,8 @@
       "archived": false,
       "language": "Rust",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:38:02Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:21:16Z",
       "repository_status": "accessible",
       "stars": 5
     },
@@ -104178,8 +104274,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T23:33:22Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:15:35Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -106142,8 +106238,8 @@
       "archived": false,
       "language": "Go",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T02:49:26Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T13:12:00Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -107186,10 +107282,10 @@
       "archived": false,
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-16T08:59:31Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:51:06Z",
       "repository_status": "accessible",
-      "stars": 879
+      "stars": 893
     },
     "repo": "HelpCode-ai/anythingmcp"
   },
@@ -107439,7 +107535,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:12:46Z",
+      "pushed_at": "2026-12-22T19:20:47Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -107524,8 +107620,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-18T15:14:44Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:19:28Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -109291,7 +109387,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:41:21Z",
+      "pushed_at": "2026-12-22T18:44:34Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -109544,8 +109640,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-19T18:37:27Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:18:28Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -112475,7 +112571,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T07:33:55Z",
+      "pushed_at": "2026-12-22T11:59:52Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -113005,7 +113101,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T07:48:17Z",
+      "pushed_at": "2026-12-22T19:16:30Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -113918,8 +114014,8 @@
       "archived": false,
       "language": "JavaScript",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-17",
-      "pushed_at": "2026-12-17T13:17:53Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:12:26Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -113998,6 +114094,20 @@
       "stars": 0
     },
     "repo": "iamorlando/homebrew-ai_lab"
+  },
+  {
+    "description": "Le programme qui applique AGENTS.md : il fait travailler mes agents avec le moteur de mon choix, sous mon contrôle et à coût limité.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "JavaScript",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:10:00Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "IamPhilG/aios-orchestrateur"
   },
   {
     "description": "",
@@ -114865,7 +114975,7 @@
       "language": "Rust",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T08:36:28Z",
+      "pushed_at": "2026-12-22T13:01:35Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -115124,6 +115234,20 @@
       "stars": 1
     },
     "repo": "Idubox/IDU-PI"
+  },
+  {
+    "description": "Orquestador cross-CLI de agentes de IA: delega a Claude Code, OpenCode, Codex, Pi y más; audita cada cambio con preflight/postflight y arbitra decisiones con Kev/Jev.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:27:16Z",
+      "repository_status": "accessible",
+      "stars": 1
+    },
+    "repo": "Idubox/PODA"
   },
   {
     "description": "Code Like I'm Five - sets up a simple and cost-effective 5 agent team for github copilot in visual studio code - insiders",
@@ -116387,7 +116511,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T10:56:30Z",
+      "pushed_at": "2026-12-22T14:57:50Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -117155,9 +117279,9 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:41Z",
+      "pushed_at": "2026-12-22T19:27:54Z",
       "repository_status": "accessible",
-      "stars": 1795
+      "stars": 1809
     },
     "repo": "infinitary-labs/infinitary-apps"
   },
@@ -117823,7 +117947,7 @@
       "language": "Python",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:22Z",
+      "pushed_at": "2026-12-22T19:27:54Z",
       "repository_status": "accessible",
       "stars": 9
     },
@@ -118877,7 +119001,7 @@
       "language": "Java",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T10:48:57Z",
+      "pushed_at": "2026-12-22T14:04:16Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -119826,8 +119950,8 @@
       "archived": false,
       "language": "Go",
       "license": "LGPL-3.0",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T04:30:24Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:09:34Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -120056,6 +120180,48 @@
       "stars": 28
     },
     "repo": "itsflownium/mercury-hermes-rust-rewrite"
+  },
+  {
+    "description": "A web-based Employee Management System using React, TypeScript, Chakra UI, and Supabase.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:27:10Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "ItsMark20/employee-management-system"
+  },
+  {
+    "description": "A 2025 prototype of clinical decision support with a medical scribe: live transcripts, notes, alerts and an AI advisor.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:37:49Z",
+      "repository_status": "accessible",
+      "stars": 1
+    },
+    "repo": "itsmartinwho/clinical-decision-support-system-plus-medical-scribe"
+  },
+  {
+    "description": "Scores public predictions in psychiatry and psychedelic medicine by Brier score, with every quote and source linked.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:37:51Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "itsmartinwho/psychiatry-pundit-scorer"
   },
   {
     "description": "Your friends have better taste than the algorithm. A private, self-hosted feed of the best posts from every network, picked by your closest friends and family.",
@@ -123072,8 +123238,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-17",
-      "pushed_at": "2026-12-17T13:56:40Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:57:13Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -126336,10 +126502,10 @@
       "archived": false,
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:51:04Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:21:05Z",
       "repository_status": "accessible",
-      "stars": 0
+      "stars": 1
     },
     "repo": "jegius/dsh-orchestrator"
   },
@@ -126998,6 +127164,20 @@
       "stars": 0
     },
     "repo": "jerryshao2012/decision-demo"
+  },
+  {
+    "description": "AI users that actually test your apps.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:50:59Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "jerrystark7/TapJury"
   },
   {
     "description": "This repository is dedicated to summarizing papers related to large language models with the field of law",
@@ -129542,10 +129722,10 @@
       "archived": false,
       "language": "HTML",
       "license": "MIT",
-      "metadata_checked": "2026-10-17",
-      "pushed_at": "2026-10-17T15:41:18Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:12:23Z",
       "repository_status": "accessible",
-      "stars": 2248
+      "stars": 2366
     },
     "repo": "Jieyab89/OSINT-Cheat-sheet"
   },
@@ -130847,7 +131027,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T01:27:35Z",
+      "pushed_at": "2026-12-22T15:24:09Z",
       "repository_status": "accessible",
       "stars": 239
     },
@@ -131642,6 +131822,20 @@
     "repo": "joe5saia/hearth"
   },
   {
+    "description": "Theseus is a pull-request (PR) reviewer that utilizes the Jev to choose the review effort needed, OMP to safely run the review with your Claude/Codex subscription usage.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:44:35Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "joeharris76/theseus"
+  },
+  {
     "description": "Merchant enrichment API in Rust, hosted on AWS Lambda with CloudFront and OpenTofu",
     "found": "2026-10-17",
     "metadata": {
@@ -132070,8 +132264,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T04:13:12Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:56:36Z",
       "repository_status": "accessible",
       "stars": 61
     },
@@ -132396,8 +132590,8 @@
       "archived": false,
       "language": "PHP",
       "license": "MIT",
-      "metadata_checked": "2026-12-18",
-      "pushed_at": "2026-12-18T20:26:06Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:09:24Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -133490,8 +133684,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T05:54:33Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:21:24Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -137180,8 +137374,8 @@
       "archived": false,
       "language": "JavaScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-19T19:31:18Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:27:36Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -138001,7 +138195,7 @@
       "language": "Go",
       "license": "LGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:45:40Z",
+      "pushed_at": "2026-12-22T12:56:54Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -139755,7 +139949,7 @@
       "language": "HTML",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T16:41:48Z",
+      "pushed_at": "2026-12-22T14:51:06Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -140279,7 +140473,7 @@
       "language": "Rust",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:12:40Z",
+      "pushed_at": "2026-12-22T18:48:53Z",
       "repository_status": "accessible",
       "stars": 10
     },
@@ -142370,8 +142564,8 @@
       "archived": false,
       "language": "Rust",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-16T08:34:20Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:37:44Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -144837,7 +145031,7 @@
       "language": "Shell",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:08:31Z",
+      "pushed_at": "2026-12-22T19:25:20Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -145362,8 +145556,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:52:41Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:32Z",
       "repository_status": "accessible",
       "stars": 809
     },
@@ -145530,8 +145724,8 @@
       "archived": false,
       "language": null,
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T05:31:59Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:16:46Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -146001,7 +146195,7 @@
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T21:21:14Z",
+      "pushed_at": "2026-12-22T17:51:58Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -147948,8 +148142,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T19:44:10Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:51:23Z",
       "repository_status": "accessible",
       "stars": 4
     },
@@ -148068,6 +148262,20 @@
       "stars": 6
     },
     "repo": "Kreycin/scope"
+  },
+  {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:53:26Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "krezisky/pythia"
   },
   {
     "description": "an MCP for the tododdle project management service",
@@ -149083,7 +149291,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:38:37Z",
+      "pushed_at": "2026-12-22T19:24:23Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -151486,8 +151694,8 @@
       "archived": false,
       "language": "Python",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-15",
-      "pushed_at": "2026-12-15T18:57:19Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:56:02Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -152347,7 +152555,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T18:45:34Z",
+      "pushed_at": "2026-12-22T16:37:45Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -152496,6 +152704,20 @@
     "repo": "ldfpku/pdf-translate-zh"
   },
   {
+    "description": "YAML workflows for LLMs and decision models executed as SQL in DuckDB",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:21:12Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "ldominguez50/duckdb-ai-dag-poc"
+  },
+  {
     "description": "每日从8平台热榜筛选最有价值的1条技术资讯并归档",
     "found": "2026-09-28",
     "metadata": {
@@ -152561,7 +152783,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:07:04Z",
+      "pushed_at": "2026-12-22T14:25:14Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -158479,7 +158701,7 @@
       "language": "Go",
       "license": "LGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T00:15:19Z",
+      "pushed_at": "2026-12-22T15:22:16Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -158523,7 +158745,7 @@
       "language": "HTML",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T06:37:22Z",
+      "pushed_at": "2026-12-22T13:59:07Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -158951,7 +159173,7 @@
       "language": "Go",
       "license": "LGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:05:39Z",
+      "pushed_at": "2026-12-22T13:26:20Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -159098,8 +159320,8 @@
       "archived": false,
       "language": "Python",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-18",
-      "pushed_at": "2026-12-15T18:37:26Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:47:57Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -159724,10 +159946,10 @@
       "archived": false,
       "language": "Rust",
       "license": "MIT",
-      "metadata_checked": "2026-12-17",
-      "pushed_at": "2026-12-17T05:33:28Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:11:19Z",
       "repository_status": "accessible",
-      "stars": 18
+      "stars": 19
     },
     "readme_checked": "2026-11-27",
     "repo": "lsjwzh/MultiCC",
@@ -160195,7 +160417,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:31:18Z",
+      "pushed_at": "2026-12-22T19:11:28Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -160236,8 +160458,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-13",
-      "pushed_at": "2026-12-13T01:37:44Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:58:39Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -160992,10 +161214,10 @@
       "archived": false,
       "language": "HTML",
       "license": "MIT",
-      "metadata_checked": "2026-10-07",
-      "pushed_at": "2026-10-07T21:07:04Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:10:10Z",
       "repository_status": "accessible",
-      "stars": 0
+      "stars": 1
     },
     "repo": "luishowin/essential-os"
   },
@@ -161733,7 +161955,7 @@
       "language": "TypeScript",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T15:25:08Z",
+      "pushed_at": "2026-12-22T12:40:32Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -162777,7 +162999,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:44:45Z",
+      "pushed_at": "2026-12-22T18:50:20Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -163617,7 +163839,7 @@
       "language": "JavaScript",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T08:50:11Z",
+      "pushed_at": "2026-12-22T12:22:41Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -166641,7 +166863,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:06Z",
+      "pushed_at": "2026-12-22T19:26:25Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -169561,7 +169783,7 @@
       "language": "JavaScript",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T15:22:44Z",
+      "pushed_at": "2026-12-22T15:09:13Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -171290,6 +171512,20 @@
     "repo": "mchgood/jev-eval"
   },
   {
+    "description": "Prototype of a life sim where AI models decide what residents do and write what they say",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:53:29Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "mchusma/whats-to-come"
+  },
+  {
     "description": "",
     "found": "2026-11-10",
     "metadata": {
@@ -171316,6 +171552,20 @@
       "stars": 0
     },
     "repo": "mcloh/decision-models-benchmark"
+  },
+  {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:10:53Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "mclovin137/Vitarumo"
   },
   {
     "description": "Trellis AI Harness — Single-Binary Rust Multi-Provider AI Orchestrator, 3-Stage Borda Council Engine & Developer Lifecycle Cockpit",
@@ -171809,7 +172059,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:26:35Z",
+      "pushed_at": "2026-12-22T18:16:43Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -172091,7 +172341,7 @@
       "language": "TypeScript",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T05:56:17Z",
+      "pushed_at": "2026-12-22T19:28:03Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -172347,7 +172597,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T01:36:22Z",
+      "pushed_at": "2026-12-22T14:20:09Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -172361,7 +172611,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T01:36:30Z",
+      "pushed_at": "2026-12-22T16:46:33Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -172502,8 +172752,8 @@
       "archived": false,
       "language": "Go",
       "license": "LGPL-3.0",
-      "metadata_checked": "2026-12-18",
-      "pushed_at": "2026-12-17T17:36:16Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:26:34Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -173203,7 +173453,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:25:58Z",
+      "pushed_at": "2026-12-22T18:57:20Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -176811,7 +177061,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T00:29:57Z",
+      "pushed_at": "2026-12-22T18:27:18Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -177498,6 +177748,20 @@
     "repo": "mizchi/skills"
   },
   {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Rust",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:59:33Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "mizchi/vecfit"
+  },
+  {
     "description": "Candidate-aware clipboard ranking and abstention distilled into Laya-multilingual for local Apple GPU inference",
     "found": "2026-09-21",
     "metadata": {
@@ -178046,8 +178310,8 @@
       "archived": false,
       "language": "Rust",
       "license": "MIT",
-      "metadata_checked": "2026-12-13",
-      "pushed_at": "2026-12-13T08:40:13Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:26:54Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -178246,10 +178510,10 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T19:56:41Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:23:57Z",
       "repository_status": "accessible",
-      "stars": 21351
+      "stars": 21370
     },
     "repo": "modelscope/FunASR"
   },
@@ -178261,9 +178525,9 @@
       "language": "Python",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:05:06Z",
+      "pushed_at": "2026-12-22T16:38:11Z",
       "repository_status": "accessible",
-      "stars": 16353
+      "stars": 16354
     },
     "repo": "modelscope/ms-swift"
   },
@@ -178438,6 +178702,20 @@
     "readme_checked": "2026-10-30",
     "repo": "mogita/jev-decider",
     "status": "needs-review-no-explicit-match"
+  },
+  {
+    "description": "An experimental synthetic decision model provider-agnostic, with support for Jev, Laya, OpenAI Decision APIs and the likes",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:37:07Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "moguri-dev/moguri-decision"
   },
   {
     "description": "RAGTruth hallucination detection: zero-shot vs LoRA SFT vs LoRA + classification head, 0.8B-27B, vLLM latency",
@@ -179772,10 +180050,10 @@
     "found": "2026-10-10",
     "metadata": {
       "archived": false,
-      "language": "TypeScript",
+      "language": "Swift",
       "license": "MIT",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T14:37:50Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:22:00Z",
       "repository_status": "accessible",
       "stars": 18
     },
@@ -180638,10 +180916,10 @@
       "archived": false,
       "language": "Rust",
       "license": "MIT",
-      "metadata_checked": "2026-10-28",
-      "pushed_at": "2026-10-28T15:06:21Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:45:53Z",
       "repository_status": "accessible",
-      "stars": 4
+      "stars": 5
     },
     "repo": "mourad-ghafiri/Bisa"
   },
@@ -181676,8 +181954,8 @@
       "archived": false,
       "language": "HTML",
       "license": "MIT",
-      "metadata_checked": "2026-12-14",
-      "pushed_at": "2026-12-14T03:13:28Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:02:14Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -182462,6 +182740,20 @@
     "repo": "mudasir-007/RazorRisk-Agentic-AI-Payment-Fraud-Risk-Investigation-Platform-"
   },
   {
+    "description": "AI agent that triages alerts, correlates metrics/logs/traces, and proposes runbook-based remediation with human approval.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:00Z",
+      "repository_status": "accessible",
+      "stars": 1
+    },
+    "repo": "MuditTandon20/AI-SRE-Agent"
+  },
+  {
     "description": "An AI security awesome list / learning journey",
     "found": "2026-12-21",
     "metadata": {
@@ -182961,7 +183253,7 @@
       "language": "TypeScript",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T16:53:40Z",
+      "pushed_at": "2026-12-22T19:02:40Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -185046,8 +185338,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-15T18:42:56Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:32:47Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -185810,8 +186102,8 @@
       "archived": false,
       "language": "Rust",
       "license": "MIT",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-16T20:52:12Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:24:59Z",
       "repository_status": "accessible",
       "stars": 43
     },
@@ -186390,8 +186682,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-18T15:52:41Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:00:26Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -187061,7 +187353,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T08:09:08Z",
+      "pushed_at": "2026-12-22T12:11:51Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -187684,6 +187976,20 @@
     "repo": "Neautrino/fluide"
   },
   {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:08:33Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "neb636/Kaylee-Gamepack"
+  },
+  {
     "description": "Automatic create changelog with AI. 🤖 It provides CLI and github actions. 🚀  https://www.npmjs.com/package/@nyaomaru/changelog-bot",
     "found": "2026-12-05",
     "metadata": {
@@ -188071,7 +188377,7 @@
       "language": "C#",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T09:56:07Z",
+      "pushed_at": "2026-12-22T18:53:16Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -188368,8 +188674,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-07",
-      "pushed_at": "2026-12-07T01:58:41Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:48:49Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -192136,6 +192442,20 @@
     "repo": "nnance/home-jev"
   },
   {
+    "description": "Semantic search for your Telegram chats — fully local hybrid retrieval, MCP server + CLI for any AI agent",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:37:27Z",
+      "repository_status": "accessible",
+      "stars": 2
+    },
+    "repo": "nnemirovsky/grepogram"
+  },
+  {
     "description": "",
     "found": "2026-09-19",
     "metadata": {
@@ -194158,6 +194478,20 @@
     "repo": "NullNaveen/loadout"
   },
   {
+    "description": "Fine-tunes Qwen3.5-2B as an LLM judge that gives calibrated probabilities over a 4-level rating scale. Compares six ways to elicit probabilities and several proper-scoring-rule losses (log loss, Brier, RPS, RIGN), then adds RL (RLOO) with scoring-rule rewards.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T13:37:18Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "nullset-mit/brier-patch"
+  },
+  {
     "description": "",
     "found": "2026-12-09",
     "metadata": {
@@ -194960,8 +195294,8 @@
       "archived": false,
       "language": "Python",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-11-20",
-      "pushed_at": "2026-11-20T07:20:15Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:03:22Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -195925,7 +196259,7 @@
       "language": "Rust",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:19:31Z",
+      "pushed_at": "2026-12-22T19:09:43Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -197418,6 +197752,20 @@
     "repo": "OnixResearch/data-lab"
   },
   {
+    "description": "A macOS CLI and MCP server for desktop and browser automation with Jev and Gemini Decision 2.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Swift",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:27:50Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "OnkayC/computer-decisions"
+  },
+  {
     "description": "Deterministic proof first, a calibrated good hunch second. Open source maintainer tools built on TypeSafe AI's Jev.",
     "found": "2026-12-02",
     "metadata": {
@@ -197439,7 +197787,7 @@
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T15:09:19Z",
+      "pushed_at": "2026-12-22T15:46:33Z",
       "repository_status": "accessible",
       "stars": 107
     },
@@ -199818,6 +200166,20 @@
     "repo": "ottosulin/awesome-ai-security"
   },
   {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T13:48:15Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "ottosulin/hermes-deep-analysis"
+  },
+  {
     "description": "本地实时课堂双语字幕 · 全本地英→中字幕，说话人一句定稿即出中文（ClassLive）",
     "found": "2026-10-04",
     "metadata": {
@@ -200708,8 +201070,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-18",
-      "pushed_at": "2026-12-17T17:20:20Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T15:05:05Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -201072,8 +201434,8 @@
       "archived": false,
       "language": "Go",
       "license": "MIT",
-      "metadata_checked": "2026-12-14",
-      "pushed_at": "2026-12-14T21:04:34Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:21Z",
       "repository_status": "accessible",
       "stars": 12
     },
@@ -201469,7 +201831,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T00:37:59Z",
+      "pushed_at": "2026-12-22T15:10:26Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -201539,7 +201901,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:04:00Z",
+      "pushed_at": "2026-12-22T19:25:02Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -201760,6 +202122,20 @@
     "repo": "Papi94/frog-farm-xyz"
   },
   {
+    "description": "Agent IA personnel (Hermes Agent) déployé 24/7 sur mon NAS — piloté via Discord/Telegram, contrôle d'appareils SSH/Tailscale, tâches planifiées et skills custom. Projet perso.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:05:23Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "PaquitoOff/agent-hermes-personnel"
+  },
+  {
     "description": "A confirm-before-execute REPL for LLM agents: interpretation and plan as readable pseudocode for reasoning-independent alignment throughout any task",
     "found": "2026-09-30",
     "metadata": {
@@ -201895,9 +202271,9 @@
       "language": "JavaScript",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:13:08Z",
+      "pushed_at": "2026-12-22T19:19:55Z",
       "repository_status": "accessible",
-      "stars": 1417
+      "stars": 1418
     },
     "repo": "Parcha-ai/agentrun"
   },
@@ -201908,10 +202284,10 @@
       "archived": false,
       "language": "Go",
       "license": "AGPL-3.0",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T23:31:34Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:01Z",
       "repository_status": "accessible",
-      "stars": 741
+      "stars": 747
     },
     "repo": "pardnchiu/Agenvoy"
   },
@@ -202325,7 +202701,7 @@
       "language": "Rust",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:04:58Z",
+      "pushed_at": "2026-12-22T19:11:09Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -203554,10 +203930,10 @@
       "archived": false,
       "language": "TypeScript",
       "license": "GPL-3.0",
-      "metadata_checked": "2026-11-24",
-      "pushed_at": "2026-11-24T14:10:08Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:40:04Z",
       "repository_status": "accessible",
-      "stars": 120
+      "stars": 141
     },
     "repo": "PBJ-2/clauderipple"
   },
@@ -207338,10 +207714,10 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T19:34:06Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:42:28Z",
       "repository_status": "accessible",
-      "stars": 0
+      "stars": 1
     },
     "repo": "pixelmind-bilkent/PixelMind"
   },
@@ -208704,8 +209080,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T23:41:46Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:28:09Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -210360,6 +210736,20 @@
     "repo": "primorLee/JEV-WAM"
   },
   {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:20:48Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "prince-s19/Briefora"
+  },
+  {
     "description": "A small, inspectable Python agent harness: path-jailed tools, approval flow, secret redaction, durable sessions, six providers, and zero runtime dependencies.",
     "found": "2026-10-24",
     "metadata": {
@@ -210801,7 +211191,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T09:13:40Z",
+      "pushed_at": "2026-12-22T16:59:48Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -211764,8 +212154,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-11-10",
-      "pushed_at": "2026-11-10T15:17:55Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:11:22Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -211778,8 +212168,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-17",
-      "pushed_at": "2026-12-16T22:10:06Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:04:47Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -212850,8 +213240,8 @@
       "archived": false,
       "language": "Rust",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-11-06",
-      "pushed_at": "2026-11-06T21:12:23Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:48:15Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -214238,8 +214628,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-16T20:41:35Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:39:18Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -214724,6 +215114,20 @@
       "stars": 2
     },
     "repo": "radimsem/keek"
+  },
+  {
+    "description": "radio-t bot слушает чат telegram и реагирует на определенные команды и фрагменты текста.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Go",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:36:25Z",
+      "repository_status": "accessible",
+      "stars": 67
+    },
+    "repo": "radio-t/super-bot"
   },
   {
     "description": "Intelligent model router: multiplexes local LM Studio models and priced cloud gateways, classifies prompts by use case, keeps sensitive data local, logs real spend, and learns from outcomes. Zero-dependency Python.",
@@ -217107,7 +217511,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:18:51Z",
+      "pushed_at": "2026-12-22T18:58:07Z",
       "repository_status": "accessible",
       "stars": 6
     },
@@ -217135,7 +217539,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T07:12:27Z",
+      "pushed_at": "2026-12-22T18:08:05Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -217468,6 +217872,20 @@
     "repo": "rawsab/tailor"
   },
   {
+    "description": "An LLM router that uses Jev (TypeSafe System One) to dispatch each request to the cheapest model and lowest reasoning effort that will do the job. OpenAI-compatible proxy, Claude Code and Codex wrappers, TypeScript and C#.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "C#",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:03:58Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "Rawson08/the-llm-dispatcher"
+  },
+  {
     "description": "an ai companion named core",
     "found": "2026-11-14",
     "metadata": {
@@ -217680,6 +218098,20 @@
       "stars": 82
     },
     "repo": "RayenMlayeh/jevcrawl"
+  },
+  {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:02:20Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "rayhankhilji/paraglide"
   },
   {
     "description": "Every public signal of the war in Ukraine on one live map: air threats, alerts, the front line, military air and sea, satellites and forecasts. EDTH London 2026.",
@@ -221277,7 +221709,7 @@
       "language": "Rust",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T08:01:09Z",
+      "pushed_at": "2026-12-22T18:28:50Z",
       "repository_status": "accessible",
       "stars": 4
     },
@@ -223163,7 +223595,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T01:55:31Z",
+      "pushed_at": "2026-12-22T18:58:49Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -224169,7 +224601,7 @@
       "language": "Python",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:49Z",
+      "pushed_at": "2026-12-22T17:17:31Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -224826,8 +225258,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:58:53Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:47:05Z",
       "repository_status": "accessible",
       "stars": 36
     },
@@ -226334,8 +226766,8 @@
       "archived": false,
       "language": "JavaScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-20T11:16:25Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:27:48Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -226575,7 +227007,7 @@
       "language": "TypeScript",
       "license": "AGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T06:59:10Z",
+      "pushed_at": "2026-12-22T19:27:43Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -227699,7 +228131,7 @@
       "language": "HTML",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:42:55Z",
+      "pushed_at": "2026-12-22T19:27:48Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -227930,6 +228362,20 @@
       "stars": 0
     },
     "repo": "s-moraes/ReadQuest_content"
+  },
+  {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:03Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "s-moraes/ReadQuest_SWArchitecture"
   },
   {
     "description": "",
@@ -228680,8 +229126,8 @@
       "archived": false,
       "language": "Rust",
       "license": "MIT",
-      "metadata_checked": "2026-12-02",
-      "pushed_at": "2026-12-02T14:21:44Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T13:13:00Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -229802,8 +230248,8 @@
       "archived": false,
       "language": "C#",
       "license": "AGPL-3.0",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T23:30:09Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:47:54Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -230583,7 +231029,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T00:16:06Z",
+      "pushed_at": "2026-12-22T18:04:19Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -230682,8 +231128,8 @@
       "archived": false,
       "language": "Zig",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-17",
-      "pushed_at": "2026-12-17T15:07:26Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:23:00Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -232795,9 +233241,9 @@
       "language": "Python",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T09:13:49Z",
+      "pushed_at": "2026-12-22T16:52:40Z",
       "repository_status": "accessible",
-      "stars": 67
+      "stars": 68
     },
     "repo": "saya-ch/model-muses"
   },
@@ -233940,8 +234386,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-19",
-      "pushed_at": "2026-12-19T02:07:50Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:07:31Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -234361,9 +234807,9 @@
     "metadata": {
       "archived": false,
       "language": "TypeScript",
-      "license": "not-detected",
-      "metadata_checked": "2026-11-30",
-      "pushed_at": "2026-11-29T20:06:59Z",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T11:22:30Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -234591,7 +235037,7 @@
       "language": "Shell",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:27:31Z",
+      "pushed_at": "2026-12-22T18:29:02Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -239126,6 +239572,20 @@
     "repo": "shivansh193/vjev"
   },
   {
+    "description": "A gate that checks what a computer-use agent actually saved before calling the job done",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:58:00Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "shivanshudwivedi/proof-of-deployment"
+  },
+  {
     "description": "Find best working open-source repos, check licenses, clone permissive ones, generate business productization briefs",
     "found": "2026-10-01",
     "metadata": {
@@ -239138,6 +239598,20 @@
       "stars": 0
     },
     "repo": "Shivay00001/repo-biz-finder"
+  },
+  {
+    "description": "Android client for VQ Agent — phone-first interface for the VQ agentic engine.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Kotlin",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T13:47:49Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "Shivay00001/vq-agent-app"
   },
   {
     "description": "",
@@ -243196,8 +243670,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T07:02:44Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T17:54:26Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -243860,8 +244334,8 @@
       "archived": false,
       "language": "Python",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T04:46:44Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:57:34Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -245434,8 +245908,8 @@
       "archived": false,
       "language": "C#",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T09:46:58Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:54Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -247288,8 +247762,8 @@
       "archived": false,
       "language": "HTML",
       "license": "not-detected",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T20:03:43Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:22:24Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -247350,6 +247824,20 @@
       "stars": 1
     },
     "repo": "Spectree-Tecnologia/spectree-invoker"
+  },
+  {
+    "description": "Eikos-27B vs Jev: live paper trading on Hyperliquid. Real prices, simulated money, rules hashed before the start. · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:49:45Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "speedalchemistremain/spvppi"
   },
   {
     "description": "",
@@ -247498,8 +247986,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-16T20:26:56Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:41:36Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -247801,7 +248289,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T18:30:34Z",
+      "pushed_at": "2026-12-22T18:35:38Z",
       "repository_status": "accessible",
       "stars": 159
     },
@@ -248634,6 +249122,20 @@
     "repo": "stancsz/subroute"
   },
   {
+    "description": "LangChain's post-order agent workshop adapted for a signed-in Codex CLI.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Jupyter Notebook",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:22:49Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "standard-astronomer/post-order-agent-codex"
+  },
+  {
     "description": "recursive decision model browsing",
     "found": "2026-11-15",
     "metadata": {
@@ -248684,8 +249186,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:22:00Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:19:36Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -249424,8 +249926,8 @@
       "archived": false,
       "language": "Python",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T13:18:43Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:18:37Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -251982,8 +252484,8 @@
       "archived": false,
       "language": null,
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T04:57:50Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:59:03Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -255746,8 +256248,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:28:23Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:22:45Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -256690,8 +257192,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-10-27",
-      "pushed_at": "2026-10-27T14:33:17Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:24:23Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -256704,8 +257206,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-11",
-      "pushed_at": "2026-12-11T04:52:21Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:24:34Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -257405,7 +257907,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:08:30Z",
+      "pushed_at": "2026-12-22T18:55:57Z",
       "repository_status": "accessible",
       "stars": 4
     },
@@ -259794,8 +260296,8 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:31:42Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:15:41Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -260934,8 +261436,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-12",
-      "pushed_at": "2026-12-12T01:35:31Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:01:54Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -261482,8 +261984,8 @@
       "archived": false,
       "language": "Rust",
       "license": "MIT",
-      "metadata_checked": "2026-11-29",
-      "pushed_at": "2026-11-29T22:20:49Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:04:07Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -262295,7 +262797,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:06:15Z",
+      "pushed_at": "2026-12-22T19:26:09Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -263143,7 +263645,7 @@
       "language": "Go",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T06:39:48Z",
+      "pushed_at": "2026-12-22T15:08:16Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -265639,7 +266141,7 @@
       "language": "Python",
       "license": "Apache-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:47:10Z",
+      "pushed_at": "2026-12-22T18:59:42Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -267303,7 +267805,7 @@
       "language": "Python",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T22:52:25Z",
+      "pushed_at": "2026-12-22T12:08:18Z",
       "repository_status": "accessible",
       "stars": 1
     },
@@ -269497,7 +269999,7 @@
       "language": "Python",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T04:29:59Z",
+      "pushed_at": "2026-12-22T18:35:11Z",
       "repository_status": "accessible",
       "stars": 647
     },
@@ -269580,8 +270082,8 @@
       "archived": false,
       "language": "Python",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T04:07:07Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:50:01Z",
       "repository_status": "accessible",
       "stars": 4
     },
@@ -270006,8 +270508,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T23:40:07Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:25:58Z",
       "repository_status": "accessible",
       "stars": 99
     },
@@ -272281,7 +272783,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T10:56:43Z",
+      "pushed_at": "2026-12-22T18:03:03Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -272514,6 +273016,20 @@
     "readme_checked": "2026-10-22",
     "repo": "Underwater008/clanker-pit",
     "status": "needs-review-no-explicit-match"
+  },
+  {
+    "description": "Universal multi-tenant Autonomous Defense Platform (Go 1.23+, Envoy ext_proc, System-0 + 4-provider AI, OPA, ClickHouse OCSF, Control API & Dashboard)",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Go",
+      "license": "NOASSERTION",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:07:21Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "undowhai113/defense-platform-decision"
   },
   {
     "description": "Universal multi-tenant Autonomous Defense Platform (Go 1.23+, Envoy ext_proc, System-0 + 4-provider AI, OPA, ClickHouse OCSF, Control API & Dashboard)",
@@ -274608,8 +275124,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "MIT",
-      "metadata_checked": "2026-12-20",
-      "pushed_at": "2026-12-20T19:46:03Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:15:40Z",
       "repository_status": "accessible",
       "stars": 65
     },
@@ -276088,6 +276604,20 @@
       "stars": 0
     },
     "repo": "vergeseniorshack/wuefmo"
+  },
+  {
+    "description": "Multilingual Jev trading dashboard with real-time Kuru and Hyperliquid market data, simulated trading, and model decision guides. Live website: https://jev-trader.com · 📡 https://194-242-56-10.sslip.io/m/gh",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T11:48:05Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "vergeseniorshack/wyjuof"
   },
   {
     "description": "",
@@ -278986,8 +279516,8 @@
       "archived": false,
       "language": "HTML",
       "license": "not-detected",
-      "metadata_checked": "2026-12-15",
-      "pushed_at": "2026-12-15T14:03:51Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T14:06:59Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -279304,10 +279834,10 @@
       "archived": false,
       "language": "Go",
       "license": "Apache-2.0",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T17:57:53Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:21:30Z",
       "repository_status": "accessible",
-      "stars": 6831
+      "stars": 6860
     },
     "repo": "vllm-project/semantic-router"
   },
@@ -280766,10 +281296,10 @@
       "archived": false,
       "language": "Python",
       "license": "MIT",
-      "metadata_checked": "2026-12-16",
-      "pushed_at": "2026-12-16T08:52:30Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:05:26Z",
       "repository_status": "accessible",
-      "stars": 11705
+      "stars": 39981
     },
     "repo": "walidboulanouar/freefall"
   },
@@ -281766,6 +282296,20 @@
     "readme_checked": "2026-11-30",
     "repo": "wayne930242/weihung-user-claude",
     "status": "readme-unavailable"
+  },
+  {
+    "description": "Why JEPA, What JEPA: an open, reproducible benchmark & toolbox for JEPA",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T18:38:20Z",
+      "repository_status": "accessible",
+      "stars": 4
+    },
+    "repo": "WayneJin0918/LatentLab"
   },
   {
     "description": "Local-first coding control plane for orchestrating ACP harnesses through planning, execution, validation, review, and safe integration.",
@@ -285459,7 +286003,7 @@
       "language": "PHP",
       "license": "GPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:10:18Z",
+      "pushed_at": "2026-12-22T19:19:41Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -285993,7 +286537,7 @@
       "language": "JavaScript",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T02:31:46Z",
+      "pushed_at": "2026-12-22T14:55:24Z",
       "repository_status": "accessible",
       "stars": 33
     },
@@ -286331,7 +286875,7 @@
       "language": "TypeScript",
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T07:30:28Z",
+      "pushed_at": "2026-12-22T14:02:35Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -288590,8 +289134,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T05:52:49Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:11:54Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -289318,6 +289862,20 @@
     "readme_checked": "2026-10-23",
     "repo": "Yang-SS-stack/jev-computer-use",
     "status": "readme-unavailable"
+  },
+  {
+    "description": "Chrome 扩展：X / Reddit 外文帖子原地翻成中文（硅基流动 / Cerebras / OpenRouter），并折叠 X 低质量回复",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "JavaScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T16:07:03Z",
+      "repository_status": "accessible",
+      "stars": 1
+    },
+    "repo": "yang1997434/social-media-translator"
   },
   {
     "description": "",
@@ -290412,10 +290970,10 @@
       "archived": false,
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T05:15:19Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:13:55Z",
       "repository_status": "accessible",
-      "stars": 41409
+      "stars": 41407
     },
     "repo": "Yeachan-Heo/oh-my-claudecode"
   },
@@ -290484,8 +291042,8 @@
       "archived": false,
       "language": "TypeScript",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-21T13:34:50Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T13:18:17Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -291596,6 +292154,20 @@
     "repo": "yldm-ai/awesome-vibe-games"
   },
   {
+    "description": "",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "not-detected",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T13:39:52Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "ymaaref-ops/Cannes-Movies"
+  },
+  {
     "description": "Jev-Mem: System-One Controlled Agentic Memory",
     "found": "2026-10-19",
     "metadata": {
@@ -292076,8 +292648,8 @@
       "archived": false,
       "language": "Python",
       "license": "not-detected",
-      "metadata_checked": "2026-12-21",
-      "pushed_at": "2026-12-20T13:54:36Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T15:21:42Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -293279,7 +293851,7 @@
       "language": "C#",
       "license": "not-detected",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T08:40:45Z",
+      "pushed_at": "2026-12-22T14:29:44Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -297146,6 +297718,20 @@
     "repo": "zeroknowledge0x/hbzk"
   },
   {
+    "description": "Context assembly, confidence routing, and threshold replay for System One decision models (Jev, Clef, and LLM fallbacks) in Go, TypeScript, Python, and Rust.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "TypeScript",
+      "license": "MIT",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:19:42Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "zerolith-inc/decision-context"
+  },
+  {
     "description": "Open-source application firewall and network monitor for Windows, macOS, and Linux.",
     "found": "2026-11-15",
     "metadata": {
@@ -297153,7 +297739,7 @@
       "language": "Rust",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T09:02:03Z",
+      "pushed_at": "2026-12-22T19:27:07Z",
       "repository_status": "accessible",
       "stars": 3
     },
@@ -297197,7 +297783,7 @@
       "metadata_checked": "2026-12-22",
       "pushed_at": "2026-12-20T17:18:33Z",
       "repository_status": "accessible",
-      "stars": 24
+      "stars": 25
     },
     "readme_checked": "2026-11-21",
     "repo": "ZeroTang05/Situation-Puzzle",
@@ -297211,7 +297797,7 @@
       "language": "TypeScript",
       "license": "GPL-2.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T11:46:21Z",
+      "pushed_at": "2026-12-22T16:44:59Z",
       "repository_status": "accessible",
       "stars": 855
     },
@@ -297807,7 +298393,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-22T06:44:13Z",
+      "pushed_at": "2026-12-22T19:27:31Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -298299,7 +298885,7 @@
       "language": null,
       "license": "NOASSERTION",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T17:00:18Z",
+      "pushed_at": "2026-12-22T15:35:16Z",
       "repository_status": "accessible",
       "stars": 2
     },
@@ -298774,6 +299360,20 @@
     "repo": "ZJU-REAL/decision-agents"
   },
   {
+    "description": "Safety and securty decision guardrail training using JEV decision model.",
+    "found": "2026-12-22",
+    "metadata": {
+      "archived": false,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T19:27:33Z",
+      "repository_status": "accessible",
+      "stars": 0
+    },
+    "repo": "ZJUICSR/SafeLine"
+  },
+  {
     "description": "GitHub Action: flag documentation that a pull request's code changes made out of date",
     "found": "2026-09-20",
     "metadata": {
@@ -298979,7 +299579,7 @@
       "language": "Go",
       "license": "LGPL-3.0",
       "metadata_checked": "2026-12-22",
-      "pushed_at": "2026-12-21T17:33:17Z",
+      "pushed_at": "2026-12-22T17:32:01Z",
       "repository_status": "accessible",
       "stars": 0
     },
@@ -299916,8 +300516,8 @@
       "archived": false,
       "language": "Go",
       "license": "LGPL-3.0",
-      "metadata_checked": "2026-12-18",
-      "pushed_at": "2026-12-17T22:44:02Z",
+      "metadata_checked": "2026-12-22",
+      "pushed_at": "2026-12-22T15:57:34Z",
       "repository_status": "accessible",
       "stars": 0
     },
