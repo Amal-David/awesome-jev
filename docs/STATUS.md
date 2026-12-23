@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1883 / 5820 |
-| Catalog entries (not all reviewed) | 7781 |
-| Last completed discovery pass (UTC) | 2026-12-22T19:29:20Z |
-| Latest rotating repository metadata check | 2026-12-22 |
-| Repositories with a recorded metadata check | 7677 / 7677 |
-| Repositories unavailable at their last check (404/410) | 190 |
+| Reviewed / indexed / auto-discovered | 78 / 1884 / 5842 |
+| Catalog entries (not all reviewed) | 7804 |
+| Last completed discovery pass (UTC) | 2026-12-23T00:35:26Z |
+| Latest rotating repository metadata check | 2026-12-23 |
+| Repositories with a recorded metadata check | 7700 / 7700 |
+| Repositories unavailable at their last check (404/410) | 192 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51149079862">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51209406316">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -62,6 +62,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/satiricalguru/Hinge-Jev">satiricalguru/Hinge-Jev</a> — last check 2026-11-28
 - <a href="https://github.com/rodolfobortolin/hippocampus">rodolfobortolin/hippocampus</a> — last check 2026-12-14
 - <a href="https://github.com/ndolinschi/hiresignal">ndolinschi/hiresignal</a> — last check 2026-11-19
+- <a href="https://github.com/tpellet/hunch">tpellet/hunch</a> — last check 2026-12-23
 - <a href="https://github.com/edgardcham/huncho">edgardcham/huncho</a> — last check 2026-12-11
 - <a href="https://github.com/angusforbes/hyprcu">angusforbes/hyprcu</a> — last check 2026-12-20
 - <a href="https://github.com/pnll1991/io-delegation-skill">pnll1991/io-delegation-skill</a> — last check 2026-11-21
@@ -132,7 +133,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/dankwx/mirsui-backend">dankwx/mirsui-backend</a> — last check 2026-12-22
 - <a href="https://github.com/papisoV/my-github-radar">papisoV/my-github-radar</a> — last check 2026-11-21
 - <a href="https://github.com/novvoo/nanojev">novvoo/nanojev</a> — last check 2026-11-20
-- <a href="https://github.com/villagertim/neonhop-3d">villagertim/neonhop-3d</a> — last check 2026-11-14
+- <a href="https://github.com/villagertim/neonhop-3d">villagertim/neonhop-3d</a> — last check 2026-12-23
 - <a href="https://github.com/develatter/notos-intelligence-go">develatter/notos-intelligence-go</a> — last check 2026-12-11
 - <a href="https://github.com/JohnCari/of-record">JohnCari/of-record</a> — last check 2026-11-27
 - <a href="https://github.com/asimog/ontojev">asimog/ontojev</a> — last check 2026-12-19
@@ -176,6 +177,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/alonsuare/typed-decisions-shadow-layer">alonsuare/typed-decisions-shadow-layer</a> — last check 2026-12-20
 - <a href="https://github.com/DeepBlueDynamics/typesafe-arena">DeepBlueDynamics/typesafe-arena</a> — last check 2026-12-10
 - <a href="https://github.com/ismailakdag/typesafe-jev">ismailakdag/typesafe-jev</a> — last check 2026-11-18
+- <a href="https://github.com/Supprocom/TypeSafeAI-SDK">Supprocom/TypeSafeAI-SDK</a> — last check 2026-12-23
 - <a href="https://github.com/armsteadj1/vibe-smart-router">armsteadj1/vibe-smart-router</a> — last check 2026-12-01
 - <a href="https://github.com/warmlukecore/warmluke">warmlukecore/warmluke</a> — last check 2026-11-28
 - <a href="https://github.com/omsenjalia/weathergpt-app">omsenjalia/weathergpt-app</a> — last check 2026-12-09
@@ -220,4 +222,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-22
+- abide-video — HTTPError; attempted 2026-12-23
