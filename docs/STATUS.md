@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1887 / 5998 |
-| Catalog entries (not all reviewed) | 7963 |
-| Last completed discovery pass (UTC) | 2026-12-25T15:50:38Z |
+| Reviewed / indexed / auto-discovered | 78 / 1888 / 6018 |
+| Catalog entries (not all reviewed) | 7984 |
+| Last completed discovery pass (UTC) | 2026-12-25T21:24:21Z |
 | Latest rotating repository metadata check | 2026-12-25 |
-| Repositories with a recorded metadata check | 7859 / 7859 |
-| Repositories unavailable at their last check (404/410) | 198 |
+| Repositories with a recorded metadata check | 7880 / 7880 |
+| Repositories unavailable at their last check (404/410) | 200 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51809757681">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51849913207">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -115,6 +115,8 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/Cadaquesenc/jevpong">Cadaquesenc/jevpong</a> — last check 2026-12-25
 - <a href="https://github.com/notque/jevs-sprint-planning">notque/jevs-sprint-planning</a> — last check 2026-11-20
 - <a href="https://github.com/choxos/JevVsLLM">choxos/JevVsLLM</a> — last check 2026-12-08
+- <a href="https://github.com/hanshs474/jevx-client">hanshs474/jevx-client</a> — last check 2026-12-25
+- <a href="https://github.com/hanshs474/jevx-mcp">hanshs474/jevx-mcp</a> — last check 2026-12-25
 - <a href="https://github.com/LamplighterPaul/jezz-quarter">LamplighterPaul/jezz-quarter</a> — last check 2026-11-28
 - <a href="https://github.com/j-asefa/jfind">j-asefa/jfind</a> — last check 2026-12-24
 - <a href="https://github.com/remotehostai/jg">remotehostai/jg</a> — last check 2026-12-14
