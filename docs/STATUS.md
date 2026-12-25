@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1887 / 5983 |
-| Catalog entries (not all reviewed) | 7948 |
-| Last completed discovery pass (UTC) | 2026-12-25T06:37:10Z |
+| Reviewed / indexed / auto-discovered | 78 / 1887 / 5998 |
+| Catalog entries (not all reviewed) | 7963 |
+| Last completed discovery pass (UTC) | 2026-12-25T15:50:38Z |
 | Latest rotating repository metadata check | 2026-12-25 |
-| Repositories with a recorded metadata check | 7844 / 7844 |
-| Repositories unavailable at their last check (404/410) | 197 |
+| Repositories with a recorded metadata check | 7859 / 7859 |
+| Repositories unavailable at their last check (404/410) | 198 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51740691537">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51809757681">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -44,6 +44,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/YuyaForest/Dual-Spectrum-Phishing-Guardian">YuyaForest/Dual-Spectrum-Phishing-Guardian</a> — last check 2026-12-23
 - <a href="https://github.com/YoshibaTakumu/everything-jev">YoshibaTakumu/everything-jev</a> — last check 2026-12-05
 - <a href="https://github.com/echelong/evolve">echelong/evolve</a> — last check 2026-12-20
+- <a href="https://github.com/Clueless-Creations/fast-decision">Clueless-Creations/fast-decision</a> — last check 2026-12-25
 - <a href="https://github.com/satiricalguru/Fast-Jev-Agents">satiricalguru/Fast-Jev-Agents</a> — last check 2026-12-10
 - <a href="https://github.com/cassiomc1/fast-jev-compaction-alt">cassiomc1/fast-jev-compaction-alt</a> — last check 2026-12-06
 - <a href="https://github.com/LamplighterPaul/forma-system1-experiment">LamplighterPaul/forma-system1-experiment</a> — last check 2026-12-17
