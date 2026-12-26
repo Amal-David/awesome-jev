@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1894 / 6037 |
-| Catalog entries (not all reviewed) | 8009 |
-| Last completed discovery pass (UTC) | 2026-12-26T06:15:49Z |
+| Reviewed / indexed / auto-discovered | 78 / 1895 / 6056 |
+| Catalog entries (not all reviewed) | 8029 |
+| Last completed discovery pass (UTC) | 2026-12-26T15:00:22Z |
 | Latest rotating repository metadata check | 2026-12-26 |
-| Repositories with a recorded metadata check | 7905 / 7905 |
-| Repositories unavailable at their last check (404/410) | 203 |
+| Repositories with a recorded metadata check | 7925 / 7925 |
+| Repositories unavailable at their last check (404/410) | 204 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51907771264">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51964680015">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -56,7 +56,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/hellomrleeus/google-maps-place-scout">hellomrleeus/google-maps-place-scout</a> — last check 2026-12-17
 - <a href="https://github.com/tivojn/gpt-live-avatar">tivojn/gpt-live-avatar</a> — last check 2026-12-05
 - <a href="https://github.com/tpellet/grevi">tpellet/grevi</a> — last check 2026-12-21
-- <a href="https://github.com/itsaslamopenclawdata/GrowthCompany_JevOutputs">itsaslamopenclawdata/GrowthCompany_JevOutputs</a> — last check 2026-11-18
+- <a href="https://github.com/itsaslamopenclawdata/GrowthCompany_JevOutputs">itsaslamopenclawdata/GrowthCompany_JevOutputs</a> — last check 2026-12-26
 - <a href="https://github.com/davidzha712/ha-jev-autopilot">davidzha712/ha-jev-autopilot</a> — last check 2026-12-08
 - <a href="https://github.com/aoi-yoneda/haikyuBattleJev">aoi-yoneda/haikyuBattleJev</a> — last check 2026-12-01
 - <a href="https://github.com/ndolinschi/harnessjudge">ndolinschi/harnessjudge</a> — last check 2026-11-19
@@ -140,6 +140,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/papisoV/my-github-radar">papisoV/my-github-radar</a> — last check 2026-11-21
 - <a href="https://github.com/novvoo/nanojev">novvoo/nanojev</a> — last check 2026-11-20
 - <a href="https://github.com/villagertim/neonhop-3d">villagertim/neonhop-3d</a> — last check 2026-12-23
+- <a href="https://github.com/MrChessT/nexo">MrChessT/nexo</a> — last check 2026-12-26
 - <a href="https://github.com/develatter/notos-intelligence-go">develatter/notos-intelligence-go</a> — last check 2026-12-11
 - <a href="https://github.com/JohnCari/of-record">JohnCari/of-record</a> — last check 2026-11-27
 - <a href="https://github.com/asimog/ontojev">asimog/ontojev</a> — last check 2026-12-19
@@ -185,7 +186,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/alonsuare/typed-decisions-shadow-layer">alonsuare/typed-decisions-shadow-layer</a> — last check 2026-12-20
 - <a href="https://github.com/ethan0084/typed-judgment-benchmark">ethan0084/typed-judgment-benchmark</a> — last check 2026-12-23
 - <a href="https://github.com/DeepBlueDynamics/typesafe-arena">DeepBlueDynamics/typesafe-arena</a> — last check 2026-12-10
-- <a href="https://github.com/ismailakdag/typesafe-jev">ismailakdag/typesafe-jev</a> — last check 2026-11-18
+- <a href="https://github.com/ismailakdag/typesafe-jev">ismailakdag/typesafe-jev</a> — last check 2026-12-26
 - <a href="https://github.com/Supprocom/TypeSafeAI-SDK">Supprocom/TypeSafeAI-SDK</a> — last check 2026-12-23
 - <a href="https://github.com/armsteadj1/vibe-smart-router">armsteadj1/vibe-smart-router</a> — last check 2026-12-01
 - <a href="https://github.com/warmlukecore/warmluke">warmlukecore/warmluke</a> — last check 2026-11-28
