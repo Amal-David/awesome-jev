@@ -6,11 +6,11 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1893 / 6077 |
-| Catalog entries (not all reviewed) | 8048 |
-| Last completed discovery pass (UTC) | 2026-12-26T20:13:15Z |
+| Reviewed / indexed / auto-discovered | 78 / 1894 / 6090 |
+| Catalog entries (not all reviewed) | 8062 |
+| Last completed discovery pass (UTC) | 2026-12-26T23:47:38Z |
 | Latest rotating repository metadata check | 2026-12-26 |
-| Repositories with a recorded metadata check | 7944 / 7944 |
+| Repositories with a recorded metadata check | 7958 / 7958 |
 | Repositories unavailable at their last check (404/410) | 204 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52002258301">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52026960104">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -197,7 +197,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/vlad-terin/jev-browser">vlad-terin/jev-browser</a> — last check 2026-12-05
 - <a href="https://github.com/choxos/jev-reviewer">choxos/jev-reviewer</a> — last check 2026-12-06
 - <a href="https://github.com/Kelly-Leeee/AgentNetwork-jev">Kelly-Leeee/AgentNetwork-jev</a> — last check 2026-12-21
-- <a href="https://github.com/OxygenAILab/FuckOpenCodeFree">OxygenAILab/FuckOpenCodeFree</a> — last check 2026-11-18
+- <a href="https://github.com/OxygenAILab/FuckOpenCodeFree">OxygenAILab/FuckOpenCodeFree</a> — last check 2026-12-26
 - <a href="https://github.com/StarsailsClover/FuckOpenCodeFree">StarsailsClover/FuckOpenCodeFree</a> — last check 2026-11-20
 - <a href="https://github.com/Bodila51/grok-bot-jev">Bodila51/grok-bot-jev</a> — last check 2026-12-06
 - <a href="https://github.com/Bodila51/Jev-chooses-a-LLM">Bodila51/Jev-chooses-a-LLM</a> — last check 2026-12-25
