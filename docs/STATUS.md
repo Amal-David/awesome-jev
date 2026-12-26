@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1888 / 6018 |
-| Catalog entries (not all reviewed) | 7984 |
-| Last completed discovery pass (UTC) | 2026-12-25T21:24:21Z |
-| Latest rotating repository metadata check | 2026-12-25 |
-| Repositories with a recorded metadata check | 7880 / 7880 |
-| Repositories unavailable at their last check (404/410) | 200 |
+| Reviewed / indexed / auto-discovered | 78 / 1894 / 6037 |
+| Catalog entries (not all reviewed) | 8009 |
+| Last completed discovery pass (UTC) | 2026-12-26T06:15:49Z |
+| Latest rotating repository metadata check | 2026-12-26 |
+| Repositories with a recorded metadata check | 7905 / 7905 |
+| Repositories unavailable at their last check (404/410) | 203 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51849913207">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51907771264">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -125,6 +125,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/020909/KyrosLabs-Kepler-1">020909/KyrosLabs-Kepler-1</a> — last check 2026-12-14
 - <a href="https://github.com/Averis-T010NG/LadingLens">Averis-T010NG/LadingLens</a> — last check 2026-12-22
 - <a href="https://github.com/ndolinschi/lanebreak">ndolinschi/lanebreak</a> — last check 2026-11-19
+- <a href="https://github.com/KotalaKishanReddy/laya-plus">KotalaKishanReddy/laya-plus</a> — last check 2026-12-26
 - <a href="https://github.com/MarcosCamara01/likely">MarcosCamara01/likely</a> — last check 2026-11-29
 - <a href="https://github.com/hideshi/llm-skills">hideshi/llm-skills</a> — last check 2026-12-22
 - <a href="https://github.com/MI-1222/local-jev">MI-1222/local-jev</a> — last check 2026-11-22
@@ -169,6 +170,8 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/satangel2222/superego">satangel2222/superego</a> — last check 2026-12-10
 - <a href="https://github.com/ndolinschi/swarmrouter">ndolinschi/swarmrouter</a> — last check 2026-11-20
 - <a href="https://github.com/hraness/sys1">hraness/sys1</a> — last check 2026-11-21
+- <a href="https://github.com/hraness/sysone">hraness/sysone</a> — last check 2026-12-26
+- <a href="https://github.com/hraness/system-one-skills">hraness/system-one-skills</a> — last check 2026-12-26
 - <a href="https://github.com/zoidsh/tenet">zoidsh/tenet</a> — last check 2026-12-19
 - <a href="https://github.com/kurocoma/terminal-app">kurocoma/terminal-app</a> — last check 2026-11-21
 - <a href="https://github.com/ASV-Labs/the-claw">ASV-Labs/the-claw</a> — last check 2026-12-22
@@ -230,4 +233,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-25
+- abide-video — HTTPError; attempted 2026-12-26
