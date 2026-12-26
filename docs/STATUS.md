@@ -6,11 +6,11 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1895 / 6056 |
-| Catalog entries (not all reviewed) | 8029 |
-| Last completed discovery pass (UTC) | 2026-12-26T15:00:22Z |
+| Reviewed / indexed / auto-discovered | 78 / 1893 / 6077 |
+| Catalog entries (not all reviewed) | 8048 |
+| Last completed discovery pass (UTC) | 2026-12-26T20:13:15Z |
 | Latest rotating repository metadata check | 2026-12-26 |
-| Repositories with a recorded metadata check | 7925 / 7925 |
+| Repositories with a recorded metadata check | 7944 / 7944 |
 | Repositories unavailable at their last check (404/410) | 204 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/51964680015">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52002258301">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -106,7 +106,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/Alpha-Harper-Franklin/jev-vla">Alpha-Harper-Franklin/jev-vla</a> — last check 2026-12-20
 - <a href="https://github.com/Baran3575/jev-voice-android">Baran3575/jev-voice-android</a> — last check 2026-12-06
 - <a href="https://github.com/Alpha-Harper-Franklin/jev-wam">Alpha-Harper-Franklin/jev-wam</a> — last check 2026-12-20
-- <a href="https://github.com/JYeswak/jev_playground">JYeswak/jev_playground</a> — last check 2026-11-18
+- <a href="https://github.com/JYeswak/jev_playground">JYeswak/jev_playground</a> — last check 2026-12-26
 - <a href="https://github.com/RavenRepo/jevengineeringgate">RavenRepo/jevengineeringgate</a> — last check 2026-12-14
 - <a href="https://github.com/ljbuturovic/jevgram">ljbuturovic/jevgram</a> — last check 2026-11-28
 - <a href="https://github.com/sethsaler/jevgram">sethsaler/jevgram</a> — last check 2026-11-23
@@ -134,7 +134,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/gustavofullstack/macrix">gustavofullstack/macrix</a> — last check 2026-11-24
 - <a href="https://github.com/namimono/mc_jv_npc">namimono/mc_jv_npc</a> — last check 2026-11-23
 - <a href="https://github.com/ndolinschi/mcpmatch">ndolinschi/mcpmatch</a> — last check 2026-11-19
-- <a href="https://github.com/jorgegarcelan/midterms-pulse-2026">jorgegarcelan/midterms-pulse-2026</a> — last check 2026-11-18
+- <a href="https://github.com/jorgegarcelan/midterms-pulse-2026">jorgegarcelan/midterms-pulse-2026</a> — last check 2026-12-26
 - <a href="https://github.com/blancaile/minecraft-ai">blancaile/minecraft-ai</a> — last check 2026-12-06
 - <a href="https://github.com/dankwx/mirsui-backend">dankwx/mirsui-backend</a> — last check 2026-12-22
 - <a href="https://github.com/papisoV/my-github-radar">papisoV/my-github-radar</a> — last check 2026-11-21
@@ -219,7 +219,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/kerryrm/systemANE">kerryrm/systemANE</a> — last check 2026-11-25
 - <a href="https://github.com/Agnuxo1/TartanIMU-Cognitive-Stack">Agnuxo1/TartanIMU-Cognitive-Stack</a> — last check 2026-12-19
 - <a href="https://github.com/pinkroosterai/SystemOneSharp">pinkroosterai/SystemOneSharp</a> — last check 2026-11-26
-- <a href="https://github.com/kcb-swe-gh/typesafe-ai-jev">kcb-swe-gh/typesafe-ai-jev</a> — last check 2026-11-18
+- <a href="https://github.com/kcb-swe-gh/typesafe-ai-jev">kcb-swe-gh/typesafe-ai-jev</a> — last check 2026-12-26
 - <a href="https://github.com/bojansandhaus/jev-home-assistant-sentinel">bojansandhaus/jev-home-assistant-sentinel</a> — last check 2026-12-06
 - <a href="https://github.com/207studio/jev-codex-tools">207studio/jev-codex-tools</a> — last check 2026-11-21
 - <a href="https://github.com/silex-ai-lab/jev-runtime-observability">silex-ai-lab/jev-runtime-observability</a> — last check 2026-11-26
