@@ -92,6 +92,7 @@ The [full creator gallery](docs/DIRECTORY.md#watch-jev-in-action) retains the ot
 - [Jev Browser Use](https://github.com/wy-coliney/jev-browser-use) - Skill using an existing Codex browser connection, with Jev choosing clicks and scrolls.
 - [Jev Cua](https://github.com/Eronmmer/jev-cua) - Mac automation through Cua Driver, with optional hosted Jev workflow recommendations.
 - [jev-bot](https://github.com/stoopid-computers/jev-bot) - Native Mac controls through a JavaScript MCP session, with optional hosted Jev element selection.
+- [ezragodev/modevc-radar-mcp](https://github.com/ezragodev/modevc-radar-mcp) - MIT-licensed MCP server providing structured VC directory lookups, SEC Form D/ADV queries, and LLM token cost calculators (`https://modevc.com/api/mcp`).
 
 ## Agent Tools
 
