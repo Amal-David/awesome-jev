@@ -6,11 +6,11 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1901 / 6153 |
-| Catalog entries (not all reviewed) | 8132 |
-| Last completed discovery pass (UTC) | 2026-12-27T20:48:14Z |
-| Latest rotating repository metadata check | 2026-12-27 |
-| Repositories with a recorded metadata check | 8028 / 8028 |
+| Reviewed / indexed / auto-discovered | 78 / 1899 / 6172 |
+| Catalog entries (not all reviewed) | 8149 |
+| Last completed discovery pass (UTC) | 2026-12-28T06:58:56Z |
+| Latest rotating repository metadata check | 2026-12-28 |
+| Repositories with a recorded metadata check | 8045 / 8045 |
 | Repositories unavailable at their last check (404/410) | 204 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52169163650">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52243641345">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -152,7 +152,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/brenoajs/polygraph-polymarket">brenoajs/polygraph-polymarket</a> — last check 2026-12-06
 - <a href="https://github.com/Shawny-W/ProjectJEV">Shawny-W/ProjectJEV</a> — last check 2026-11-28
 - <a href="https://github.com/jjlinucb/prompt-check">jjlinucb/prompt-check</a> — last check 2026-12-21
-- <a href="https://github.com/ndolinschi/pulselane">ndolinschi/pulselane</a> — last check 2026-11-19
+- <a href="https://github.com/ndolinschi/pulselane">ndolinschi/pulselane</a> — last check 2026-12-28
 - <a href="https://github.com/sueszli/qwen27b-jev">sueszli/qwen27b-jev</a> — last check 2026-12-04
 - <a href="https://github.com/karoliang/rightsize">karoliang/rightsize</a> — last check 2026-11-29
 - <a href="https://github.com/JoeSun-421/robotic_agent_use_jev">JoeSun-421/robotic_agent_use_jev</a> — last check 2026-11-27
@@ -234,4 +234,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-27
+- abide-video — HTTPError; attempted 2026-12-28
