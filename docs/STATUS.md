@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1899 / 6172 |
-| Catalog entries (not all reviewed) | 8149 |
-| Last completed discovery pass (UTC) | 2026-12-28T06:58:56Z |
+| Reviewed / indexed / auto-discovered | 78 / 1901 / 6188 |
+| Catalog entries (not all reviewed) | 8167 |
+| Last completed discovery pass (UTC) | 2026-12-28T19:15:46Z |
 | Latest rotating repository metadata check | 2026-12-28 |
-| Repositories with a recorded metadata check | 8045 / 8045 |
-| Repositories unavailable at their last check (404/410) | 204 |
+| Repositories with a recorded metadata check | 8063 / 8063 |
+| Repositories unavailable at their last check (404/410) | 205 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52243641345">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52366257516">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -139,6 +139,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/dankwx/mirsui-backend">dankwx/mirsui-backend</a> — last check 2026-12-22
 - <a href="https://github.com/papisoV/my-github-radar">papisoV/my-github-radar</a> — last check 2026-11-21
 - <a href="https://github.com/novvoo/nanojev">novvoo/nanojev</a> — last check 2026-11-20
+- <a href="https://github.com/ferxalbs/needle-lens">ferxalbs/needle-lens</a> — last check 2026-12-28
 - <a href="https://github.com/villagertim/neonhop-3d">villagertim/neonhop-3d</a> — last check 2026-12-23
 - <a href="https://github.com/MrChessT/nexo">MrChessT/nexo</a> — last check 2026-12-26
 - <a href="https://github.com/develatter/notos-intelligence-go">develatter/notos-intelligence-go</a> — last check 2026-12-11
