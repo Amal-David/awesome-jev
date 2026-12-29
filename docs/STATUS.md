@@ -6,11 +6,11 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1900 / 6209 |
-| Catalog entries (not all reviewed) | 8187 |
-| Last completed discovery pass (UTC) | 2026-12-29T03:04:50Z |
+| Reviewed / indexed / auto-discovered | 78 / 1903 / 6227 |
+| Catalog entries (not all reviewed) | 8208 |
+| Last completed discovery pass (UTC) | 2026-12-29T12:49:37Z |
 | Latest rotating repository metadata check | 2026-12-29 |
-| Repositories with a recorded metadata check | 8083 / 8083 |
+| Repositories with a recorded metadata check | 8104 / 8104 |
 | Repositories unavailable at their last check (404/410) | 206 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52437879684">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52523877436">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -222,14 +222,14 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/pinkroosterai/SystemOneSharp">pinkroosterai/SystemOneSharp</a> — last check 2026-11-26
 - <a href="https://github.com/kcb-swe-gh/typesafe-ai-jev">kcb-swe-gh/typesafe-ai-jev</a> — last check 2026-12-26
 - <a href="https://github.com/bojansandhaus/jev-home-assistant-sentinel">bojansandhaus/jev-home-assistant-sentinel</a> — last check 2026-12-06
-- <a href="https://github.com/207studio/jev-codex-tools">207studio/jev-codex-tools</a> — last check 2026-11-21
+- <a href="https://github.com/207studio/jev-codex-tools">207studio/jev-codex-tools</a> — last check 2026-12-29
 - <a href="https://github.com/Ravinder82/jev-flash-router">Ravinder82/jev-flash-router</a> — last check 2026-12-29
 - <a href="https://github.com/silex-ai-lab/jev-runtime-observability">silex-ai-lab/jev-runtime-observability</a> — last check 2026-11-26
 - <a href="https://github.com/ringzerosec/jev-runtime-security">ringzerosec/jev-runtime-security</a> — last check 2026-12-14
 - <a href="https://github.com/choxos/jevchess">choxos/jevchess</a> — last check 2026-12-08
 - <a href="https://github.com/gitchw/LCT">gitchw/LCT</a> — last check 2026-11-24
 - <a href="https://github.com/choxos/LetJevDecide">choxos/LetJevDecide</a> — last check 2026-12-06
-- <a href="https://github.com/24601/rh-guard">24601/rh-guard</a> — last check 2026-11-21
+- <a href="https://github.com/24601/rh-guard">24601/rh-guard</a> — last check 2026-12-29
 - <a href="https://github.com/misaalya/snbt-jev-bench">misaalya/snbt-jev-bench</a> — last check 2026-12-21
 - <a href="https://github.com/trophee-bot/typesafe-oracles">trophee-bot/typesafe-oracles</a> — last check 2026-12-05
 - <a href="https://github.com/sysadarsh/zerosweep">sysadarsh/zerosweep</a> — last check 2026-11-30
