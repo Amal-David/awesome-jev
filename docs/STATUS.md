@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1901 / 6188 |
-| Catalog entries (not all reviewed) | 8167 |
-| Last completed discovery pass (UTC) | 2026-12-28T19:15:46Z |
-| Latest rotating repository metadata check | 2026-12-28 |
-| Repositories with a recorded metadata check | 8063 / 8063 |
-| Repositories unavailable at their last check (404/410) | 205 |
+| Reviewed / indexed / auto-discovered | 78 / 1900 / 6209 |
+| Catalog entries (not all reviewed) | 8187 |
+| Last completed discovery pass (UTC) | 2026-12-29T03:04:50Z |
+| Latest rotating repository metadata check | 2026-12-29 |
+| Repositories with a recorded metadata check | 8083 / 8083 |
+| Repositories unavailable at their last check (404/410) | 206 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52366257516">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52437879684">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -79,7 +79,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/rapina/jev-assist">rapina/jev-assist</a> — last check 2026-11-27
 - <a href="https://github.com/legostin/jev-browser">legostin/jev-browser</a> — last check 2026-12-18
 - <a href="https://github.com/kofanlabs/jev-browser-chrome">kofanlabs/jev-browser-chrome</a> — last check 2026-11-29
-- <a href="https://github.com/Gazer2020/jev-btzsc">Gazer2020/jev-btzsc</a> — last check 2026-11-20
+- <a href="https://github.com/Gazer2020/jev-btzsc">Gazer2020/jev-btzsc</a> — last check 2026-12-29
 - <a href="https://github.com/calebvergene/jev-control-mac">calebvergene/jev-control-mac</a> — last check 2026-12-20
 - <a href="https://github.com/virtualman333/jev-decision-arena">virtualman333/jev-decision-arena</a> — last check 2026-12-16
 - <a href="https://github.com/LIDR-academy/jev-demo">LIDR-academy/jev-demo</a> — last check 2026-12-24
@@ -113,7 +113,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/tpellet/jevify">tpellet/jevify</a> — last check 2026-12-19
 - <a href="https://github.com/ndolinschi/jevplay">ndolinschi/jevplay</a> — last check 2026-12-27
 - <a href="https://github.com/Cadaquesenc/jevpong">Cadaquesenc/jevpong</a> — last check 2026-12-25
-- <a href="https://github.com/notque/jevs-sprint-planning">notque/jevs-sprint-planning</a> — last check 2026-11-20
+- <a href="https://github.com/notque/jevs-sprint-planning">notque/jevs-sprint-planning</a> — last check 2026-12-29
 - <a href="https://github.com/choxos/JevVsLLM">choxos/JevVsLLM</a> — last check 2026-12-08
 - <a href="https://github.com/hanshs474/jevx-client">hanshs474/jevx-client</a> — last check 2026-12-25
 - <a href="https://github.com/hanshs474/jevx-mcp">hanshs474/jevx-mcp</a> — last check 2026-12-25
@@ -138,7 +138,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/blancaile/minecraft-ai">blancaile/minecraft-ai</a> — last check 2026-12-06
 - <a href="https://github.com/dankwx/mirsui-backend">dankwx/mirsui-backend</a> — last check 2026-12-22
 - <a href="https://github.com/papisoV/my-github-radar">papisoV/my-github-radar</a> — last check 2026-11-21
-- <a href="https://github.com/novvoo/nanojev">novvoo/nanojev</a> — last check 2026-11-20
+- <a href="https://github.com/novvoo/nanojev">novvoo/nanojev</a> — last check 2026-12-29
 - <a href="https://github.com/ferxalbs/needle-lens">ferxalbs/needle-lens</a> — last check 2026-12-28
 - <a href="https://github.com/villagertim/neonhop-3d">villagertim/neonhop-3d</a> — last check 2026-12-23
 - <a href="https://github.com/MrChessT/nexo">MrChessT/nexo</a> — last check 2026-12-26
@@ -167,10 +167,10 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/prof-ramos/sneub">prof-ramos/sneub</a> — last check 2026-12-12
 - <a href="https://github.com/hitakshiA/solari-fast-showcase">hitakshiA/solari-fast-showcase</a> — last check 2026-12-24
 - <a href="https://github.com/hitakshiA/solari-reflex">hitakshiA/solari-reflex</a> — last check 2026-12-24
-- <a href="https://github.com/ndolinschi/spendbrake">ndolinschi/spendbrake</a> — last check 2026-11-20
+- <a href="https://github.com/ndolinschi/spendbrake">ndolinschi/spendbrake</a> — last check 2026-12-29
 - <a href="https://github.com/rblake2320/spider-fight">rblake2320/spider-fight</a> — last check 2026-11-27
 - <a href="https://github.com/satangel2222/superego">satangel2222/superego</a> — last check 2026-12-10
-- <a href="https://github.com/ndolinschi/swarmrouter">ndolinschi/swarmrouter</a> — last check 2026-11-20
+- <a href="https://github.com/ndolinschi/swarmrouter">ndolinschi/swarmrouter</a> — last check 2026-12-29
 - <a href="https://github.com/hraness/sys1">hraness/sys1</a> — last check 2026-11-21
 - <a href="https://github.com/hraness/sysone">hraness/sysone</a> — last check 2026-12-26
 - <a href="https://github.com/hraness/system-one-skills">hraness/system-one-skills</a> — last check 2026-12-26
@@ -178,11 +178,11 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/kurocoma/terminal-app">kurocoma/terminal-app</a> — last check 2026-11-21
 - <a href="https://github.com/ASV-Labs/the-claw">ASV-Labs/the-claw</a> — last check 2026-12-22
 - <a href="https://github.com/alexkarpandrus/tickettrain">alexkarpandrus/tickettrain</a> — last check 2026-12-01
-- <a href="https://github.com/ndolinschi/toolgate">ndolinschi/toolgate</a> — last check 2026-11-20
+- <a href="https://github.com/ndolinschi/toolgate">ndolinschi/toolgate</a> — last check 2026-12-29
 - <a href="https://github.com/RyoyaYahagi/Trader-Jev">RyoyaYahagi/Trader-Jev</a> — last check 2026-12-14
 - <a href="https://github.com/adarshvermaa/trading_bot">adarshvermaa/trading_bot</a> — last check 2026-12-20
 - <a href="https://github.com/sensahin/transcript-lens">sensahin/transcript-lens</a> — last check 2026-12-18
-- <a href="https://github.com/ndolinschi/trustgate">ndolinschi/trustgate</a> — last check 2026-11-20
+- <a href="https://github.com/ndolinschi/trustgate">ndolinschi/trustgate</a> — last check 2026-12-29
 - <a href="https://github.com/satangel2222/truthgate">satangel2222/truthgate</a> — last check 2026-12-19
 - <a href="https://github.com/alonsuare/typed-decisions-shadow-layer">alonsuare/typed-decisions-shadow-layer</a> — last check 2026-12-20
 - <a href="https://github.com/ethan0084/typed-judgment-benchmark">ethan0084/typed-judgment-benchmark</a> — last check 2026-12-23
@@ -199,7 +199,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/choxos/jev-reviewer">choxos/jev-reviewer</a> — last check 2026-12-06
 - <a href="https://github.com/Kelly-Leeee/AgentNetwork-jev">Kelly-Leeee/AgentNetwork-jev</a> — last check 2026-12-21
 - <a href="https://github.com/OxygenAILab/FuckOpenCodeFree">OxygenAILab/FuckOpenCodeFree</a> — last check 2026-12-26
-- <a href="https://github.com/StarsailsClover/FuckOpenCodeFree">StarsailsClover/FuckOpenCodeFree</a> — last check 2026-11-20
+- <a href="https://github.com/StarsailsClover/FuckOpenCodeFree">StarsailsClover/FuckOpenCodeFree</a> — last check 2026-12-29
 - <a href="https://github.com/Bodila51/grok-bot-jev">Bodila51/grok-bot-jev</a> — last check 2026-12-06
 - <a href="https://github.com/Bodila51/Jev-chooses-a-LLM">Bodila51/Jev-chooses-a-LLM</a> — last check 2026-12-25
 - <a href="https://github.com/benballintyn/jev-mcp">benballintyn/jev-mcp</a> — last check 2026-12-06
@@ -223,6 +223,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/kcb-swe-gh/typesafe-ai-jev">kcb-swe-gh/typesafe-ai-jev</a> — last check 2026-12-26
 - <a href="https://github.com/bojansandhaus/jev-home-assistant-sentinel">bojansandhaus/jev-home-assistant-sentinel</a> — last check 2026-12-06
 - <a href="https://github.com/207studio/jev-codex-tools">207studio/jev-codex-tools</a> — last check 2026-11-21
+- <a href="https://github.com/Ravinder82/jev-flash-router">Ravinder82/jev-flash-router</a> — last check 2026-12-29
 - <a href="https://github.com/silex-ai-lab/jev-runtime-observability">silex-ai-lab/jev-runtime-observability</a> — last check 2026-11-26
 - <a href="https://github.com/ringzerosec/jev-runtime-security">ringzerosec/jev-runtime-security</a> — last check 2026-12-14
 - <a href="https://github.com/choxos/jevchess">choxos/jevchess</a> — last check 2026-12-08
@@ -235,4 +236,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-28
+- abide-video — HTTPError; attempted 2026-12-29
