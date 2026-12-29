@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1903 / 6227 |
-| Catalog entries (not all reviewed) | 8208 |
-| Last completed discovery pass (UTC) | 2026-12-29T12:49:37Z |
+| Reviewed / indexed / auto-discovered | 78 / 1904 / 6248 |
+| Catalog entries (not all reviewed) | 8230 |
+| Last completed discovery pass (UTC) | 2026-12-29T22:17:26Z |
 | Latest rotating repository metadata check | 2026-12-29 |
-| Repositories with a recorded metadata check | 8104 / 8104 |
-| Repositories unavailable at their last check (404/410) | 206 |
+| Repositories with a recorded metadata check | 8126 / 8126 |
+| Repositories unavailable at their last check (404/410) | 208 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52523877436">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52625526583">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -41,6 +41,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/matura-lol/datasets">matura-lol/datasets</a> — last check 2026-11-29
 - <a href="https://github.com/gabedsam01/decision-maker">gabedsam01/decision-maker</a> — last check 2026-12-23
 - <a href="https://github.com/fangligamedev/deskfront-jevlab">fangligamedev/deskfront-jevlab</a> — last check 2026-12-11
+- <a href="https://github.com/kirkchen/devbox">kirkchen/devbox</a> — last check 2026-12-29
 - <a href="https://github.com/elialm94/driva">elialm94/driva</a> — last check 2026-12-11
 - <a href="https://github.com/YuyaForest/Dual-Spectrum-Phishing-Guardian">YuyaForest/Dual-Spectrum-Phishing-Guardian</a> — last check 2026-12-23
 - <a href="https://github.com/YoshibaTakumu/everything-jev">YoshibaTakumu/everything-jev</a> — last check 2026-12-05
@@ -171,11 +172,12 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/rblake2320/spider-fight">rblake2320/spider-fight</a> — last check 2026-11-27
 - <a href="https://github.com/satangel2222/superego">satangel2222/superego</a> — last check 2026-12-10
 - <a href="https://github.com/ndolinschi/swarmrouter">ndolinschi/swarmrouter</a> — last check 2026-12-29
-- <a href="https://github.com/hraness/sys1">hraness/sys1</a> — last check 2026-11-21
+- <a href="https://github.com/hraness/sys1">hraness/sys1</a> — last check 2026-12-29
 - <a href="https://github.com/hraness/sysone">hraness/sysone</a> — last check 2026-12-26
+- <a href="https://github.com/LiteVar/system-one">LiteVar/system-one</a> — last check 2026-12-29
 - <a href="https://github.com/hraness/system-one-skills">hraness/system-one-skills</a> — last check 2026-12-26
 - <a href="https://github.com/zoidsh/tenet">zoidsh/tenet</a> — last check 2026-12-19
-- <a href="https://github.com/kurocoma/terminal-app">kurocoma/terminal-app</a> — last check 2026-11-21
+- <a href="https://github.com/kurocoma/terminal-app">kurocoma/terminal-app</a> — last check 2026-12-29
 - <a href="https://github.com/ASV-Labs/the-claw">ASV-Labs/the-claw</a> — last check 2026-12-22
 - <a href="https://github.com/alexkarpandrus/tickettrain">alexkarpandrus/tickettrain</a> — last check 2026-12-01
 - <a href="https://github.com/ndolinschi/toolgate">ndolinschi/toolgate</a> — last check 2026-12-29
