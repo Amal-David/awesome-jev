@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1904 / 6248 |
-| Catalog entries (not all reviewed) | 8230 |
-| Last completed discovery pass (UTC) | 2026-12-29T22:17:26Z |
-| Latest rotating repository metadata check | 2026-12-29 |
-| Repositories with a recorded metadata check | 8126 / 8126 |
-| Repositories unavailable at their last check (404/410) | 208 |
+| Reviewed / indexed / auto-discovered | 78 / 1903 / 6268 |
+| Catalog entries (not all reviewed) | 8249 |
+| Last completed discovery pass (UTC) | 2026-12-30T06:52:01Z |
+| Latest rotating repository metadata check | 2026-12-30 |
+| Repositories with a recorded metadata check | 8145 / 8145 |
+| Repositories unavailable at their last check (404/410) | 210 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52625526583">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52697887500">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -69,7 +69,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/tpellet/hunch">tpellet/hunch</a> — last check 2026-12-23
 - <a href="https://github.com/edgardcham/huncho">edgardcham/huncho</a> — last check 2026-12-11
 - <a href="https://github.com/angusforbes/hyprcu">angusforbes/hyprcu</a> — last check 2026-12-20
-- <a href="https://github.com/pnll1991/io-delegation-skill">pnll1991/io-delegation-skill</a> — last check 2026-11-21
+- <a href="https://github.com/pnll1991/io-delegation-skill">pnll1991/io-delegation-skill</a> — last check 2026-12-30
 - <a href="https://github.com/Lisayinyy/javvvvvv">Lisayinyy/javvvvvv</a> — last check 2026-12-01
 - <a href="https://github.com/socialbot114-cell/jerv">socialbot114-cell/jerv</a> — last check 2026-12-21
 - <a href="https://github.com/joe325132514132636-svg/jev-100-benchmark">joe325132514132636-svg/jev-100-benchmark</a> — last check 2026-11-27
@@ -138,7 +138,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/jorgegarcelan/midterms-pulse-2026">jorgegarcelan/midterms-pulse-2026</a> — last check 2026-12-26
 - <a href="https://github.com/blancaile/minecraft-ai">blancaile/minecraft-ai</a> — last check 2026-12-06
 - <a href="https://github.com/dankwx/mirsui-backend">dankwx/mirsui-backend</a> — last check 2026-12-22
-- <a href="https://github.com/papisoV/my-github-radar">papisoV/my-github-radar</a> — last check 2026-11-21
+- <a href="https://github.com/papisoV/my-github-radar">papisoV/my-github-radar</a> — last check 2026-12-30
 - <a href="https://github.com/novvoo/nanojev">novvoo/nanojev</a> — last check 2026-12-29
 - <a href="https://github.com/ferxalbs/needle-lens">ferxalbs/needle-lens</a> — last check 2026-12-28
 - <a href="https://github.com/villagertim/neonhop-3d">villagertim/neonhop-3d</a> — last check 2026-12-23
@@ -190,6 +190,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/ethan0084/typed-judgment-benchmark">ethan0084/typed-judgment-benchmark</a> — last check 2026-12-23
 - <a href="https://github.com/DeepBlueDynamics/typesafe-arena">DeepBlueDynamics/typesafe-arena</a> — last check 2026-12-10
 - <a href="https://github.com/ismailakdag/typesafe-jev">ismailakdag/typesafe-jev</a> — last check 2026-12-26
+- <a href="https://github.com/Obrais-cloud/typesafe-mcp">Obrais-cloud/typesafe-mcp</a> — last check 2026-12-30
 - <a href="https://github.com/Supprocom/TypeSafeAI-SDK">Supprocom/TypeSafeAI-SDK</a> — last check 2026-12-23
 - <a href="https://github.com/armsteadj1/vibe-smart-router">armsteadj1/vibe-smart-router</a> — last check 2026-12-01
 - <a href="https://github.com/warmlukecore/warmluke">warmlukecore/warmluke</a> — last check 2026-11-28
@@ -228,6 +229,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/Ravinder82/jev-flash-router">Ravinder82/jev-flash-router</a> — last check 2026-12-29
 - <a href="https://github.com/silex-ai-lab/jev-runtime-observability">silex-ai-lab/jev-runtime-observability</a> — last check 2026-11-26
 - <a href="https://github.com/ringzerosec/jev-runtime-security">ringzerosec/jev-runtime-security</a> — last check 2026-12-14
+- <a href="https://github.com/Nefelim584/JEV_Judge">Nefelim584/JEV_Judge</a> — last check 2026-12-30
 - <a href="https://github.com/choxos/jevchess">choxos/jevchess</a> — last check 2026-12-08
 - <a href="https://github.com/gitchw/LCT">gitchw/LCT</a> — last check 2026-11-24
 - <a href="https://github.com/choxos/LetJevDecide">choxos/LetJevDecide</a> — last check 2026-12-06
@@ -238,4 +240,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-29
+- abide-video — HTTPError; attempted 2026-12-30
