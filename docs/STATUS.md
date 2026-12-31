@@ -6,12 +6,12 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1904 / 6309 |
-| Catalog entries (not all reviewed) | 8291 |
-| Last completed discovery pass (UTC) | 2026-12-30T22:15:11Z |
-| Latest rotating repository metadata check | 2026-12-30 |
-| Repositories with a recorded metadata check | 8187 / 8187 |
-| Repositories unavailable at their last check (404/410) | 212 |
+| Reviewed / indexed / auto-discovered | 78 / 1905 / 6325 |
+| Catalog entries (not all reviewed) | 8308 |
+| Last completed discovery pass (UTC) | 2026-12-31T06:53:05Z |
+| Latest rotating repository metadata check | 2026-12-31 |
+| Repositories with a recorded metadata check | 8204 / 8204 |
+| Repositories unavailable at their last check (404/410) | 213 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
 
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52850735155">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52918858735">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -85,6 +85,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/virtualman333/jev-decision-arena">virtualman333/jev-decision-arena</a> — last check 2026-12-16
 - <a href="https://github.com/LIDR-academy/jev-demo">LIDR-academy/jev-demo</a> — last check 2026-12-24
 - <a href="https://github.com/everyai-com/jev-directory">everyai-com/jev-directory</a> — last check 2026-12-11
+- <a href="https://github.com/mathixu/jev-dotnet-sdk">mathixu/jev-dotnet-sdk</a> — last check 2026-12-31
 - <a href="https://github.com/MokiMeow/jev-fabric">MokiMeow/jev-fabric</a> — last check 2026-12-04
 - <a href="https://github.com/work4life2/jev-fc-buddy">work4life2/jev-fc-buddy</a> — last check 2026-12-16
 - <a href="https://github.com/emilwagman/jev-file-search">emilwagman/jev-file-search</a> — last check 2026-12-20
@@ -129,7 +130,6 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/KotalaKishanReddy/laya-plus">KotalaKishanReddy/laya-plus</a> — last check 2026-12-26
 - <a href="https://github.com/MarcosCamara01/likely">MarcosCamara01/likely</a> — last check 2026-11-29
 - <a href="https://github.com/hideshi/llm-skills">hideshi/llm-skills</a> — last check 2026-12-22
-- <a href="https://github.com/MI-1222/local-jev">MI-1222/local-jev</a> — last check 2026-11-22
 - <a href="https://github.com/vhpctnyd5x-lab/localai-16gb">vhpctnyd5x-lab/localai-16gb</a> — last check 2026-12-01
 - <a href="https://github.com/202wh/loving-artist-practice">202wh/loving-artist-practice</a> — last check 2026-12-14
 - <a href="https://github.com/gustavofullstack/macrix">gustavofullstack/macrix</a> — last check 2026-11-24
@@ -157,6 +157,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/Shawny-W/ProjectJEV">Shawny-W/ProjectJEV</a> — last check 2026-11-28
 - <a href="https://github.com/jjlinucb/prompt-check">jjlinucb/prompt-check</a> — last check 2026-12-21
 - <a href="https://github.com/ndolinschi/pulselane">ndolinschi/pulselane</a> — last check 2026-12-28
+- <a href="https://github.com/dwpope/Quant">dwpope/Quant</a> — last check 2026-12-31
 - <a href="https://github.com/sueszli/qwen27b-jev">sueszli/qwen27b-jev</a> — last check 2026-12-04
 - <a href="https://github.com/karoliang/rightsize">karoliang/rightsize</a> — last check 2026-11-29
 - <a href="https://github.com/JoeSun-421/robotic_agent_use_jev">JoeSun-421/robotic_agent_use_jev</a> — last check 2026-11-27
@@ -242,4 +243,4 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-30
+- abide-video — HTTPError; attempted 2026-12-31
