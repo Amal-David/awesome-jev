@@ -6,11 +6,11 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1905 / 6325 |
-| Catalog entries (not all reviewed) | 8308 |
-| Last completed discovery pass (UTC) | 2026-12-31T06:53:05Z |
+| Reviewed / indexed / auto-discovered | 78 / 1904 / 6343 |
+| Catalog entries (not all reviewed) | 8325 |
+| Last completed discovery pass (UTC) | 2026-12-31T16:32:39Z |
 | Latest rotating repository metadata check | 2026-12-31 |
-| Repositories with a recorded metadata check | 8204 / 8204 |
+| Repositories with a recorded metadata check | 8221 / 8221 |
 | Repositories unavailable at their last check (404/410) | 213 |
 | Media records with a latest-attempt error | 1 |
 | Editorial exclusions | 1 |
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/52918858735">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/53000051572">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -133,7 +133,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/vhpctnyd5x-lab/localai-16gb">vhpctnyd5x-lab/localai-16gb</a> — last check 2026-12-01
 - <a href="https://github.com/202wh/loving-artist-practice">202wh/loving-artist-practice</a> — last check 2026-12-14
 - <a href="https://github.com/gustavofullstack/macrix">gustavofullstack/macrix</a> — last check 2026-11-24
-- <a href="https://github.com/namimono/mc_jv_npc">namimono/mc_jv_npc</a> — last check 2026-11-23
+- <a href="https://github.com/namimono/mc_jv_npc">namimono/mc_jv_npc</a> — last check 2026-12-31
 - <a href="https://github.com/ndolinschi/mcpmatch">ndolinschi/mcpmatch</a> — last check 2026-12-27
 - <a href="https://github.com/jorgegarcelan/midterms-pulse-2026">jorgegarcelan/midterms-pulse-2026</a> — last check 2026-12-26
 - <a href="https://github.com/XiangZheng2283/minecraft-agent">XiangZheng2283/minecraft-agent</a> — last check 2026-12-30
