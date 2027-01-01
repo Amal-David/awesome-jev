@@ -6,13 +6,13 @@
 
 | Measure | Recorded value |
 |---|---|
-| Reviewed / indexed / auto-discovered | 78 / 1904 / 6343 |
-| Catalog entries (not all reviewed) | 8325 |
-| Last completed discovery pass (UTC) | 2026-12-31T16:32:39Z |
-| Latest rotating repository metadata check | 2026-12-31 |
-| Repositories with a recorded metadata check | 8221 / 8221 |
+| Reviewed / indexed / auto-discovered | 78 / 1902 / 6361 |
+| Catalog entries (not all reviewed) | 8341 |
+| Last completed discovery pass (UTC) | 2027-01-01T01:29:04Z |
+| Latest rotating repository metadata check | 2027-01-01 |
+| Repositories with a recorded metadata check | 8237 / 8237 |
 | Repositories unavailable at their last check (404/410) | 213 |
-| Media records with a latest-attempt error | 1 |
+| Media records with a latest-attempt error | 2 |
 | Editorial exclusions | 1 |
 
 ## What the numbers mean
@@ -21,7 +21,7 @@ Repository checks rotate: the newest check date does not mean every entry was ch
 
 The discovery timestamp advances only after a network discovery pass completes. An offline directory rebuild, test run or media-only refresh never advances it. The Actions result, not the cron expression, establishes that a workflow ran successfully.
 
-<a href="https://github.com/Amal-David/awesome-jev/actions/runs/53000051572">Discovery run receipt</a>
+<a href="https://github.com/Amal-David/awesome-jev/actions/runs/53069142279">Discovery run receipt</a>
 
 <a href="https://github.com/Amal-David/awesome-jev/actions/workflows/curate.yml">All refresh runs</a>
 
@@ -111,7 +111,7 @@ The discovery timestamp advances only after a network discovery pass completes. 
 - <a href="https://github.com/JYeswak/jev_playground">JYeswak/jev_playground</a> — last check 2026-12-26
 - <a href="https://github.com/RavenRepo/jevengineeringgate">RavenRepo/jevengineeringgate</a> — last check 2026-12-14
 - <a href="https://github.com/ljbuturovic/jevgram">ljbuturovic/jevgram</a> — last check 2026-11-28
-- <a href="https://github.com/sethsaler/jevgram">sethsaler/jevgram</a> — last check 2026-11-23
+- <a href="https://github.com/sethsaler/jevgram">sethsaler/jevgram</a> — last check 2027-01-01
 - <a href="https://github.com/tpellet/jevify">tpellet/jevify</a> — last check 2026-12-19
 - <a href="https://github.com/ndolinschi/jevplay">ndolinschi/jevplay</a> — last check 2026-12-27
 - <a href="https://github.com/Cadaquesenc/jevpong">Cadaquesenc/jevpong</a> — last check 2026-12-25
@@ -243,4 +243,5 @@ The discovery timestamp advances only after a network discovery pass completes. 
 
 ## Media checks needing attention
 
-- abide-video — HTTPError; attempted 2026-12-31
+- abide-video — HTTPError; attempted 2027-01-01
+- typesafe-ai-n8n — HTTPError; attempted 2027-01-01
